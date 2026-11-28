@@ -1,5 +1,5 @@
 {
- "count": 9343,
+ "count": 9344,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -65401,6 +65401,13 @@
    "era": "cultures",
    "file": "eras/cultures/011595-bacchus-dales-glens-kafiristan-ethnographical.md",
    "at": "2026-11-28T20:17:57+00:00"
+  },
+  {
+   "slug": "result-trans-border-surveys-north-west-india",
+   "title": "The result of trans-border surveys to the north and west of India has",
+   "era": "modern",
+   "file": "eras/modern/011596-result-trans-border-surveys-north-west-india.md",
+   "at": "2026-11-28T20:37:30+00:00"
   }
  ]
 }
