@@ -1,5 +1,5 @@
 {
- "count": 9347,
+ "count": 9348,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -65429,6 +65429,13 @@
    "era": "prehistoric",
    "file": "eras/prehistoric/011599-western-gates-makran-prehistoric-irruptions-mesopotamia.md",
    "at": "2026-11-28T21:27:29+00:00"
+  },
+  {
+   "slug": "kalat-later-centuries-arabs-west-reached-valley",
+   "title": "Kalat. In later centuries the Arabs from the west reached the valley",
+   "era": "cultures",
+   "file": "eras/cultures/011600-kalat-later-centuries-arabs-west-reached-valley.md",
+   "at": "2026-11-28T21:37:22+00:00"
   }
  ]
 }
