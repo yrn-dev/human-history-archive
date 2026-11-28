@@ -1,5 +1,5 @@
 {
- "count": 9295,
+ "count": 9296,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -65065,6 +65065,13 @@
    "era": "ancient",
    "file": "eras/ancient/011547-domesticated-animals-asia-may-first-mentioned.md",
    "at": "2026-11-28T12:07:55+00:00"
+  },
+  {
+   "slug": "(r.-s.)",
+   "title": "(R. S.)",
+   "era": "modern",
+   "file": "eras/modern/011548-(r.-s.).md",
+   "at": "2026-11-28T12:18:11+00:00"
   }
  ]
 }
