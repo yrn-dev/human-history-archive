@@ -1,5 +1,5 @@
 {
- "count": 9300,
+ "count": 9301,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -65100,6 +65100,13 @@
    "era": "cultures",
    "file": "eras/cultures/011552-xanthochroic-former-includes-dark-haired-people-southern.md",
    "at": "2026-11-28T13:07:49+00:00"
+  },
+  {
+   "slug": "europe-extends-north-africa-asia-minor-syria",
+   "title": "Europe, and extends over North Africa, Asia Minor, Syria to",
+   "era": "middle-ages",
+   "file": "eras/middle-ages/011553-europe-extends-north-africa-asia-minor-syria.md",
+   "at": "2026-11-28T13:17:55+00:00"
   }
  ]
 }
