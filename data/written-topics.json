@@ -1,5 +1,5 @@
 {
- "count": 9464,
+ "count": 9465,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -66248,6 +66248,13 @@
    "era": "industrial",
    "file": "eras/industrial/011716-explorations-turkestan-see-vol-ix-proc-1887-henry.md",
    "at": "2026-11-29T21:26:13+00:00"
+  },
+  {
+   "slug": "younghusband-heart-continent-london-1893-journey",
+   "title": "Younghusband, The Heart of a Continent (London, 1893); A Journey",
+   "era": "modern",
+   "file": "eras/modern/011717-younghusband-heart-continent-london-1893-journey.md",
+   "at": "2026-11-29T21:36:08+00:00"
   }
  ]
 }
