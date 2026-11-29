@@ -1,5 +1,5 @@
 {
- "count": 9468,
+ "count": 9469,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -66276,6 +66276,13 @@
    "era": "modern",
    "file": "eras/modern/011720-lun-vol-xii-proc-1890-lydekker-geology.md",
    "at": "2026-11-29T22:06:04+00:00"
+  },
+  {
+   "slug": "geological-survey-india-max-muller-sacred-books",
+   "title": "Geological Survey of India; Max Muller, The Sacred Books of the",
+   "era": "modern",
+   "file": "eras/modern/011721-geological-survey-india-max-muller-sacred-books.md",
+   "at": "2026-11-29T22:16:11+00:00"
   }
  ]
 }
