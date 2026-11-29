@@ -1,5 +1,5 @@
 {
- "count": 9463,
+ "count": 9464,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -66241,6 +66241,13 @@
    "era": "modern",
    "file": "eras/modern/011715-doughty-travels-northern-arabia-cambridge-1886-travels.md",
    "at": "2026-11-29T21:16:08+00:00"
+  },
+  {
+   "slug": "explorations-turkestan-see-vol-ix-proc-1887-henry",
+   "title": "\"Explorations in Turkestan,\" see vol. ix. Proc. R.G.S., 1887; Henry",
+   "era": "industrial",
+   "file": "eras/industrial/011716-explorations-turkestan-see-vol-ix-proc-1887-henry.md",
+   "at": "2026-11-29T21:26:13+00:00"
   }
  ]
 }
