@@ -1,5 +1,5 @@
 {
- "count": 9456,
+ "count": 9457,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -66192,6 +66192,13 @@
    "era": "modern",
    "file": "eras/modern/011708-authorities---the-modern-bibliography-asia-including-works.md",
    "at": "2026-11-29T20:06:26+00:00"
+  },
+  {
+   "slug": "gazetteers-government-india-records-royal",
+   "title": "Gazetteers of the government of India, or in the records of the Royal",
+   "era": "modern",
+   "file": "eras/modern/011709-gazetteers-government-india-records-royal.md",
+   "at": "2026-11-29T20:16:19+00:00"
   }
  ]
 }
