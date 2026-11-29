@@ -1,5 +1,5 @@
 {
- "count": 9462,
+ "count": 9463,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -66234,6 +66234,13 @@
    "era": "modern",
    "file": "eras/modern/011714-buddhist-records-western-world-boston-1885-charles.md",
    "at": "2026-11-29T21:06:18+00:00"
+  },
+  {
+   "slug": "doughty-travels-northern-arabia-cambridge-1886-travels",
+   "title": "Doughty, Travels in Northern Arabia (Cambridge, 1886); Travels in",
+   "era": "modern",
+   "file": "eras/modern/011715-doughty-travels-northern-arabia-cambridge-1886-travels.md",
+   "at": "2026-11-29T21:16:08+00:00"
   }
  ]
 }
