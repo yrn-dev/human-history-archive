@@ -1,5 +1,5 @@
 {
- "count": 9465,
+ "count": 9466,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -66255,6 +66255,13 @@
    "era": "modern",
    "file": "eras/modern/011717-younghusband-heart-continent-london-1893-journey.md",
    "at": "2026-11-29T21:36:08+00:00"
+  },
+  {
+   "slug": "vol-jour-dutreuil-de-rhins-asie",
+   "title": "R.G.S., and vol. v. Jour. R.G.S.; Dutreuil de Rhins, L'Asie",
+   "era": "modern",
+   "file": "eras/modern/011718-vol-jour-dutreuil-de-rhins-asie.md",
+   "at": "2026-11-29T21:46:22+00:00"
   }
  ]
 }
