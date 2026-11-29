@@ -1,5 +1,5 @@
 {
- "count": 9473,
+ "count": 9474,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -66311,6 +66311,13 @@
    "era": "modern",
    "file": "eras/modern/011725-bela-szechenyi-ostasien-wien-1893-oldham-evolution.md",
    "at": "2026-11-29T23:26:11+00:00"
+  },
+  {
+   "slug": "persia-vol-viii-jour-1896-prince-orleans-yunan",
+   "title": "\"Persia,\" vol. viii. Jour. R.G.S., 1896; Prince H. d'Orleans, \"Yunan",
+   "era": "cultures",
+   "file": "eras/cultures/011726-persia-vol-viii-jour-1896-prince-orleans-yunan.md",
+   "at": "2026-11-29T23:55:57+00:00"
   }
  ]
 }
