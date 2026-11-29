@@ -1,5 +1,5 @@
 {
- "count": 9459,
+ "count": 9460,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -66213,6 +66213,13 @@
    "era": "modern",
    "file": "eras/modern/011711-upper-oxus-vol-proc-1879-dr-bellew-afghanistan.md",
    "at": "2026-11-29T20:36:16+00:00"
+  },
+  {
+   "slug": "1882-baker-journey-exploration-western-ssu-chuan",
+   "title": "R.G.S. 1882; Baker, \"A Journey of Exploration in Western Ssu-Chuan,\"",
+   "era": "modern",
+   "file": "eras/modern/011712-1882-baker-journey-exploration-western-ssu-chuan.md",
+   "at": "2026-11-29T20:46:12+00:00"
   }
  ]
 }
