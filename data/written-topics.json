@@ -1,5 +1,5 @@
 {
- "count": 9406,
+ "count": 9407,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -65842,6 +65842,13 @@
    "era": "middle-ages",
    "file": "eras/middle-ages/011658-heraclius-shortly-afterwards-annihilated-first.md",
    "at": "2026-11-29T10:56:40+00:00"
+  },
+  {
+   "slug": "europe-perhaps-account-intermediate-flavour",
+   "title": "Europe. It is perhaps on account of this intermediate flavour that the",
+   "era": "ancient",
+   "file": "eras/ancient/011659-europe-perhaps-account-intermediate-flavour.md",
+   "at": "2026-11-29T11:06:44+00:00"
   }
  ]
 }
