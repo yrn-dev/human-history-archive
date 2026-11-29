@@ -1,5 +1,5 @@
 {
- "count": 9472,
+ "count": 9473,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -66304,6 +66304,13 @@
    "era": "industrial",
    "file": "eras/industrial/011724-london-1889-problems-far-east-london-1894-captain.md",
    "at": "2026-11-29T23:06:14+00:00"
+  },
+  {
+   "slug": "bela-szechenyi-ostasien-wien-1893-oldham-evolution",
+   "title": "Bela Szechenyi in Ostasien (Wien, 1893); R.D. Oldham, \"Evolution of",
+   "era": "modern",
+   "file": "eras/modern/011725-bela-szechenyi-ostasien-wien-1893-oldham-evolution.md",
+   "at": "2026-11-29T23:26:11+00:00"
   }
  ]
 }
