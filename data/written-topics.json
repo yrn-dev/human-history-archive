@@ -1,5 +1,5 @@
 {
- "count": 9460,
+ "count": 9461,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -66220,6 +66220,13 @@
    "era": "modern",
    "file": "eras/modern/011712-1882-baker-journey-exploration-western-ssu-chuan.md",
    "at": "2026-11-29T20:46:12+00:00"
+  },
+  {
+   "slug": "proc-1884-general-walker-asiatic-explorers",
+   "title": "Proc. R.G.S., 1884; General J.T. Walker, \"Asiatic Explorers of the",
+   "era": "modern",
+   "file": "eras/modern/011713-proc-1884-general-walker-asiatic-explorers.md",
+   "at": "2026-11-29T20:56:13+00:00"
   }
  ]
 }
