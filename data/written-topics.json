@@ -1,5 +1,5 @@
 {
- "count": 9489,
+ "count": 9490,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -66423,6 +66423,13 @@
    "era": "ancient",
    "file": "eras/ancient/011741-asia-restricted-sense-name-first-roman-province-east.md",
    "at": "2026-11-30T02:25:58+00:00"
+  },
+  {
+   "slug": "reorganization-diocletian-297-asia-broken-up",
+   "title": "By the reorganization of Diocletian, A.D. 297, Asia was broken up into",
+   "era": "ancient",
+   "file": "eras/ancient/011742-reorganization-diocletian-297-asia-broken-up.md",
+   "at": "2026-11-30T02:35:55+00:00"
   }
  ]
 }
