@@ -1,5 +1,5 @@
 {
- "count": 9509,
+ "count": 9510,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -66563,6 +66563,13 @@
    "era": "cultures",
    "file": "eras/cultures/011761-anatolian-plateau-those-falling-persian-gulf.md",
    "at": "2026-11-30T05:55:47+00:00"
+  },
+  {
+   "slug": "mediterranean-origin-high-land-near-source",
+   "title": "Mediterranean. This has its origin in the high land, near the source",
+   "era": "cultures",
+   "file": "eras/cultures/011762-mediterranean-origin-high-land-near-source.md",
+   "at": "2026-11-30T06:05:42+00:00"
   }
  ]
 }
