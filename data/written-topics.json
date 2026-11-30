@@ -1,5 +1,5 @@
 {
- "count": 9487,
+ "count": 9488,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -66409,6 +66409,13 @@
    "era": "modern",
    "file": "eras/modern/011739-far-east-oxford-1905-captain-rawling-great-plateau.md",
    "at": "2026-11-30T02:05:56+00:00"
+  },
+  {
+   "slug": "london-1905-journal-royal-geogl-society-vols-xv",
+   "title": "(London, 1905); Journal of the Royal Geogl. Society, vols. xv. to",
+   "era": "modern",
+   "file": "eras/modern/011740-london-1905-journal-royal-geogl-society-vols-xv.md",
+   "at": "2026-11-30T02:15:57+00:00"
   }
  ]
 }
