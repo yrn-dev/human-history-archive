@@ -1,5 +1,5 @@
 {
- "count": 9608,
+ "count": 9609,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -67256,6 +67256,13 @@
    "era": "modern",
    "file": "eras/modern/011860-diest-karte-des-nordwestkleinasien-1901-kiepert-karte-von.md",
    "at": "2026-11-30T23:34:52+00:00"
+  },
+  {
+   "slug": "kleinasien-1901-friederich-handels--und-produktenkarte-von",
+   "title": "Kleinasien (1901); E. Friederich, Handels- und Produktenkarte von",
+   "era": "ancient",
+   "file": "eras/ancient/011861-kleinasien-1901-friederich-handels--und-produktenkarte-von.md",
+   "at": "2026-11-30T23:44:45+00:00"
   }
  ]
 }
