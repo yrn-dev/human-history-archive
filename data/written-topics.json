@@ -1,5 +1,5 @@
 {
- "count": 9500,
+ "count": 9501,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -66500,6 +66500,13 @@
    "era": "cultures",
    "file": "eras/cultures/011752-mountains---the-taurus-range-perhaps-most-important-feature.md",
    "at": "2026-11-30T04:26:03+00:00"
+  },
+  {
+   "slug": "east-bulgar-dagh-range-pierced-sihun-jihun",
+   "title": "East of the Bulgar Dagh the range is pierced by the Sihun and Jihun",
+   "era": "cultures",
+   "file": "eras/cultures/011753-east-bulgar-dagh-range-pierced-sihun-jihun.md",
+   "at": "2026-11-30T04:35:48+00:00"
   }
  ]
 }
