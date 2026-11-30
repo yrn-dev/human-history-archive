@@ -1,5 +1,5 @@
 {
- "count": 9486,
+ "count": 9487,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -66402,6 +66402,13 @@
    "era": "modern",
    "file": "eras/modern/011738-explorations-vol-jour-1898-ten-thousand-miles.md",
    "at": "2026-11-30T01:56:04+00:00"
+  },
+  {
+   "slug": "far-east-oxford-1905-captain-rawling-great-plateau",
+   "title": "The Far East (Oxford, 1905); Captain Rawling, The Great Plateau",
+   "era": "modern",
+   "file": "eras/modern/011739-far-east-oxford-1905-captain-rawling-great-plateau.md",
+   "at": "2026-11-30T02:05:56+00:00"
   }
  ]
 }
