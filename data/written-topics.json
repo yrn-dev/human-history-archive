@@ -1,5 +1,5 @@
 {
- "count": 9596,
+ "count": 9597,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -67172,6 +67172,13 @@
    "era": "modern",
    "file": "eras/modern/011848-erdkunde-vols-xviii-xix-1858-1859-hamilton-researches.md",
    "at": "2026-11-30T21:24:53+00:00"
+  },
+  {
+   "slug": "1867-1869-schaffer-cilicia-peterm-mitt-erganzungsheft-141",
+   "title": "1867-1869); Schaffer, Cilicia, Peterm. Mitt. Erganzungsheft, 141",
+   "era": "ancient",
+   "file": "eras/ancient/011849-1867-1869-schaffer-cilicia-peterm-mitt-erganzungsheft-141.md",
+   "at": "2026-11-30T21:44:59+00:00"
   }
  ]
 }
