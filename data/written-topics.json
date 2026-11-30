@@ -1,5 +1,5 @@
 {
- "count": 9488,
+ "count": 9489,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -66416,6 +66416,13 @@
    "era": "modern",
    "file": "eras/modern/011740-london-1905-journal-royal-geogl-society-vols-xv.md",
    "at": "2026-11-30T02:15:57+00:00"
+  },
+  {
+   "slug": "asia-restricted-sense-name-first-roman-province-east",
+   "title": "ASIA, in a restricted sense, the name of the first Roman province east",
+   "era": "ancient",
+   "file": "eras/ancient/011741-asia-restricted-sense-name-first-roman-province-east.md",
+   "at": "2026-11-30T02:25:58+00:00"
   }
  ]
 }
