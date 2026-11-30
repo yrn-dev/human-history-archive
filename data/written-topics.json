@@ -1,5 +1,5 @@
 {
- "count": 9602,
+ "count": 9603,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -67214,6 +67214,13 @@
    "era": "ancient",
    "file": "eras/ancient/011854-thomas-milet-et-le-golfe-latmique-1872-buresch-aus-lydien.md",
    "at": "2026-11-30T22:34:53+00:00"
+  },
+  {
+   "slug": "lennep-travels-1870-hogarth-wandering-scholar",
+   "title": "H.J. v. Lennep, Travels (1870); D.G. Hogarth, Wandering Scholar",
+   "era": "modern",
+   "file": "eras/modern/011855-lennep-travels-1870-hogarth-wandering-scholar.md",
+   "at": "2026-11-30T22:44:48+00:00"
   }
  ]
 }
