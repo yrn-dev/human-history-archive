@@ -1,5 +1,5 @@
 {
- "count": 9601,
+ "count": 9602,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -67207,6 +67207,13 @@
    "era": "ancient",
    "file": "eras/ancient/011853-ionian-antiquities-1769-1840-sterrett-epigr-journey.md",
    "at": "2026-11-30T22:24:54+00:00"
+  },
+  {
+   "slug": "thomas-milet-et-le-golfe-latmique-1872-buresch-aus-lydien",
+   "title": "Thomas, Milet et le Golfe Latmique (1872); K. Buresch, Aus Lydien",
+   "era": "ancient",
+   "file": "eras/ancient/011854-thomas-milet-et-le-golfe-latmique-1872-buresch-aus-lydien.md",
+   "at": "2026-11-30T22:34:53+00:00"
   }
  ]
 }
