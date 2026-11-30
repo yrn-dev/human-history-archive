@@ -1,5 +1,5 @@
 {
- "count": 9504,
+ "count": 9505,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -66528,6 +66528,13 @@
    "era": "ancient",
    "file": "eras/ancient/011756-laranda-lower-calycadnus-claudiopolis-thence.md",
    "at": "2026-11-30T05:05:45+00:00"
+  },
+  {
+   "slug": "chai-cocvsus-geuksun-thence-germanicia-marash-large",
+   "title": "Chai to Cocvsus (Geuksun) and thence to Germanicia (Marash). Large",
+   "era": "ancient",
+   "file": "eras/ancient/011757-chai-cocvsus-geuksun-thence-germanicia-marash-large.md",
+   "at": "2026-11-30T05:15:48+00:00"
   }
  ]
 }
