@@ -1,5 +1,5 @@
 {
- "count": 9605,
+ "count": 9606,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -67235,6 +67235,13 @@
    "era": "ancient",
    "file": "eras/ancient/011857-niemann-lykien-1884-lanckoronski-villes-de-la-pamphylie-et.md",
    "at": "2026-11-30T23:04:50+00:00"
+  },
+  {
+   "slug": "1888-petersen-luschan-lykien-1889-humann",
+   "title": "(1888); E. Petersen and F. v. Luschan, Lykien (1889); K. Humann and",
+   "era": "ancient",
+   "file": "eras/ancient/011858-1888-petersen-luschan-lykien-1889-humann.md",
+   "at": "2026-11-30T23:14:49+00:00"
   }
  ]
 }
