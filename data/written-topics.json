@@ -1,5 +1,5 @@
 {
- "count": 9604,
+ "count": 9605,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -67228,6 +67228,13 @@
    "era": "ancient",
    "file": "eras/ancient/011856-reise-1896-hogarth-munro-mod-anc-roads.md",
    "at": "2026-11-30T22:55:02+00:00"
+  },
+  {
+   "slug": "niemann-lykien-1884-lanckoronski-villes-de-la-pamphylie-et",
+   "title": "Niemann, Lykien (1884); C. Lanckoronski, Villes de la Pamphylie et",
+   "era": "ancient",
+   "file": "eras/ancient/011857-niemann-lykien-1884-lanckoronski-villes-de-la-pamphylie-et.md",
+   "at": "2026-11-30T23:04:50+00:00"
   }
  ]
 }
