@@ -1,5 +1,5 @@
 {
- "count": 9481,
+ "count": 9482,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -66367,6 +66367,13 @@
    "era": "cultures",
    "file": "eras/cultures/011733-ross-history-moghuls-central-asia.md",
    "at": "2026-11-30T01:05:58+00:00"
+  },
+  {
+   "slug": "tarskh-i-rastisdi-mirza-haidar-london-1898-grenard-mission",
+   "title": "Tarskh-i-Rastisdi of Mirza Haidar (London, 1898); Grenard, Mission",
+   "era": "modern",
+   "file": "eras/modern/011734-tarskh-i-rastisdi-mirza-haidar-london-1898-grenard-mission.md",
+   "at": "2026-11-30T01:16:04+00:00"
   }
  ]
 }
