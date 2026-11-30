@@ -1,5 +1,5 @@
 {
- "count": 9484,
+ "count": 9485,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -66388,6 +66388,13 @@
    "era": "modern",
    "file": "eras/modern/011736-hochlandes-van-pamir-berlin-1894-captain-wellby-through.md",
    "at": "2026-11-30T01:36:00+00:00"
+  },
+  {
+   "slug": "tibet-jour-september-1898-captain-sykes-persian",
+   "title": "Tibet,\" R.G.S. Jour., September 1898; Captain P.M. Sykes, \"Persian",
+   "era": "cultures",
+   "file": "eras/cultures/011737-tibet-jour-september-1898-captain-sykes-persian.md",
+   "at": "2026-11-30T01:45:59+00:00"
   }
  ]
 }
