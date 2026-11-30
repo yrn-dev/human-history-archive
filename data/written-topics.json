@@ -1,5 +1,5 @@
 {
- "count": 9597,
+ "count": 9598,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -67179,6 +67179,13 @@
    "era": "ancient",
    "file": "eras/ancient/011849-1867-1869-schaffer-cilicia-peterm-mitt-erganzungsheft-141.md",
    "at": "2026-11-30T21:44:59+00:00"
+  },
+  {
+   "slug": "western-asia-minor---j-spon-wheler-voyage-du-levant",
+   "title": "2. A. Western Asia Minor.--J. Spon and G. Wheler, Voyage du Levant",
+   "era": "modern",
+   "file": "eras/modern/011850-western-asia-minor---j-spon-wheler-voyage-du-levant.md",
+   "at": "2026-11-30T21:55:01+00:00"
   }
  ]
 }
