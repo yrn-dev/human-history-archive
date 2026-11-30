@@ -1,5 +1,5 @@
 {
- "count": 9553,
+ "count": 9554,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -66871,6 +66871,13 @@
    "era": "cultures",
    "file": "eras/cultures/011805-asia-minor-mostly-freshwater-belong-upper-part.md",
    "at": "2026-11-30T14:05:26+00:00"
+  },
+  {
+   "slug": "climate---the-climate-varied-but-systematic-observations",
+   "title": "Climate.--The climate is varied, but systematic observations are",
+   "era": "modern",
+   "file": "eras/modern/011806-climate---the-climate-varied-but-systematic-observations.md",
+   "at": "2026-11-30T14:15:25+00:00"
   }
  ]
 }
