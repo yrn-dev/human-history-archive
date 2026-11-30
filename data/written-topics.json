@@ -1,5 +1,5 @@
 {
- "count": 9485,
+ "count": 9486,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -66395,6 +66395,13 @@
    "era": "cultures",
    "file": "eras/cultures/011737-tibet-jour-september-1898-captain-sykes-persian.md",
    "at": "2026-11-30T01:45:59+00:00"
+  },
+  {
+   "slug": "explorations-vol-jour-1898-ten-thousand-miles",
+   "title": "Explorations,\" vol. x. Jour. R.G.S., 1898; Ten Thousand Miles in",
+   "era": "modern",
+   "file": "eras/modern/011738-explorations-vol-jour-1898-ten-thousand-miles.md",
+   "at": "2026-11-30T01:56:04+00:00"
   }
  ]
 }
