@@ -1,5 +1,5 @@
 {
- "count": 9518,
+ "count": 9519,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -66626,6 +66626,13 @@
    "era": "ancient",
    "file": "eras/ancient/011770-dindymus-8200-ft-ida-5800-ft-mysian-olympus-7600.md",
    "at": "2026-11-30T07:25:38+00:00"
+  },
+  {
+   "slug": "galatian-olympus-ilkaz-dagh-south-kastamuni-east-kizil",
+   "title": "Galatian Olympus (Ilkaz Dagh), south of Kastamuni. East of the Kizil",
+   "era": "ancient",
+   "file": "eras/ancient/011771-galatian-olympus-ilkaz-dagh-south-kastamuni-east-kizil.md",
+   "at": "2026-11-30T07:35:30+00:00"
   }
  ]
 }
