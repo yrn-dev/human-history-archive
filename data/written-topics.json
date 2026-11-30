@@ -1,5 +1,5 @@
 {
- "count": 9591,
+ "count": 9592,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -67137,6 +67137,13 @@
    "era": "renaissance",
    "file": "eras/renaissance/011843-ii-1451-1481-karamania-trebizond-abandonment.md",
    "at": "2026-11-30T20:34:54+00:00"
+  },
+  {
+   "slug": "defeat-emperor-romanus-1071-initiated-change",
+   "title": "The defeat of the emperor Romanus (1071) initiated a change in the",
+   "era": "middle-ages",
+   "file": "eras/middle-ages/011844-defeat-emperor-romanus-1071-initiated-change.md",
+   "at": "2026-11-30T20:45:02+00:00"
   }
  ]
 }
