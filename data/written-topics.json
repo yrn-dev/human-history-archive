@@ -1,5 +1,5 @@
 {
- "count": 9560,
+ "count": 9561,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -66920,6 +66920,13 @@
    "era": "industrial",
    "file": "eras/industrial/011812-smyrna-manisa-ala-shehr-afium-kara-hissar-branch-line.md",
    "at": "2026-11-30T15:15:15+00:00"
+  },
+  {
+   "slug": "denizli-ishekli-seidi-keui-bouja-constructed-worked",
+   "title": "Denizli, Ishekli, Seidi Keui and Bouja, constructed and worked by an",
+   "era": "modern",
+   "file": "eras/modern/011813-denizli-ishekli-seidi-keui-bouja-constructed-worked.md",
+   "at": "2026-11-30T15:25:13+00:00"
   }
  ]
 }
