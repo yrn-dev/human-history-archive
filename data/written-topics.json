@@ -1,5 +1,5 @@
 {
- "count": 9503,
+ "count": 9504,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -66521,6 +66521,13 @@
    "era": "ancient",
    "file": "eras/ancient/011755-laranda-coropissus-upper-valley-southern.md",
    "at": "2026-11-30T04:55:42+00:00"
+  },
+  {
+   "slug": "laranda-lower-calycadnus-claudiopolis-thence",
+   "title": "(4) from Laranda, by the lower Calycadnus, to Claudiopolis and thence",
+   "era": "ancient",
+   "file": "eras/ancient/011756-laranda-lower-calycadnus-claudiopolis-thence.md",
+   "at": "2026-11-30T05:05:45+00:00"
   }
  ]
 }
