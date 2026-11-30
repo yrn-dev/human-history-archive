@@ -1,5 +1,5 @@
 {
- "count": 9609,
+ "count": 9610,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -67263,6 +67263,13 @@
    "era": "ancient",
    "file": "eras/ancient/011861-kleinasien-1901-friederich-handels--und-produktenkarte-von.md",
    "at": "2026-11-30T23:44:45+00:00"
+  },
+  {
+   "slug": "class-maps-1903",
+   "title": "Class. Maps) (1903).     (C. W. W.; D. G. H.)",
+   "era": "modern",
+   "file": "eras/modern/011862-class-maps-1903.md",
+   "at": "2026-11-30T23:54:57+00:00"
   }
  ]
 }
