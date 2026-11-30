@@ -1,5 +1,5 @@
 {
- "count": 9600,
+ "count": 9601,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -67200,6 +67200,13 @@
    "era": "industrial",
    "file": "eras/industrial/011852-excursion-1839-newton-travels-1867.md",
    "at": "2026-11-30T22:14:54+00:00"
+  },
+  {
+   "slug": "ionian-antiquities-1769-1840-sterrett-epigr-journey",
+   "title": "Ionian Antiquities (1769-1840); J.R.S. Sterrett, Epigr. Journey",
+   "era": "ancient",
+   "file": "eras/ancient/011853-ionian-antiquities-1769-1840-sterrett-epigr-journey.md",
+   "at": "2026-11-30T22:24:54+00:00"
   }
  ]
 }
