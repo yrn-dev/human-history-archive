@@ -1,5 +1,5 @@
 {
- "count": 9513,
+ "count": 9514,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -66591,6 +66591,13 @@
    "era": "ancient",
    "file": "eras/ancient/011765-kuru-chai-valley-cocysus-geuksun-range-amanus.md",
    "at": "2026-11-30T06:35:41+00:00"
+  },
+  {
+   "slug": "giaour-dagh-separated-mass-taurus-deep-gorge",
+   "title": "(Giaour Dagh) is separated from the mass of Taurus by the deep gorge",
+   "era": "modern",
+   "file": "eras/modern/011766-giaour-dagh-separated-mass-taurus-deep-gorge.md",
+   "at": "2026-11-30T06:45:32+00:00"
   }
  ]
 }
