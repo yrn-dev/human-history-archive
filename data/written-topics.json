@@ -1,5 +1,5 @@
 {
- "count": 9670,
+ "count": 9671,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -67690,6 +67690,13 @@
    "era": "ancient",
    "file": "eras/ancient/011922-nebel-asor-psalm-cxliv-nebel-asor-english.md",
    "at": "2026-12-01T11:44:18+00:00"
+  },
+  {
+   "slug": "leipzig-1788",
+   "title": "(Leipzig, 1788).     (K. S.)",
+   "era": "industrial",
+   "file": "eras/industrial/011923-leipzig-1788.md",
+   "at": "2026-12-01T11:54:32+00:00"
   }
  ]
 }
