@@ -1,5 +1,5 @@
 {
- "count": 9661,
+ "count": 9662,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -67627,6 +67627,13 @@
    "era": "ancient",
    "file": "eras/ancient/011913-piyadasi-senart-paris-1891-chapters-asoka-rhys.md",
    "at": "2026-12-01T10:04:12+00:00"
+  },
+  {
+   "slug": "davids-buddhism-20th-ed-london-1903-buddhist-india",
+   "title": "Davids's Buddhism (20th ed., London, 1903), and Buddhist India",
+   "era": "ancient",
+   "file": "eras/ancient/011914-davids-buddhism-20th-ed-london-1903-buddhist-india.md",
+   "at": "2026-12-01T10:14:18+00:00"
   }
  ]
 }
