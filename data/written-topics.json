@@ -1,5 +1,5 @@
 {
- "count": 9656,
+ "count": 9657,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -67592,6 +67592,13 @@
    "era": "cultures",
    "file": "eras/cultures/011908-baudissin-herzog-hauck-realencyklopadie-prefers-derive.md",
    "at": "2026-12-01T08:54:12+00:00"
+  },
+  {
+   "slug": "maccabees-ency-biblica",
+   "title": "\"Maccabees,\" S 2, in Ency. Biblica.     (J. H. A. H.)",
+   "era": "ancient",
+   "file": "eras/ancient/011909-maccabees-ency-biblica.md",
+   "at": "2026-12-01T09:14:22+00:00"
   }
  ]
 }
