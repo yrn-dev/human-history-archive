@@ -1,5 +1,5 @@
 {
- "count": 9724,
+ "count": 9725,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -68068,6 +68068,13 @@
    "era": "prehistoric",
    "file": "eras/prehistoric/011976-asphalt-purest-forms-generally-black-blackish-brown.md",
    "at": "2026-12-01T22:03:34+00:00"
+  },
+  {
+   "slug": "(b.-r.)",
+   "title": "(B. R.)",
+   "era": "modern",
+   "file": "eras/modern/011977-(b.-r.).md",
+   "at": "2026-12-01T22:13:41+00:00"
   }
  ]
 }
