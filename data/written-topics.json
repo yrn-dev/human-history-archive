@@ -1,5 +1,5 @@
 {
- "count": 9623,
+ "count": 9624,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -67361,6 +67361,13 @@
    "era": "modern",
    "file": "eras/modern/011875-burckhardt-taif-1814-those-french-officers.md",
    "at": "2026-12-01T02:14:38+00:00"
+  },
+  {
+   "slug": "voyage-en-arabie-paris-1840",
+   "title": "Voyage en Arabie (Paris, 1840).     (R. A. W.)",
+   "era": "modern",
+   "file": "eras/modern/011876-voyage-en-arabie-paris-1840.md",
+   "at": "2026-12-01T02:24:37+00:00"
   }
  ]
 }
