@@ -1,5 +1,5 @@
 {
- "count": 9662,
+ "count": 9663,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -67634,6 +67634,13 @@
    "era": "ancient",
    "file": "eras/ancient/011914-davids-buddhism-20th-ed-london-1903-buddhist-india.md",
    "at": "2026-12-01T10:14:18+00:00"
+  },
+  {
+   "slug": "london-1903-smith-edicts-asoka-1909",
+   "title": "(London, 1903); V.A. Smith, Edicts of Asoka (1909).     (T. W. R. D.)",
+   "era": "ancient",
+   "file": "eras/ancient/011915-london-1903-smith-edicts-asoka-1909.md",
+   "at": "2026-12-01T10:24:17+00:00"
   }
  ]
 }
