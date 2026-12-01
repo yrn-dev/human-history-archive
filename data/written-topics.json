@@ -1,5 +1,5 @@
 {
- "count": 9663,
+ "count": 9664,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -67641,6 +67641,13 @@
    "era": "ancient",
    "file": "eras/ancient/011915-london-1903-smith-edicts-asoka-1909.md",
    "at": "2026-12-01T10:24:17+00:00"
+  },
+  {
+   "slug": "asolo-anc-acelum-town-venetia-italy-province",
+   "title": "ASOLO (anc. Acelum), a town of Venetia, Italy, in the province of",
+   "era": "modern",
+   "file": "eras/modern/011916-asolo-anc-acelum-town-venetia-italy-province.md",
+   "at": "2026-12-01T10:34:07+00:00"
   }
  ]
 }
