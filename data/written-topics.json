@@ -1,5 +1,5 @@
 {
- "count": 9611,
+ "count": 9612,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -67277,6 +67277,13 @@
    "era": "modern",
    "file": "eras/modern/011863-treaty-1713-until-1702-spanish-government-given.md",
    "at": "2026-12-01T00:04:52+00:00"
+  },
+  {
+   "slug": "genoese-but-establishment-bourbon-dynasty-1700",
+   "title": "Genoese. But after the establishment of the Bourbon dynasty in 1700, a",
+   "era": "modern",
+   "file": "eras/modern/011864-genoese-but-establishment-bourbon-dynasty-1700.md",
+   "at": "2026-12-01T00:14:48+00:00"
   }
  ]
 }
