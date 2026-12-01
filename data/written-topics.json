@@ -1,5 +1,5 @@
 {
- "count": 9622,
+ "count": 9623,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -67354,6 +67354,13 @@
    "era": "cultures",
    "file": "eras/cultures/011874-chief-sources-information-regarding-asir-notes-made.md",
    "at": "2026-12-01T02:04:33+00:00"
+  },
+  {
+   "slug": "burckhardt-taif-1814-those-french-officers",
+   "title": "J.L. Burckhardt at Taif in 1814 and those of the French officers with",
+   "era": "modern",
+   "file": "eras/modern/011875-burckhardt-taif-1814-those-french-officers.md",
+   "at": "2026-12-01T02:14:38+00:00"
   }
  ]
 }
