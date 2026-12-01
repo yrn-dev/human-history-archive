@@ -1,5 +1,5 @@
 {
- "count": 9690,
+ "count": 9691,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -67830,6 +67830,13 @@
    "era": "cultures",
    "file": "eras/cultures/011942-wood-aspen-very-light-soft-though-tough.md",
    "at": "2026-12-01T15:14:03+00:00"
+  },
+  {
+   "slug": "wood-light-soft-close-grained-but-not-strong-northern",
+   "title": "The wood is light, soft and close-grained, but not strong. In northern",
+   "era": "modern",
+   "file": "eras/modern/011943-wood-light-soft-close-grained-but-not-strong-northern.md",
+   "at": "2026-12-01T15:24:04+00:00"
   }
  ]
 }
