@@ -1,5 +1,5 @@
 {
- "count": 9722,
+ "count": 9723,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -68054,6 +68054,13 @@
    "era": "industrial",
    "file": "eras/industrial/011974-loss-400-deg-ten-hours-98-17-80.md",
    "at": "2026-12-01T21:43:32+00:00"
+  },
+  {
+   "slug": "loss-400-deg-total-bitumen-12-811-18-308",
+   "title": "Loss at 400 deg. on total bitumen.            12.811 \"    18.308 \"",
+   "era": "industrial",
+   "file": "eras/industrial/011975-loss-400-deg-total-bitumen-12-811-18-308.md",
+   "at": "2026-12-01T21:53:35+00:00"
   }
  ]
 }
