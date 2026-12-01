@@ -1,5 +1,5 @@
 {
- "count": 9719,
+ "count": 9720,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -68033,6 +68033,13 @@
    "era": "prehistoric",
    "file": "eras/prehistoric/011971-non-bituminous-organic-matter-983-28.md",
    "at": "2026-12-01T21:13:43+00:00"
+  },
+  {
+   "slug": "portion-total-bitumen-soluble-alcohol-24-11-66",
+   "title": "Portion of total bitumen soluble in alcohol.   8.24  \"    11.66  \"",
+   "era": "industrial",
+   "file": "eras/industrial/011972-portion-total-bitumen-soluble-alcohol-24-11-66.md",
+   "at": "2026-12-01T21:23:37+00:00"
   }
  ]
 }
