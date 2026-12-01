@@ -1,5 +1,5 @@
 {
- "count": 9699,
+ "count": 9700,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -67893,6 +67893,13 @@
    "era": "ancient",
    "file": "eras/ancient/011951-critica-scholiastarum-latinorum-1834-grafenhan-geschichte-der.md",
    "at": "2026-12-01T17:04:01+00:00"
+  },
+  {
+   "slug": "aspern-essling-battle-1809-battle-fought-21st-22nd",
+   "title": "ASPERN-ESSLING, BATTLE OF (1809), a battle fought on the 21st and 22nd",
+   "era": "modern",
+   "file": "eras/modern/011952-aspern-essling-battle-1809-battle-fought-21st-22nd.md",
+   "at": "2026-12-01T18:04:08+00:00"
   }
  ]
 }
