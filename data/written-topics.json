@@ -1,5 +1,5 @@
 {
- "count": 9700,
+ "count": 9701,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -67900,6 +67900,13 @@
    "era": "modern",
    "file": "eras/modern/011952-aspern-essling-battle-1809-battle-fought-21st-22nd.md",
    "at": "2026-12-01T18:04:08+00:00"
+  },
+  {
+   "slug": "time-battle-napoleon-possession-vienna",
+   "title": "At the time of the battle Napoleon was in possession of Vienna, the",
+   "era": "modern",
+   "file": "eras/modern/011953-time-battle-napoleon-possession-vienna.md",
+   "at": "2026-12-01T18:13:55+00:00"
   }
  ]
 }
