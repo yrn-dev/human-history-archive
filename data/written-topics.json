@@ -1,5 +1,5 @@
 {
- "count": 9721,
+ "count": 9722,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -68047,6 +68047,13 @@
    "era": "industrial",
    "file": "eras/industrial/011973-loss-212-deg-65-37.md",
    "at": "2026-12-01T21:33:35+00:00"
+  },
+  {
+   "slug": "loss-400-deg-ten-hours-98-17-80",
+   "title": "Loss at 400 deg. F. in ten hours.              7.98  \"    17.80  \"",
+   "era": "industrial",
+   "file": "eras/industrial/011974-loss-400-deg-ten-hours-98-17-80.md",
+   "at": "2026-12-01T21:43:32+00:00"
   }
  ]
 }
