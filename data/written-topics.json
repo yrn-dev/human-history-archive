@@ -1,5 +1,5 @@
 {
- "count": 9681,
+ "count": 9682,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -67767,6 +67767,13 @@
    "era": "modern",
    "file": "eras/modern/011933-myrsiphyllum-section-medeoloides-also-known-myrsiphyllum.md",
    "at": "2026-12-01T13:34:07+00:00"
+  },
+  {
+   "slug": "samian-peloponnesian-wars-aristoph-acharn-497-shortly",
+   "title": "Samian and Peloponnesian wars (Aristoph. Acharn. 497). Shortly before",
+   "era": "ancient",
+   "file": "eras/ancient/011934-samian-peloponnesian-wars-aristoph-acharn-497-shortly.md",
+   "at": "2026-12-01T13:44:11+00:00"
   }
  ]
 }
