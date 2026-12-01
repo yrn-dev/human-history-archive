@@ -1,5 +1,5 @@
 {
- "count": 9720,
+ "count": 9721,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -68040,6 +68040,13 @@
    "era": "industrial",
    "file": "eras/industrial/011972-portion-total-bitumen-soluble-alcohol-24-11-66.md",
    "at": "2026-12-01T21:23:37+00:00"
+  },
+  {
+   "slug": "loss-212-deg-65-37",
+   "title": "Loss at 212 deg. F.                            0.65  \"     1.37  \"",
+   "era": "industrial",
+   "file": "eras/industrial/011973-loss-212-deg-65-37.md",
+   "at": "2026-12-01T21:33:35+00:00"
   }
  ]
 }
