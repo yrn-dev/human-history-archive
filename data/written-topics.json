@@ -1,5 +1,5 @@
 {
- "count": 9645,
+ "count": 9646,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -67515,6 +67515,13 @@
    "era": "renaissance",
    "file": "eras/renaissance/011897-index-parker-soc-publications-burnet-hist.md",
    "at": "2026-12-01T06:24:41+00:00"
+  },
+  {
+   "slug": "asma-abu-sa-id-abd-ul-malik-ibn-quraib-739-831-arabian",
+   "title": "ASMA'I [Abu Sa'id 'Abd ul-Malik ibn Quraib] (c. 739-831), Arabian",
+   "era": "middle-ages",
+   "file": "eras/middle-ages/011898-asma-abu-sa-id-abd-ul-malik-ibn-quraib-739-831-arabian.md",
+   "at": "2026-12-01T06:34:32+00:00"
   }
  ]
 }
