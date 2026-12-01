@@ -1,5 +1,5 @@
 {
- "count": 9730,
+ "count": 9731,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -68110,6 +68110,13 @@
    "era": "ancient",
    "file": "eras/ancient/011982-see-pauly-wissowa-realencyclopadie-lenz-botanik-der.md",
    "at": "2026-12-01T23:13:25+00:00"
+  },
+  {
+   "slug": "system-pathology",
+   "title": "SYSTEM: Pathology.)",
+   "era": "modern",
+   "file": "eras/modern/011983-system-pathology.md",
+   "at": "2026-12-01T23:24:42+00:00"
   }
  ]
 }
