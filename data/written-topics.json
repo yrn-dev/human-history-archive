@@ -1,5 +1,5 @@
 {
- "count": 9715,
+ "count": 9716,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -68005,6 +68005,13 @@
    "era": "modern",
    "file": "eras/modern/011967-chemical-composition-trinidad-asphalt-been-given---.md",
    "at": "2026-12-01T20:33:56+00:00"
+  },
+  {
+   "slug": "specific-gravity-60-deg-373-071",
+   "title": "Specific gravity at 60 deg. F.                 1.373      1.071",
+   "era": "industrial",
+   "file": "eras/industrial/011968-specific-gravity-60-deg-373-071.md",
+   "at": "2026-12-01T20:43:42+00:00"
   }
  ]
 }
