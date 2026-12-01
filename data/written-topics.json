@@ -1,5 +1,5 @@
 {
- "count": 9624,
+ "count": 9625,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -67368,6 +67368,13 @@
    "era": "modern",
    "file": "eras/modern/011876-voyage-en-arabie-paris-1840.md",
    "at": "2026-12-01T02:24:37+00:00"
+  },
+  {
+   "slug": "asisium-mod-assisi-ancient-town-umbria-lofty-situation",
+   "title": "ASISIUM (mod. Assisi), an ancient town of Umbria, in a lofty situation",
+   "era": "ancient",
+   "file": "eras/ancient/011877-asisium-mod-assisi-ancient-town-umbria-lofty-situation.md",
+   "at": "2026-12-01T02:34:44+00:00"
   }
  ]
 }
