@@ -1,5 +1,5 @@
 {
- "count": 9849,
+ "count": 9850,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -68943,6 +68943,13 @@
    "era": "middle-ages",
    "file": "eras/middle-ages/012102-histoire-des-croisades-ii-pp-465-484-trans-persian.md",
    "at": "2026-12-02T20:26:47+00:00"
+  },
+  {
+   "slug": "assault-lat-ad-saltare-leap-english",
+   "title": "ASSAULT (from Lat. ad, to or on, and saltare, to leap), in English",
+   "era": "middle-ages",
+   "file": "eras/middle-ages/012103-assault-lat-ad-saltare-leap-english.md",
+   "at": "2026-12-02T20:36:49+00:00"
   }
  ]
 }
