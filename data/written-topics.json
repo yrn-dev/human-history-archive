@@ -1,5 +1,5 @@
 {
- "count": 9867,
+ "count": 9868,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -69069,6 +69069,13 @@
    "era": "industrial",
    "file": "eras/industrial/012121-crucible-method-ore-mixed-once-twice.md",
    "at": "2026-12-02T23:46:41+00:00"
+  },
+  {
+   "slug": "litharge",
+   "title": "Litharge  . . . . . . . . 9   \"",
+   "era": "industrial",
+   "file": "eras/industrial/012122-litharge.md",
+   "at": "2026-12-02T23:56:41+00:00"
   }
  ]
 }
