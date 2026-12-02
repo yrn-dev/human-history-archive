@@ -1,5 +1,5 @@
 {
- "count": 9866,
+ "count": 9867,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -69062,6 +69062,13 @@
    "era": "industrial",
    "file": "eras/industrial/012120-when-cold-contents-mould-taken-out-lead-button.md",
    "at": "2026-12-02T23:37:10+00:00"
+  },
+  {
+   "slug": "crucible-method-ore-mixed-once-twice",
+   "title": "In the crucible method the ore is mixed with from once to twice its",
+   "era": "industrial",
+   "file": "eras/industrial/012121-crucible-method-ore-mixed-once-twice.md",
+   "at": "2026-12-02T23:46:41+00:00"
   }
  ]
 }
