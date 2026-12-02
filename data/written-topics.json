@@ -1,5 +1,5 @@
 {
- "count": 9863,
+ "count": 9864,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -69041,6 +69041,13 @@
    "era": "renaissance",
    "file": "eras/renaissance/012117-gold-silver---ores-containing-gold-silver-almost-invariably.md",
    "at": "2026-12-02T23:06:48+00:00"
+  },
+  {
+   "slug": "assay-ore-gold-silver-consists-two-operations",
+   "title": "The assay of an ore for gold or silver consists of two operations. In",
+   "era": "industrial",
+   "file": "eras/industrial/012118-assay-ore-gold-silver-consists-two-operations.md",
+   "at": "2026-12-02T23:16:47+00:00"
   }
  ]
 }
