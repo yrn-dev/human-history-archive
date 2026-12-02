@@ -1,5 +1,5 @@
 {
- "count": 9808,
+ "count": 9809,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -68656,6 +68656,13 @@
    "era": "cultures",
    "file": "eras/cultures/012060-assamese-interesting-race-distinct-origin.md",
    "at": "2026-12-02T13:17:15+00:00"
+  },
+  {
+   "slug": "bengali-used-court-official-language-province",
+   "title": "Bengali was used as the court and official language of the province",
+   "era": "modern",
+   "file": "eras/modern/012061-bengali-used-court-official-language-province.md",
+   "at": "2026-12-02T13:27:21+00:00"
   }
  ]
 }
