@@ -1,5 +1,5 @@
 {
- "count": 9827,
+ "count": 9828,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -68789,6 +68789,13 @@
    "era": "industrial",
    "file": "eras/industrial/012079-1886-eastern-dwars-annexed-bhutan-1874.md",
    "at": "2026-12-02T16:27:16+00:00"
+  },
+  {
+   "slug": "assamese-indo-aryan-language-spoken-assam-valley-1901",
+   "title": "ASSAMESE, the Indo-Aryan language spoken in the Assam valley. In 1901",
+   "era": "modern",
+   "file": "eras/modern/012080-assamese-indo-aryan-language-spoken-assam-valley-1901.md",
+   "at": "2026-12-02T16:37:02+00:00"
   }
  ]
 }
