@@ -1,5 +1,5 @@
 {
- "count": 9805,
+ "count": 9806,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -68635,6 +68635,13 @@
    "era": "industrial",
    "file": "eras/industrial/012057-hill-tippera-trade-through-chittagong-increasing-owing.md",
    "at": "2026-12-02T12:47:10+00:00"
+  },
+  {
+   "slug": "inhabitants---the-total-population-assam-according-census",
+   "title": "Inhabitants.--The total population of Assam, according to the census",
+   "era": "modern",
+   "file": "eras/modern/012058-inhabitants---the-total-population-assam-according-census.md",
+   "at": "2026-12-02T12:57:25+00:00"
   }
  ]
 }
