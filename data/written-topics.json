@@ -1,5 +1,5 @@
 {
- "count": 9799,
+ "count": 9800,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -68593,6 +68593,13 @@
    "era": "industrial",
    "file": "eras/industrial/012051-railways---the-assam-bengal-railway-runs-seaport.md",
    "at": "2026-12-02T11:47:26+00:00"
+  },
+  {
+   "slug": "chittagong-surma-valley-thence-across-hills",
+   "title": "Chittagong to the Surma valley, and thence across the hills to",
+   "era": "industrial",
+   "file": "eras/industrial/012052-chittagong-surma-valley-thence-across-hills.md",
+   "at": "2026-12-02T11:57:31+00:00"
   }
  ]
 }
