@@ -1,5 +1,5 @@
 {
- "count": 9734,
+ "count": 9735,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -68138,6 +68138,13 @@
    "era": "modern",
    "file": "eras/modern/011986-aspiroz-manuel-de-1836-1905-mexican-statesman-diplomatist.md",
    "at": "2026-12-02T00:03:33+00:00"
+  },
+  {
+   "slug": "maximilian-1867-establishment-republic",
+   "title": "Maximilian, and in 1867, on the establishment of the republic, was",
+   "era": "modern",
+   "file": "eras/modern/011987-maximilian-1867-establishment-republic.md",
+   "at": "2026-12-02T00:13:31+00:00"
   }
  ]
 }
