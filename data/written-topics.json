@@ -1,5 +1,5 @@
 {
- "count": 9801,
+ "count": 9802,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -68607,6 +68607,13 @@
    "era": "modern",
    "file": "eras/modern/012053-dibrugarh-head-brahmaputra-valley-branch.md",
    "at": "2026-12-02T12:07:14+00:00"
+  },
+  {
+   "slug": "gauhati-lower-down-brahmaputra-hill-section-line",
+   "title": "Gauhati lower down the Brahmaputra. The hill section of this line was",
+   "era": "industrial",
+   "file": "eras/industrial/012054-gauhati-lower-down-brahmaputra-hill-section-line.md",
+   "at": "2026-12-02T12:17:13+00:00"
   }
  ]
 }
