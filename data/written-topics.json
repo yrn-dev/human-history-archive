@@ -1,5 +1,5 @@
 {
- "count": 9797,
+ "count": 9798,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -68579,6 +68579,13 @@
    "era": "industrial",
    "file": "eras/industrial/012049-tea-garden-coolies---the-labour-required-tea-gardens.md",
    "at": "2026-12-02T11:27:20+00:00"
+  },
+  {
+   "slug": "act-vi-1901-act-maximum-term-labour",
+   "title": "Act VI. of 1901. Under this act the maximum term of the labour",
+   "era": "modern",
+   "file": "eras/modern/012050-act-vi-1901-act-maximum-term-labour.md",
+   "at": "2026-12-02T11:37:21+00:00"
   }
  ]
 }
