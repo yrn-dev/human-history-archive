@@ -1,5 +1,5 @@
 {
- "count": 9864,
+ "count": 9865,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -69048,6 +69048,13 @@
    "era": "industrial",
    "file": "eras/industrial/012118-assay-ore-gold-silver-consists-two-operations.md",
    "at": "2026-12-02T23:16:47+00:00"
+  },
+  {
+   "slug": "but-very-low-grade-ores-one-two-sometimes-even-four",
+   "title": "\"A.T.,\" but in very low-grade ores one, two, and sometimes even four",
+   "era": "ancient",
+   "file": "eras/ancient/012119-but-very-low-grade-ores-one-two-sometimes-even-four.md",
+   "at": "2026-12-02T23:26:38+00:00"
   }
  ]
 }
