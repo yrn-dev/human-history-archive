@@ -1,5 +1,5 @@
 {
- "count": 9933,
+ "count": 9934,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -69531,6 +69531,13 @@
    "era": "ancient",
    "file": "eras/ancient/012187-jewish-encyclopaedia-hasidim-dubnow.md",
    "at": "2026-12-03T11:26:05+00:00"
+  },
+  {
+   "slug": "assignats-lat-assignatus-assigned-form-paper-money",
+   "title": "ASSIGNATS (from Lat. assignatus, assigned), a form of paper-money",
+   "era": "modern",
+   "file": "eras/modern/012188-assignats-lat-assignatus-assigned-form-paper-money.md",
+   "at": "2026-12-03T11:36:53+00:00"
   }
  ]
 }
