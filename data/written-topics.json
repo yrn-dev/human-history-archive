@@ -1,5 +1,5 @@
 {
- "count": 9935,
+ "count": 9936,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -69545,6 +69545,13 @@
    "era": "modern",
    "file": "eras/modern/012189-first-issue-made-400-000-000-francs-worth-assignats-each.md",
    "at": "2026-12-03T11:46:10+00:00"
+  },
+  {
+   "slug": "1790-interest-reduced-treasury-again",
+   "title": "In 1790 the interest was reduced to 3%, and as the treasury had again",
+   "era": "modern",
+   "file": "eras/modern/012190-1790-interest-reduced-treasury-again.md",
+   "at": "2026-12-03T12:06:17+00:00"
   }
  ]
 }
