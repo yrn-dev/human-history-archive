@@ -1,5 +1,5 @@
 {
- "count": 9936,
+ "count": 9937,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -69552,6 +69552,13 @@
    "era": "modern",
    "file": "eras/modern/012190-1790-interest-reduced-treasury-again.md",
    "at": "2026-12-03T12:06:17+00:00"
+  },
+  {
+   "slug": "convention-3rd-may-1793-absurd-maximum-decree",
+   "title": "Convention on the 3rd of May 1793 of the absurd \"maximum.\" The decree",
+   "era": "modern",
+   "file": "eras/modern/012191-convention-3rd-may-1793-absurd-maximum-decree.md",
+   "at": "2026-12-03T12:16:03+00:00"
   }
  ]
 }
