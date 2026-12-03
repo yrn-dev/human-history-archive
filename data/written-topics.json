@@ -1,5 +1,5 @@
 {
- "count": 9980,
+ "count": 9981,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -69860,6 +69860,13 @@
    "era": "modern",
    "file": "eras/modern/012234-hume-there-express-question-what-distinct-principles.md",
    "at": "2026-12-03T20:05:38+00:00"
+  },
+  {
+   "slug": "association-ideas-title-supplementary-chapter",
+   "title": "\"Association of Ideas\" as the title of a supplementary chapter",
+   "era": "modern",
+   "file": "eras/modern/012235-association-ideas-title-supplementary-chapter.md",
+   "at": "2026-12-03T20:15:36+00:00"
   }
  ]
 }
