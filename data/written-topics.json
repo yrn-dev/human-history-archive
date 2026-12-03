@@ -1,5 +1,5 @@
 {
- "count": 9903,
+ "count": 9904,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -69321,6 +69321,13 @@
    "era": "middle-ages",
    "file": "eras/middle-ages/012157-asser-asserius-menevensis-910-english-bishop-author.md",
    "at": "2026-12-03T06:16:20+00:00"
+  },
+  {
+   "slug": "sherborne-900-his-death-recorded-anglo-saxon",
+   "title": "Sherborne before 900, and his death is recorded in the Anglo-Saxon",
+   "era": "middle-ages",
+   "file": "eras/middle-ages/012158-sherborne-900-his-death-recorded-anglo-saxon.md",
+   "at": "2026-12-03T06:26:17+00:00"
   }
  ]
 }
