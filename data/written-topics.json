@@ -1,5 +1,5 @@
 {
- "count": 9883,
+ "count": 9884,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -69181,6 +69181,13 @@
    "era": "industrial",
    "file": "eras/industrial/012137-permanganate-bichromate-solution-standardized-dissolving.md",
    "at": "2026-12-03T02:26:32+00:00"
+  },
+  {
+   "slug": "reaction-case-ferrous-sulphate---",
+   "title": "The reaction in case of ferrous sulphate is:--",
+   "era": "industrial",
+   "file": "eras/industrial/012138-reaction-case-ferrous-sulphate---.md",
+   "at": "2026-12-03T02:36:32+00:00"
   }
  ]
 }
