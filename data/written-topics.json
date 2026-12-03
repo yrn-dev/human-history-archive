@@ -1,5 +1,5 @@
 {
- "count": 9999,
+ "count": 10000,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -69993,6 +69993,13 @@
    "era": "modern",
    "file": "eras/modern/012253-david-hartley-his-observations-man-published-1749-eleven.md",
    "at": "2026-12-03T23:15:29+00:00"
+  },
+  {
+   "slug": "inquiry-hume-opened-path-all-investigations",
+   "title": "Inquiry, of Hume), opened the path for all the investigations of",
+   "era": "modern",
+   "file": "eras/modern/012254-inquiry-hume-opened-path-all-investigations.md",
+   "at": "2026-12-03T23:25:30+00:00"
   }
  ]
 }
