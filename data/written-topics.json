@@ -1,5 +1,5 @@
 {
- "count": 10001,
+ "count": 10002,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70007,6 +70007,13 @@
    "era": "modern",
    "file": "eras/modern/012255-hartley-himself-all-his-paternal-interest-doctrine.md",
    "at": "2026-12-03T23:35:58+00:00"
+  },
+  {
+   "slug": "hartley-sought-principle-synthesis-explain-complexity",
+   "title": "Hartley sought for a principle of synthesis to explain the complexity",
+   "era": "industrial",
+   "file": "eras/industrial/012256-hartley-sought-principle-synthesis-explain-complexity.md",
+   "at": "2026-12-03T23:45:36+00:00"
   }
  ]
 }
