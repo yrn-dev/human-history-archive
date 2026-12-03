@@ -1,5 +1,5 @@
 {
- "count": 9949,
+ "count": 9950,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -69643,6 +69643,13 @@
    "era": "modern",
    "file": "eras/modern/012203-pop-1901-town-5338-commune-17-240-town-occupies-fine.md",
    "at": "2026-12-03T14:15:55+00:00"
+  },
+  {
+   "slug": "franciscan-monastery-lower-upper-church-st-francis",
+   "title": "Franciscan monastery and the lower and upper church of St Francis were",
+   "era": "middle-ages",
+   "file": "eras/middle-ages/012204-franciscan-monastery-lower-upper-church-st-francis.md",
+   "at": "2026-12-03T14:25:53+00:00"
   }
  ]
 }
