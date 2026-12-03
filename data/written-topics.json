@@ -1,5 +1,5 @@
 {
- "count": 9998,
+ "count": 9999,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -69986,6 +69986,13 @@
    "era": "ancient",
    "file": "eras/ancient/012252-human-nature-other-inquirers-same-time.md",
    "at": "2026-12-03T23:05:38+00:00"
+  },
+  {
+   "slug": "david-hartley-his-observations-man-published-1749-eleven",
+   "title": "David Hartley in his Observations on Man, published in 1749 (eleven",
+   "era": "modern",
+   "file": "eras/modern/012253-david-hartley-his-observations-man-published-1749-eleven.md",
+   "at": "2026-12-03T23:15:29+00:00"
   }
  ]
 }
