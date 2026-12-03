@@ -1,5 +1,5 @@
 {
- "count": 9921,
+ "count": 9922,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -69447,6 +69447,13 @@
    "era": "modern",
    "file": "eras/modern/012175-creditors-debtor-either-secured-unsecured-secured.md",
    "at": "2026-12-03T09:26:18+00:00"
+  },
+  {
+   "slug": "assets-divisible-legal-assets-equitable-assets",
+   "title": "Assets are divisible into legal assets and equitable assets, and the",
+   "era": "modern",
+   "file": "eras/modern/012176-assets-divisible-legal-assets-equitable-assets.md",
+   "at": "2026-12-03T09:36:14+00:00"
   }
  ]
 }
