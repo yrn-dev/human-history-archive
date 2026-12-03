@@ -1,5 +1,5 @@
 {
- "count": 9869,
+ "count": 9870,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -69083,6 +69083,13 @@
    "era": "industrial",
    "file": "eras/industrial/012123-mixture-charged-round-clay-crucible-100-mm-125.md",
    "at": "2026-12-03T00:06:46+00:00"
+  },
+  {
+   "slug": "process-cupellation-briefly-follows---the-gold-alloy",
+   "title": "The process of cupellation is briefly as follows:--The gold alloy is",
+   "era": "industrial",
+   "file": "eras/industrial/012124-process-cupellation-briefly-follows---the-gold-alloy.md",
+   "at": "2026-12-03T00:16:41+00:00"
   }
  ]
 }
