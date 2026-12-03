@@ -1,5 +1,5 @@
 {
- "count": 9966,
+ "count": 9967,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -69762,6 +69762,13 @@
    "era": "industrial",
    "file": "eras/industrial/012220-substituted-but-common-law-procedure-act-1860-no-quare.md",
    "at": "2026-12-03T17:16:06+00:00"
+  },
+  {
+   "slug": "assize-mort-ancestor-writ-which-lay-where-plaintiff",
+   "title": "Assize of mort d'ancestor was a writ which lay where a plaintiff",
+   "era": "middle-ages",
+   "file": "eras/middle-ages/012221-assize-mort-ancestor-writ-which-lay-where-plaintiff.md",
+   "at": "2026-12-03T17:25:47+00:00"
   }
  ]
 }
