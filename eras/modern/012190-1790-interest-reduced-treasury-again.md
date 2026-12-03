@@ -1,0 +1,32 @@
+# Financial Systems and Treasury Management
+
+The history of treasury management and currency issuance across various civilizations demonstrates a recurring tension between the need for liquid capital and the risks of depreciation and bankruptcy. From the ancient Roman *as* to the national banking systems of the United States and the revolutionary finance of France, the stability of a state's treasury has often dictated its economic health.
+
+## Ancient Roman Currency and the *As*
+In ancient Rome, the first introduction of coined money is attributed to Servius Tullius. The earliest medium of exchange in Italy was cattle, a fact reflected in the word for money, *pecunia* (from *pecus*, meaning cattle). The original Roman coin, the *as*, was initially an irregular oblong bar of *aes*—an alloy of lead, tin, and copper—known as *as libralis* because it nominally weighed 12 ounces (though it actually weighed 10). These early coins, termed *aes rude*, were stamped with images of a sow, ox, or sheep.
+
+As the Roman state evolved, the *as* transitioned to a round shape, featuring a ship's prow on one side and the double head of Janus on the other. However, the treasury was frequently exhausted by conflict. The First Punic War led to the reduction of the *as* to 2 ounces, and the Second Punic War further reduced it to 1 ounce. By 89 B.C., the Papirian law reduced the weight to half an ounce, and under Antony, Lepidus, and Octavian, it fell to one-third of an ounce. By the time of the emperor Severus, the weight was lowered again to approximately 5/24 of an ounce. In the era of the commonwealth and empire, the term *aes grave* was used to distinguish the old *as* from these depreciated coins.
+
+## Revolutionary French Finance and the Assignats
+During the French revolutionary period, the state faced severe treasury exhaustion. In 1790, interest was reduced to 3%, and a second issue of *assignats* was decided upon. These notes were decreed as legal tender, and public departments were instructed to treat them as equivalents to metallic money. This second issue totaled 800,000,000 francs and carried no interest. Although a decree solemnly declared that the maximum issue would never exceed 1,200,000,000 francs, this pledge was broken, and further issues pushed the total to 3,750,000,000 francs.
+
+This over-issuance caused instant depreciation; a note with a nominal value of 100 francs sank to less than 20 francs in coin. The government attempted to halt this through protective legislation. On August 1, 1793, a penalty of six years' imprisonment was established for those who sold specie for a larger quantity of *assignats* or stipulated different prices based on the payment method. For a second offense, the penalty rose to twenty years' imprisonment, which was later substituted by the death penalty on May 10, 1794. These severe laws were repealed after the fall of Robespierre.
+
+Despite these measures, the value of *assignats* continued to decline until the ratio to specie reached six to one. On May 3, 1793, the Convention passed the "maximum," requiring corn-dealers and farmers to declare their stocks and sell only in recognized markets, with a maximum price fixed by law. No person could hold more than a one-month supply. However, further issues of currency stultified these measures. By June 1794, total *assignats* reached nearly 8,000,000,000, while only 2,464,000,000 had been returned to the treasury and destroyed. The extension of the "maximum" to all commodities paralyzed trade and closed manufacturing establishments.
+
+## United States National Banking
+The national banking system of the United States utilized a system of circulating notes backed by government bonds. Banks could deposit United States bonds with the treasurer—up to an amount not exceeding the bank's capital stock—and receive circulation equal to 90% of the bonds' par-value. By law, any established bank had to invest at least one-third of its capital in bonds, a requirement reduced to 25% (with a maximum mandatory requirement of $50,000) in 1874.
+
+These notes were taxed at 1% per annum. Critics described the banks' profit as "double interest," as banks received interest on the bonds held by the treasury while simultaneously lending their notes to the public. However, profits were offset by the 1% tax, the fact that notes could not be issued to full par-value, and the necessity of maintaining reserves in gold or other lawful money for redemption. Following the suspension of specie payments at the end of 1861 and the issuance of government paper-money, gold ceased to be a medium of exchange (except in California). Bank-notes were then redeemed in government paper, and their gold-value fluctuated with that of government notes until the national treasury resumed specie payments on January 1, 1879.
+
+## Other Treasury and Financial Observations
+In Japan, during the Empo era (1673-1680), repeated famines reduced tax yields and necessitated relief measures. While a proposal to debase gold coinage was submitted, it was not officially accepted. In 1659, the treasury was destroyed by fire, and the melted gold coin was recast into pieces stamped "To be used only in cases of national emergency," totaling 160,000 ryo. Records indicate that the fifth shogun began his power with 3,850,000 gold ryo in the treasury, though this sum was depleted by the extravagance of Tsunayoshi.
+
+In Athens, the judicial system presented risks to the treasury; informers often sought the confiscation of wealthy citizens' property, knowing that large tribunals were frequently tempted to decide cases in the interests of the treasury.
+
+In later Italian history, Luigi Luzzatti served as minister of the treasury. In 1891, he abolished the system of frequent bank-note clearings between state banks, which facilitated the duplication of paper currency and contributed to the bank crisis of 1893. He later helped save the bank of Naples from failure through legislation in 1896.
+
+## Sources
+Compiled from: britannica11 vol04a arundel to athens, britannica11 vol02c banks to bassoon, a history of the japanese people, britannica11 vol10a greek law to ground squirrel, britannica11 vol08a dagupan to david, britannica11 vol12a home daniel to hortensius, britannica11 vol17b luray cavern to mackinac, britannica11 vol06a coquelin to costume
+---
+*Written by the AI Librarian strictly from the public-domain books of the archive. Topic memory: data/written-topics.json*
