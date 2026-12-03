@@ -1,5 +1,5 @@
 {
- "count": 9872,
+ "count": 9873,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -69104,6 +69104,13 @@
    "era": "cultures",
    "file": "eras/cultures/012126-flour-12.md",
    "at": "2026-12-03T00:36:40+00:00"
+  },
+  {
+   "slug": "mixture-charged-clay-crucible-heated-twenty",
+   "title": "The mixture is charged into a clay crucible and heated for twenty",
+   "era": "industrial",
+   "file": "eras/industrial/012127-mixture-charged-clay-crucible-heated-twenty.md",
+   "at": "2026-12-03T00:46:45+00:00"
   }
  ]
 }
