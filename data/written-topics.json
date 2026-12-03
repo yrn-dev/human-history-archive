@@ -1,5 +1,5 @@
 {
- "count": 9927,
+ "count": 9928,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -69489,6 +69489,13 @@
    "era": "modern",
    "file": "eras/modern/012181-marshalling-assets-few-examples-principal-cases.md",
    "at": "2026-12-03T10:26:11+00:00"
+  },
+  {
+   "slug": "less-strict-sense-term-assets-asset-used",
+   "title": "In a less strict sense, the term \"assets,\" or \"an asset,\" is used",
+   "era": "modern",
+   "file": "eras/modern/012182-less-strict-sense-term-assets-asset-used.md",
+   "at": "2026-12-03T10:36:11+00:00"
   }
  ]
 }
