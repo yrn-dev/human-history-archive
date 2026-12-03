@@ -1,5 +1,5 @@
 {
- "count": 9888,
+ "count": 9889,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -69216,6 +69216,13 @@
    "era": "modern",
    "file": "eras/modern/012142-vols-folio-rome-1737-1746-bibliotheca-first-three.md",
    "at": "2026-12-03T03:46:27+00:00"
+  },
+  {
+   "slug": "syrian-allied-mss-orthodox-nestorian-jacobite-arabian",
+   "title": "Syrian and allied MSS., orthodox, Nestorian and Jacobite; (2) Arabian",
+   "era": "cultures",
+   "file": "eras/cultures/012143-syrian-allied-mss-orthodox-nestorian-jacobite-arabian.md",
+   "at": "2026-12-03T03:56:36+00:00"
   }
  ]
 }
