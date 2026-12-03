@@ -1,5 +1,5 @@
 {
- "count": 9879,
+ "count": 9880,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -69153,6 +69153,13 @@
    "era": "modern",
    "file": "eras/modern/012133-when-potassium-iodide-added-solution-cupric-acetate.md",
    "at": "2026-12-03T01:46:33+00:00"
+  },
+  {
+   "slug": "iron---the-methods-used-assay-iron-volumetric",
+   "title": "Iron.--The methods used in the assay for iron are volumetric, and are",
+   "era": "industrial",
+   "file": "eras/industrial/012134-iron---the-methods-used-assay-iron-volumetric.md",
+   "at": "2026-12-03T01:56:38+00:00"
   }
  ]
 }
