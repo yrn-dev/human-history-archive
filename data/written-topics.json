@@ -1,5 +1,5 @@
 {
- "count": 9875,
+ "count": 9876,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -69125,6 +69125,13 @@
    "era": "industrial",
    "file": "eras/industrial/012129-copper---the-fire-assay-copper-ores-abandoned-years-ago.md",
    "at": "2026-12-03T01:06:41+00:00"
+  },
+  {
+   "slug": "10-12-holes-mm-diameter-evenly-distributed-surfaces",
+   "title": "10 to 12 holes 5 mm. in diameter, evenly distributed over the surfaces",
+   "era": "industrial",
+   "file": "eras/industrial/012130-10-12-holes-mm-diameter-evenly-distributed-surfaces.md",
+   "at": "2026-12-03T01:16:32+00:00"
   }
  ]
 }
