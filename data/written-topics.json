@@ -1,5 +1,5 @@
 {
- "count": 9884,
+ "count": 9885,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -69188,6 +69188,13 @@
    "era": "industrial",
    "file": "eras/industrial/012138-reaction-case-ferrous-sulphate---.md",
    "at": "2026-12-03T02:36:32+00:00"
+  },
+  {
+   "slug": "63-parts-weight-oxalic-acid-equal-56-parts-weight-metallic",
+   "title": "63 parts by weight of oxalic acid equal 56 parts by weight of metallic",
+   "era": "industrial",
+   "file": "eras/industrial/012139-63-parts-weight-oxalic-acid-equal-56-parts-weight-metallic.md",
+   "at": "2026-12-03T02:46:30+00:00"
   }
  ]
 }
