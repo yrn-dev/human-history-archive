@@ -1,5 +1,5 @@
 {
- "count": 9877,
+ "count": 9878,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -69139,6 +69139,13 @@
    "era": "industrial",
    "file": "eras/industrial/012131-cooling-little-water-added-then-few-grammes.md",
    "at": "2026-12-03T01:26:38+00:00"
+  },
+  {
+   "slug": "water-added-soon-gangue-copper-particles",
+   "title": "Water is added, and as soon as the gangue and copper particles have",
+   "era": "industrial",
+   "file": "eras/industrial/012132-water-added-soon-gangue-copper-particles.md",
+   "at": "2026-12-03T01:36:40+00:00"
   }
  ]
 }
