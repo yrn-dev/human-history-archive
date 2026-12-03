@@ -1,5 +1,5 @@
 {
- "count": 9892,
+ "count": 9893,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -69244,6 +69244,13 @@
    "era": "modern",
    "file": "eras/modern/012146-joseph-aloysius-brother-joseph-simon-professor-oriental.md",
    "at": "2026-12-03T04:26:22+00:00"
+  },
+  {
+   "slug": "orientalium-catalogus-flor-1742-fol-his-acta-ss-martyrum",
+   "title": "Orientalium Catalogus (Flor. 1742), fol., and his Acta SS. Martyrum",
+   "era": "modern",
+   "file": "eras/modern/012147-orientalium-catalogus-flor-1742-fol-his-acta-ss-martyrum.md",
+   "at": "2026-12-03T04:36:25+00:00"
   }
  ]
 }
