@@ -1,5 +1,5 @@
 {
- "count": 9957,
+ "count": 9958,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -69699,6 +69699,13 @@
    "era": "ancient",
    "file": "eras/ancient/012211-historical-documents-vol-pp-179-258-remains-mummies.md",
    "at": "2026-12-03T15:45:54+00:00"
+  },
+  {
+   "slug": "plotinus-founder-neo-platonism-205-270-4th",
+   "title": "Plotinus, the founder of Neo-Platonism (A.D. 205-270). From the 4th",
+   "era": "ancient",
+   "file": "eras/ancient/012212-plotinus-founder-neo-platonism-205-270-4th.md",
+   "at": "2026-12-03T15:55:49+00:00"
   }
  ]
 }
