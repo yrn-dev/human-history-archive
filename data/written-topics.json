@@ -1,5 +1,5 @@
 {
- "count": 9911,
+ "count": 9912,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -69377,6 +69377,13 @@
    "era": "modern",
    "file": "eras/modern/012165-assessment-policy-life-insurance-policy-issued-fixed.md",
    "at": "2026-12-03T07:46:15+00:00"
+  },
+  {
+   "slug": "assessor-lat-assessare-assidere-sit-roman-term",
+   "title": "ASSESSOR (Lat. assessare, assidere, to sit by), a Roman term",
+   "era": "ancient",
+   "file": "eras/ancient/012166-assessor-lat-assessare-assidere-sit-roman-term.md",
+   "at": "2026-12-03T07:56:16+00:00"
   }
  ]
 }
