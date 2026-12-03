@@ -1,5 +1,5 @@
 {
- "count": 9882,
+ "count": 9883,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -69174,6 +69174,13 @@
    "era": "industrial",
    "file": "eras/industrial/012136-reduction-stannous-chloride-solution-ore.md",
    "at": "2026-12-03T02:16:30+00:00"
+  },
+  {
+   "slug": "permanganate-bichromate-solution-standardized-dissolving",
+   "title": "The permanganate or bichromate solution is standardized by dissolving",
+   "era": "industrial",
+   "file": "eras/industrial/012137-permanganate-bichromate-solution-standardized-dissolving.md",
+   "at": "2026-12-03T02:26:32+00:00"
   }
  ]
 }
