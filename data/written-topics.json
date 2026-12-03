@@ -1,5 +1,5 @@
 {
- "count": 9880,
+ "count": 9881,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -69160,6 +69160,13 @@
    "era": "industrial",
    "file": "eras/industrial/012134-iron---the-methods-used-assay-iron-volumetric.md",
    "at": "2026-12-03T01:56:38+00:00"
+  },
+  {
+   "slug": "reduction-metallic-zinc-grammes-granulated",
+   "title": "In the reduction by metallic zinc, about 3 grammes of granulated or",
+   "era": "industrial",
+   "file": "eras/industrial/012135-reduction-metallic-zinc-grammes-granulated.md",
+   "at": "2026-12-03T02:06:35+00:00"
   }
  ]
 }
