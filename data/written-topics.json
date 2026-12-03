@@ -1,5 +1,5 @@
 {
- "count": 9881,
+ "count": 9882,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -69167,6 +69167,13 @@
    "era": "industrial",
    "file": "eras/industrial/012135-reduction-metallic-zinc-grammes-granulated.md",
    "at": "2026-12-03T02:06:35+00:00"
+  },
+  {
+   "slug": "reduction-stannous-chloride-solution-ore",
+   "title": "In the reduction by stannous chloride the solution of the ore in the",
+   "era": "industrial",
+   "file": "eras/industrial/012136-reduction-stannous-chloride-solution-ore.md",
+   "at": "2026-12-03T02:16:30+00:00"
   }
  ]
 }
