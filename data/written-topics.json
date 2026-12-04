@@ -1,5 +1,5 @@
 {
- "count": 10080,
+ "count": 10081,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70560,6 +70560,13 @@
    "era": "ancient",
    "file": "eras/ancient/012334-see-also-layard-discoveries-ruins-nineveh.md",
    "at": "2026-12-04T12:52:58+00:00"
+  },
+  {
+   "slug": "assur-primitive-capital-assyria-now-represented-mounds",
+   "title": "ASSUR, the primitive capital of Assyria, now represented by the mounds",
+   "era": "ancient",
+   "file": "eras/ancient/012335-assur-primitive-capital-assyria-now-represented-mounds.md",
+   "at": "2026-12-04T13:12:53+00:00"
   }
  ]
 }
