@@ -1,5 +1,5 @@
 {
- "count": 10010,
+ "count": 10011,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70070,6 +70070,13 @@
    "era": "modern",
    "file": "eras/modern/012264-wolff-kant-inquiry-foundations-knowledge-agreeing.md",
    "at": "2026-12-04T01:05:24+00:00"
+  },
+  {
+   "slug": "beneke-psychology-also-more-recent-inquiries-conducted",
+   "title": "Beneke's psychology also, and in more recent inquiries conducted",
+   "era": "modern",
+   "file": "eras/modern/012265-beneke-psychology-also-more-recent-inquiries-conducted.md",
+   "at": "2026-12-04T01:15:27+00:00"
   }
  ]
 }
