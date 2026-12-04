@@ -1,5 +1,5 @@
 {
- "count": 10021,
+ "count": 10022,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70147,6 +70147,13 @@
    "era": "modern",
    "file": "eras/modern/012275-similarity----present-actions-sensation-thoughts-emotions-tend.md",
    "at": "2026-12-04T02:43:25+00:00"
+  },
+  {
+   "slug": "statement-destructive-title-law-because",
+   "title": "This statement is destructive of the title of the law, because it",
+   "era": "ancient",
+   "file": "eras/ancient/012276-statement-destructive-title-law-because.md",
+   "at": "2026-12-04T02:53:20+00:00"
   }
  ]
 }
