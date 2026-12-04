@@ -1,5 +1,5 @@
 {
- "count": 10038,
+ "count": 10039,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70266,6 +70266,13 @@
    "era": "modern",
    "file": "eras/modern/012292-descriptive-explanatory-lond-1894-morgan-introd.md",
    "at": "2026-12-04T05:33:37+00:00"
+  },
+  {
+   "slug": "claparede-association-des-idees-1903-associationism",
+   "title": "Claparede, L'Association des idees (1903). For associationism in",
+   "era": "modern",
+   "file": "eras/modern/012293-claparede-association-des-idees-1903-associationism.md",
+   "at": "2026-12-04T05:43:15+00:00"
   }
  ]
 }
