@@ -1,5 +1,5 @@
 {
- "count": 10100,
+ "count": 10101,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70700,6 +70700,13 @@
    "era": "ancient",
    "file": "eras/ancient/012354-thebes-shortly-afterwards-necho-satrap-sais-two-others.md",
    "at": "2026-12-04T16:42:41+00:00"
+  },
+  {
+   "slug": "tanuat-amon-entered-upper-egypt-where-general-revolt-against",
+   "title": "(Tanuat-Amon) entered Upper Egypt, where a general revolt against",
+   "era": "ancient",
+   "file": "eras/ancient/012355-tanuat-amon-entered-upper-egypt-where-general-revolt-against.md",
+   "at": "2026-12-04T16:52:39+00:00"
   }
  ]
 }
