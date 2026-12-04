@@ -1,5 +1,5 @@
 {
- "count": 10123,
+ "count": 10124,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70861,6 +70861,13 @@
    "era": "ancient",
    "file": "eras/ancient/012377-arastae-clitophon-hipparchus-eryxias-letters-definitions-but.md",
    "at": "2026-12-04T20:42:30+00:00"
+  },
+  {
+   "slug": "phaedrus-gorgias-phaedo-second-marked-dialectic",
+   "title": "Phaedrus, Gorgias, Phaedo; (2) the second, marked by dialectic",
+   "era": "ancient",
+   "file": "eras/ancient/012378-phaedrus-gorgias-phaedo-second-marked-dialectic.md",
+   "at": "2026-12-04T20:52:30+00:00"
   }
  ]
 }
