@@ -1,5 +1,5 @@
 {
- "count": 10126,
+ "count": 10127,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70882,6 +70882,13 @@
    "era": "ancient",
    "file": "eras/ancient/012380-philebus-symposium-republic-timaeus-critias-work-followed.md",
    "at": "2026-12-04T21:12:26+00:00"
+  },
+  {
+   "slug": "latin-translation-commentary-his-last-work-lexicon",
+   "title": "Latin translation and commentary. His last work was the Lexicon",
+   "era": "modern",
+   "file": "eras/modern/012381-latin-translation-commentary-his-last-work-lexicon.md",
+   "at": "2026-12-04T21:22:24+00:00"
   }
  ]
 }
