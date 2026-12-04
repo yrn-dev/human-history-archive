@@ -1,5 +1,5 @@
 {
- "count": 10039,
+ "count": 10040,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70273,6 +70273,13 @@
    "era": "modern",
    "file": "eras/modern/012293-claparede-association-des-idees-1903-associationism.md",
    "at": "2026-12-04T05:43:15+00:00"
+  },
+  {
+   "slug": "greek-philosophy-see-beare-greek-theories-elementary",
+   "title": "Greek philosophy see J.I. Beare, Greek Theories of Elementary",
+   "era": "ancient",
+   "file": "eras/ancient/012294-greek-philosophy-see-beare-greek-theories-elementary.md",
+   "at": "2026-12-04T05:53:21+00:00"
   }
  ]
 }
