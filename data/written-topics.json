@@ -1,5 +1,5 @@
 {
- "count": 10068,
+ "count": 10069,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70476,6 +70476,13 @@
    "era": "middle-ages",
    "file": "eras/middle-ages/012322-church-belief-resurrection-bodily-assumption.md",
    "at": "2026-12-04T10:52:56+00:00"
+  },
+  {
+   "slug": "welte-kirchenlexikon-marienfeste-catholic",
+   "title": "Welte, Kirchenlexikon, s. \"Marienfeste\"; The Catholic",
+   "era": "middle-ages",
+   "file": "eras/middle-ages/012323-welte-kirchenlexikon-marienfeste-catholic.md",
+   "at": "2026-12-04T11:02:56+00:00"
   }
  ]
 }
