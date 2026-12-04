@@ -1,5 +1,5 @@
 {
- "count": 10040,
+ "count": 10041,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70280,6 +70280,13 @@
    "era": "ancient",
    "file": "eras/ancient/012294-greek-philosophy-see-beare-greek-theories-elementary.md",
    "at": "2026-12-04T05:53:21+00:00"
+  },
+  {
+   "slug": "phaedo-part-doctrine-greek-anamnaesis-thus-we",
+   "title": "(Phaedo), as part of the doctrine of [Greek: anamnaesis]; thus we",
+   "era": "ancient",
+   "file": "eras/ancient/012295-phaedo-part-doctrine-greek-anamnaesis-thus-we.md",
+   "at": "2026-12-04T06:03:14+00:00"
   }
  ]
 }
