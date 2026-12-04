@@ -1,5 +1,5 @@
 {
- "count": 10061,
+ "count": 10062,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70427,6 +70427,13 @@
    "era": "ancient",
    "file": "eras/ancient/012315-jewish-colony-see-sayce-cowley-aramaic-papyri.md",
    "at": "2026-12-04T09:23:05+00:00"
+  },
+  {
+   "slug": "1875-see-further-contract-pleading-tort",
+   "title": "1875. (See further CONTRACT; PLEADING and TORT.)",
+   "era": "industrial",
+   "file": "eras/industrial/012316-1875-see-further-contract-pleading-tort.md",
+   "at": "2026-12-04T09:43:00+00:00"
   }
  ]
 }
