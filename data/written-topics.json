@@ -1,5 +1,5 @@
 {
- "count": 10060,
+ "count": 10061,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70420,6 +70420,13 @@
    "era": "ancient",
    "file": "eras/ancient/012314-assuan-times-peace-entrepot-considerable-trade.md",
    "at": "2026-12-04T09:13:05+00:00"
+  },
+  {
+   "slug": "jewish-colony-see-sayce-cowley-aramaic-papyri",
+   "title": "For the Jewish colony see A.H. Sayce and A.E. Cowley, Aramaic Papyri",
+   "era": "ancient",
+   "file": "eras/ancient/012315-jewish-colony-see-sayce-cowley-aramaic-papyri.md",
+   "at": "2026-12-04T09:23:05+00:00"
   }
  ]
 }
