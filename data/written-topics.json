@@ -1,5 +1,5 @@
 {
- "count": 10124,
+ "count": 10125,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70868,6 +70868,13 @@
    "era": "ancient",
    "file": "eras/ancient/012378-phaedrus-gorgias-phaedo-second-marked-dialectic.md",
    "at": "2026-12-04T20:52:30+00:00"
+  },
+  {
+   "slug": "third-group-combining-both-qualities-harmoniously",
+   "title": "(3) the third group, combining both qualities harmoniously, i.e. the",
+   "era": "modern",
+   "file": "eras/modern/012379-third-group-combining-both-qualities-harmoniously.md",
+   "at": "2026-12-04T21:02:24+00:00"
   }
  ]
 }
