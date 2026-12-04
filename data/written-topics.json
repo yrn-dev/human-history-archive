@@ -1,5 +1,5 @@
 {
- "count": 10120,
+ "count": 10121,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70840,6 +70840,13 @@
    "era": "industrial",
    "file": "eras/industrial/012374-sciences-he-known-principally-his-work-during-last.md",
    "at": "2026-12-04T20:12:33+00:00"
+  },
+  {
+   "slug": "leben-und-schriften-1816-first-those-critical-inquiries",
+   "title": "Leben und Schriften (1816) was the first of those critical inquiries",
+   "era": "modern",
+   "file": "eras/modern/012375-leben-und-schriften-1816-first-those-critical-inquiries.md",
+   "at": "2026-12-04T20:22:27+00:00"
   }
  ]
 }
