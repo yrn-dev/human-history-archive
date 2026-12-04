@@ -1,5 +1,5 @@
 {
- "count": 10022,
+ "count": 10023,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70154,6 +70154,13 @@
    "era": "ancient",
    "file": "eras/ancient/012276-statement-destructive-title-law-because.md",
    "at": "2026-12-04T02:53:20+00:00"
+  },
+  {
+   "slug": "proceeding-law-similarity-which-mill-view",
+   "title": "Proceeding to the law of Similarity (which in Mill's view is at the",
+   "era": "modern",
+   "file": "eras/modern/012277-proceeding-law-similarity-which-mill-view.md",
+   "at": "2026-12-04T03:03:22+00:00"
   }
  ]
 }
