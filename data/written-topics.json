@@ -1,5 +1,5 @@
 {
- "count": 10036,
+ "count": 10037,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70252,6 +70252,13 @@
    "era": "modern",
    "file": "eras/modern/012290-outlines-psych-lond-1892-titchener-outline.md",
    "at": "2026-12-04T05:13:15+00:00"
+  },
+  {
+   "slug": "psych-new-york-1896-his-trans-kulpe-outlines",
+   "title": "Psych. (New York, 1896), and in his trans. of O. Kulpe's Outlines of",
+   "era": "modern",
+   "file": "eras/modern/012291-psych-new-york-1896-his-trans-kulpe-outlines.md",
+   "at": "2026-12-04T05:23:18+00:00"
   }
  ]
 }
