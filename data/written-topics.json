@@ -1,5 +1,5 @@
 {
- "count": 10085,
+ "count": 10086,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70595,6 +70595,13 @@
    "era": "ancient",
    "file": "eras/ancient/012339-assyria-which-centre-authority-patesis.md",
    "at": "2026-12-04T14:02:51+00:00"
+  },
+  {
+   "slug": "title-ashir-given-various-gods-south-marduk",
+   "title": "The title Ashir was given to various gods in the south, as Marduk and",
+   "era": "ancient",
+   "file": "eras/ancient/012340-title-ashir-given-various-gods-south-marduk.md",
+   "at": "2026-12-04T14:12:51+00:00"
   }
  ]
 }
