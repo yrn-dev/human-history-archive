@@ -1,5 +1,5 @@
 {
- "count": 10046,
+ "count": 10047,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70322,6 +70322,13 @@
    "era": "modern",
    "file": "eras/modern/012300-roland-where-sections-distinguished-fact-all.md",
    "at": "2026-12-04T06:53:08+00:00"
+  },
+  {
+   "slug": "teutonic-languages-preference-given-consonants",
+   "title": "Teutonic languages the preference is given to consonants. This",
+   "era": "cultures",
+   "file": "eras/cultures/012301-teutonic-languages-preference-given-consonants.md",
+   "at": "2026-12-04T07:03:37+00:00"
   }
  ]
 }
