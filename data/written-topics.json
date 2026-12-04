@@ -1,5 +1,5 @@
 {
- "count": 10094,
+ "count": 10095,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70658,6 +70658,13 @@
    "era": "ancient",
    "file": "eras/ancient/012348-ishtar-marduk-gula-sin-shamash-so-we-assume.md",
    "at": "2026-12-04T15:42:46+00:00"
+  },
+  {
+   "slug": "assyrian-kings-calah-1300-then-8th-century",
+   "title": "Assyrian kings to Calah (c. 1300 B.C.), and then in the 8th century to",
+   "era": "ancient",
+   "file": "eras/ancient/012349-assyrian-kings-calah-1300-then-8th-century.md",
+   "at": "2026-12-04T15:52:51+00:00"
   }
  ]
 }
