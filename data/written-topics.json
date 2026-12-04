@@ -1,5 +1,5 @@
 {
- "count": 10012,
+ "count": 10013,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70084,6 +70084,13 @@
    "era": "modern",
    "file": "eras/modern/012266-associationists-differ-not-little-among-themselves.md",
    "at": "2026-12-04T01:25:25+00:00"
+  },
+  {
+   "slug": "similarity-while-express-assimilation-present-past",
+   "title": "Similarity, while the express assimilation of present to past in",
+   "era": "ancient",
+   "file": "eras/ancient/012267-similarity-while-express-assimilation-present-past.md",
+   "at": "2026-12-04T01:35:24+00:00"
   }
  ]
 }
