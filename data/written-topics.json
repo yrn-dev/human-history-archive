@@ -1,5 +1,5 @@
 {
- "count": 10111,
+ "count": 10112,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70777,6 +70777,13 @@
    "era": "ancient",
    "file": "eras/ancient/012365-smith-die-keilschrifttexte-asurbanipals-1887-1889-jensen.md",
    "at": "2026-12-04T18:32:30+00:00"
+  },
+  {
+   "slug": "assus-mod-behram-ancient-greek-city-troad",
+   "title": "ASSUS [mod. Behram], an ancient Greek city of the Troad, on the",
+   "era": "ancient",
+   "file": "eras/ancient/012366-assus-mod-behram-ancient-greek-city-troad.md",
+   "at": "2026-12-04T18:52:31+00:00"
   }
  ]
 }
