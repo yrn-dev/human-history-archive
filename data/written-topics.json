@@ -1,5 +1,5 @@
 {
- "count": 10092,
+ "count": 10093,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70644,6 +70644,13 @@
    "era": "ancient",
    "file": "eras/ancient/012346-lofty-house-marduk-temple-babylon-ea.md",
    "at": "2026-12-04T15:12:45+00:00"
+  },
+  {
+   "slug": "eridu-view-general-dependence-assyrian",
+   "title": "(q.v.) at Eridu, and in view of the general dependence of Assyrian",
+   "era": "ancient",
+   "file": "eras/ancient/012347-eridu-view-general-dependence-assyrian.md",
+   "at": "2026-12-04T15:22:51+00:00"
   }
  ]
 }
