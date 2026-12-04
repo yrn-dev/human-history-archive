@@ -1,5 +1,5 @@
 {
- "count": 10069,
+ "count": 10070,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70483,6 +70483,13 @@
    "era": "middle-ages",
    "file": "eras/middle-ages/012323-welte-kirchenlexikon-marienfeste-catholic.md",
    "at": "2026-12-04T11:02:56+00:00"
+  },
+  {
+   "slug": "assur-auth-vers-asshur-hebrew-name-occurring-many-passages",
+   "title": "ASSUR (Auth. Vers. Asshur), a Hebrew name, occurring in many passages",
+   "era": "ancient",
+   "file": "eras/ancient/012324-assur-auth-vers-asshur-hebrew-name-occurring-many-passages.md",
+   "at": "2026-12-04T11:12:55+00:00"
   }
  ]
 }
