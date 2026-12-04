@@ -1,5 +1,5 @@
 {
- "count": 10078,
+ "count": 10079,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70546,6 +70546,13 @@
    "era": "ancient",
    "file": "eras/ancient/012332-assur-viz-a-usar-an-sar-stem-asaru-all-which.md",
    "at": "2026-12-04T12:32:54+00:00"
+  },
+  {
+   "slug": "assyro-babylonian-philologists",
+   "title": "Assyro-Babylonian philologists.[8]",
+   "era": "ancient",
+   "file": "eras/ancient/012333-assyro-babylonian-philologists.md",
+   "at": "2026-12-04T12:42:52+00:00"
   }
  ]
 }
