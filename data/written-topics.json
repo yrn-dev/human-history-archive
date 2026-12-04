@@ -1,5 +1,5 @@
 {
- "count": 10034,
+ "count": 10035,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70238,6 +70238,13 @@
    "era": "modern",
    "file": "eras/modern/012288-lond-1900-psychologie-umrissen-auf-grundlage-der-erfahrung.md",
    "at": "2026-12-04T04:53:15+00:00"
+  },
+  {
+   "slug": "2nd-ed-leipzig-1893-jas-sully-human-mind-1892",
+   "title": "(2nd ed., Leipzig, 1893); Jas. Sully, The Human Mind (1892), and",
+   "era": "modern",
+   "file": "eras/modern/012289-2nd-ed-leipzig-1893-jas-sully-human-mind-1892.md",
+   "at": "2026-12-04T05:03:46+00:00"
   }
  ]
 }
