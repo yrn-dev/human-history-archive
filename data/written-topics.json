@@ -1,5 +1,5 @@
 {
- "count": 10056,
+ "count": 10057,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70392,6 +70392,13 @@
    "era": "ancient",
    "file": "eras/ancient/012310-they-also-mention-great-frontier-garrison-against.md",
    "at": "2026-12-04T08:33:11+00:00"
+  },
+  {
+   "slug": "eratosthenes-his-calculations-measurement-earth",
+   "title": "Eratosthenes in his calculations for the measurement of the earth. In",
+   "era": "ancient",
+   "file": "eras/ancient/012311-eratosthenes-his-calculations-measurement-earth.md",
+   "at": "2026-12-04T08:43:06+00:00"
   }
  ]
 }
