@@ -1,5 +1,5 @@
 {
- "count": 10079,
+ "count": 10080,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70553,6 +70553,13 @@
    "era": "ancient",
    "file": "eras/ancient/012333-assyro-babylonian-philologists.md",
    "at": "2026-12-04T12:42:52+00:00"
+  },
+  {
+   "slug": "see-also-layard-discoveries-ruins-nineveh",
+   "title": "See also A.H. Layard, Discoveries in the Ruins of Nineveh and",
+   "era": "ancient",
+   "file": "eras/ancient/012334-see-also-layard-discoveries-ruins-nineveh.md",
+   "at": "2026-12-04T12:52:58+00:00"
   }
  ]
 }
