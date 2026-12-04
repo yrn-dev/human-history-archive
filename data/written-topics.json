@@ -1,5 +1,5 @@
 {
- "count": 10091,
+ "count": 10092,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70637,6 +70637,13 @@
    "era": "ancient",
    "file": "eras/ancient/012345-assyria-his-name-his-approval-indicated.md",
    "at": "2026-12-04T15:02:47+00:00"
+  },
+  {
+   "slug": "lofty-house-marduk-temple-babylon-ea",
+   "title": "(\"lofty house\") for Marduk's (q.v.) temple at Babylon and that of Ea",
+   "era": "ancient",
+   "file": "eras/ancient/012346-lofty-house-marduk-temple-babylon-ea.md",
+   "at": "2026-12-04T15:12:45+00:00"
   }
  ]
 }
