@@ -1,5 +1,5 @@
 {
- "count": 10041,
+ "count": 10042,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70287,6 +70287,13 @@
    "era": "ancient",
    "file": "eras/ancient/012295-phaedo-part-doctrine-greek-anamnaesis-thus-we.md",
    "at": "2026-12-04T06:03:14+00:00"
+  },
+  {
+   "slug": "assonance-lat-adsonare-assonare-sound-answer",
+   "title": "ASSONANCE (from Lat. adsonare or assonare, to sound to or answer",
+   "era": "cultures",
+   "file": "eras/cultures/012296-assonance-lat-adsonare-assonare-sound-answer.md",
+   "at": "2026-12-04T06:13:14+00:00"
   }
  ]
 }
