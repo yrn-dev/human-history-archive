@@ -1,5 +1,5 @@
 {
- "count": 10132,
+ "count": 10133,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70924,6 +70924,13 @@
    "era": "modern",
    "file": "eras/modern/012386-province-following-buluk-administrative-divisions---.md",
    "at": "2026-12-04T22:22:29+00:00"
+  },
+  {
+   "slug": "astarabad-capital-province-situated-astar",
+   "title": "ASTARABAD, the capital of the province, is situated on the Astar, a",
+   "era": "cultures",
+   "file": "eras/cultures/012387-astarabad-capital-province-situated-astar.md",
+   "at": "2026-12-04T22:32:23+00:00"
   }
  ]
 }
