@@ -1,5 +1,5 @@
 {
- "count": 10037,
+ "count": 10038,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70259,6 +70259,13 @@
    "era": "modern",
    "file": "eras/modern/012291-psych-new-york-1896-his-trans-kulpe-outlines.md",
    "at": "2026-12-04T05:23:18+00:00"
+  },
+  {
+   "slug": "descriptive-explanatory-lond-1894-morgan-introd",
+   "title": "Descriptive and Explanatory (Lond., 1894); C.L.C. Morgan, Introd. to",
+   "era": "modern",
+   "file": "eras/modern/012292-descriptive-explanatory-lond-1894-morgan-introd.md",
+   "at": "2026-12-04T05:33:37+00:00"
   }
  ]
 }
