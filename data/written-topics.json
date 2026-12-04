@@ -1,5 +1,5 @@
 {
- "count": 10071,
+ "count": 10072,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70497,6 +70497,13 @@
    "era": "ancient",
    "file": "eras/ancient/012325-seems-quite-evident-city-assur-originally-founded.md",
    "at": "2026-12-04T11:23:00+00:00"
+  },
+  {
+   "slug": "khammurabi-2250-cities-nineveh-assur-both",
+   "title": "Khammurabi (c. 2250 B.C.), the cities of Nineveh and Assur are both",
+   "era": "ancient",
+   "file": "eras/ancient/012326-khammurabi-2250-cities-nineveh-assur-both.md",
+   "at": "2026-12-04T11:34:18+00:00"
   }
  ]
 }
