@@ -1,5 +1,5 @@
 {
- "count": 10247,
+ "count": 10248,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -71729,6 +71729,13 @@
    "era": "ancient",
    "file": "eras/ancient/012501-mars-romans-nergal-babylonians-wednesday.md",
    "at": "2026-12-05T19:01:33+00:00"
+  },
+  {
+   "slug": "tuesday-wednesday-instance-being-regarded-days",
+   "title": "Tuesday and Wednesday, for instance, being regarded as the days for",
+   "era": "cultures",
+   "file": "eras/cultures/012502-tuesday-wednesday-instance-being-regarded-days.md",
+   "at": "2026-12-05T19:11:31+00:00"
   }
  ]
 }
