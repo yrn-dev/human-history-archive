@@ -1,5 +1,5 @@
 {
- "count": 10215,
+ "count": 10216,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -71505,6 +71505,13 @@
    "era": "renaissance",
    "file": "eras/renaissance/012469-two-forms-planispheric-astrolabe-most-widely-known-used.md",
    "at": "2026-12-05T13:31:37+00:00"
+  },
+  {
+   "slug": "mariner-astrolabe-fig-adapted",
+   "title": "(2) The mariner's astrolabe, fig. 3, was adapted from that of",
+   "era": "renaissance",
+   "file": "eras/renaissance/012470-mariner-astrolabe-fig-adapted.md",
+   "at": "2026-12-05T13:41:36+00:00"
   }
  ]
 }
