@@ -1,0 +1,29 @@
+# Astrology and Culture in Ancient Babylonia and Assyria
+
+## Origins and Development of Astrology
+The history of astrology can be traced back to the earliest phases of Babylonian history, approximately 3000 B.C. In both Babylonia and Assyria—the latter being a direct offshoot of Babylonian or "Euphratean" culture—astrology served as one of the two primary methods used by priests, known as *bare* or "inspectors," to determine the will and intentions of the gods. The second method of divination was the inspection of the liver of a sacrificial animal.
+
+While liver divination was based on the theory that the deity identified with the animal and that the liver was the seat of the animal's soul, astrology was based on a theory of divine government of the world. This approach possessed a more pseudo-scientific aspect. It began with the observation that human happiness and life were largely dependent on heavenly phenomena; for instance, the sun and rains from the heavens determined the fertility of the soil, while storms and inundations—to which the Euphratean Valley was regularly subject—were also traced to the heavens. Consequently, it was concluded that the great gods resided in the heavens. During the "nomadic" stage of culture, which precedes the "agricultural" stage, the moon cult was even more prominent than sun worship. This popular faith led priests to develop a theory of complete accord between observed heavenly phenomena and divine will.
+
+## Relationship Between Babylonia and Assyria
+Babylonia and Assyria grew on the banks of the Euphrates and Tigris rivers, and their histories are closely intertwined. Babylonia is regarded as the mother country, providing the foundation for Assyrian religion, culture, literature, arts, and sciences. The two populations were similar in race and language. While Assyria was an offshoot lying to the north-west and was apparently colonized before the second millennium, it maintained an individuality in its religion and art.
+
+Historically, Assyria was often a province or dependency of Babylon, though the power balance shifted over time. The city of Babylon became a metropolis around 2285 B.C. under Khammurabi. Later, Assyria grew in power, and by 1300 B.C., Shalmaneser I openly claimed supremacy in western Asia. His son, Tukulti-In-aristi, eventually conquered Babylon and killed its king, Bitilyasu, making Assyria the mistress of the oriental world. In the 9th and 8th centuries B.C., the Assyrians became the chief power and the suzerain of their parent, Babylon.
+
+## Contrasting State Characters and Social Structures
+Despite their shared roots, the two sister-states differed essentially in character. Babylonia was a land of agriculturists and merchants, and its throne was raised by a revolution of priests. The Babylonian king remained a priest under the control of a powerful hierarchy. In contrast, Assyria was essentially an "organized camp" and a military power. Its dynasties were founded by successful generals, and the Assyrian king was an autocratic general. His palace was separate from the temples and more sumptuous than the houses of the gods.
+
+Socially, neither society utilized castes, but they had different ruling elites: Babylonia had a priesthood divided into many classes (including doctors), while Assyria had a military aristocracy. Assyria organized a standing army through conscription, introducing improvements such as cavalry (replacing chariots), saddles, high boots, and a corps of slingers. The *tartan*, or commander-in-chief, was the second-highest rank after the king. While both nations utilized a large body of slaves, the commercial and agricultural classes were less numerous in Assyria, where scribes formed a more important class.
+
+## Art, Architecture, and Religion
+The culture of both nations was primarily literary. Due to a lack of stone and an abundance of clay, Babylonians built massive, shapeless structures of crude brick supported by buttresses. They developed the use of columns, pilasters, frescoes, and enamelled tiles, often plating walls with gold or bronze. Assyria initially followed these Babylonian methods, even using brick platforms in the north where they were not needed. Over time, Assyrian architects began using stone, lining palace walls with coloured and sculptured stone slabs (bas-reliefs). Babylonian art, conversely, favored figures in the round and achieved high perfection in gem-cutting and seal-cylinders.
+
+In religion, the Assyrians adopted the Babylonian cults but emphasized the god Assur. Originally a solar deity symbolized by a winged disk, Assur became a god of war as Assyria grew militarily. The worship of Assur eventually overshadowed other gods—such as Sin, Shamash, Adad, Ninib, Nergal, and Ea—who took on warlike traits. However, the Assyrians maintained a profound respect for southern traditions, allowing the god Marduk to retain a measure of independence. Assyrian monarchs based their claims to control Babylonia on the approval of Marduk, performing the ceremony of "taking the hand" of Marduk to formally assume the Babylonian throne.
+
+## Decline and Fall
+Assyria's collapse was sudden, occurring after its fighting population was drained during the age of Assur-bani-pal. Following his death, Scythians penetrated the empire and burned Calah. The last king of Assyria was likely Sin-sar-iskun. The empire finally ended when Nineveh was captured and destroyed by a Scythian army aiding the Babylonians under Nabopolassar. While Assyria disappeared with the destruction of Nineveh, Babylon continued to influence religion and culture for centuries, eventually falling to Cyrus in 555 B.C.
+
+## Sources
+Compiled from: britannica11 vol04a arundel to athens, britannica11 vol02a austria lower to bacon, wells outline of history
+---
+*Written by the AI Librarian strictly from the public-domain books of the archive. Topic memory: data/written-topics.json*
