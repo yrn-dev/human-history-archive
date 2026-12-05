@@ -1,5 +1,5 @@
 {
- "count": 10191,
+ "count": 10192,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -71337,6 +71337,13 @@
    "era": "ancient",
    "file": "eras/ancient/012445-astorga-city-spain-province-leon-situated-near.md",
    "at": "2026-12-05T09:01:52+00:00"
+  },
+  {
+   "slug": "salamanca-corunna-leon-astorga-railways-pop-1900-5573-astorga",
+   "title": "Salamanca-Corunna and Leon-Astorga railways. Pop. (1900) 5573. Astorga",
+   "era": "industrial",
+   "file": "eras/industrial/012446-salamanca-corunna-leon-astorga-railways-pop-1900-5573-astorga.md",
+   "at": "2026-12-05T09:11:50+00:00"
   }
  ]
 }
