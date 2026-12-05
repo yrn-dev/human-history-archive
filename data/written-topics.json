@@ -1,5 +1,5 @@
 {
- "count": 10203,
+ "count": 10204,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -71421,6 +71421,13 @@
    "era": "modern",
    "file": "eras/modern/012457-caspian-sea-46-deg-21-lat-48-deg-long-since.md",
    "at": "2026-12-05T11:21:54+00:00"
+  },
+  {
+   "slug": "transcaspian-railway-astrakhan-become-important-commercial",
+   "title": "Transcaspian railway, Astrakhan has become an important commercial",
+   "era": "industrial",
+   "file": "eras/industrial/012458-transcaspian-railway-astrakhan-become-important-commercial.md",
+   "at": "2026-12-05T11:32:05+00:00"
   }
  ]
 }
