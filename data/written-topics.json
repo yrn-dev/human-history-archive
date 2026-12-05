@@ -1,5 +1,5 @@
 {
- "count": 10250,
+ "count": 10251,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -71750,6 +71750,13 @@
    "era": "cultures",
    "file": "eras/cultures/012504-jupiter-one-house-may-indicate-riches-fame-another-beauty.md",
    "at": "2026-12-05T19:31:18+00:00"
+  },
+  {
+   "slug": "janua-aurea-reserata-quatuor-linguarum-1643-comenius",
+   "title": "In the Janua aurea reserata quatuor linguarum (1643) of J.A. Comenius",
+   "era": "renaissance",
+   "file": "eras/renaissance/012505-janua-aurea-reserata-quatuor-linguarum-1643-comenius.md",
+   "at": "2026-12-05T19:41:17+00:00"
   }
  ]
 }
