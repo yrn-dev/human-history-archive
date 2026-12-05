@@ -1,5 +1,5 @@
 {
- "count": 10185,
+ "count": 10186,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -71295,6 +71295,13 @@
    "era": "modern",
    "file": "eras/modern/012439-son-last-named-william-waldorf-astor-1848--served.md",
    "at": "2026-12-05T08:01:49+00:00"
+  },
+  {
+   "slug": "naples-11th-december-1681-no-authentic-account-astorga",
+   "title": "Naples on the 11th of December 1681. No authentic account of Astorga's",
+   "era": "renaissance",
+   "file": "eras/renaissance/012440-naples-11th-december-1681-no-authentic-account-astorga.md",
+   "at": "2026-12-05T08:11:51+00:00"
   }
  ]
 }
