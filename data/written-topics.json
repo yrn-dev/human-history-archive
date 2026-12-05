@@ -1,5 +1,5 @@
 {
- "count": 10274,
+ "count": 10275,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -71918,6 +71918,13 @@
    "era": "ancient",
    "file": "eras/ancient/012528-103-126-franz-cumont-les-religions-orientates-dans-le-paganisme.md",
    "at": "2026-12-05T23:41:06+00:00"
+  },
+  {
+   "slug": "maury-la-magie-et-astrologie-antiquite-et-au-moyen-age-4th",
+   "title": "Maury, La Magie et l'astrologie a l'antiquite et au moyen age (4th",
+   "era": "middle-ages",
+   "file": "eras/middle-ages/012529-maury-la-magie-et-astrologie-antiquite-et-au-moyen-age-4th.md",
+   "at": "2026-12-05T23:51:05+00:00"
   }
  ]
 }
