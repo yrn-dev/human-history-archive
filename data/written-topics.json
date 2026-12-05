@@ -1,5 +1,5 @@
 {
- "count": 10141,
+ "count": 10142,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -70987,6 +70987,13 @@
    "era": "ancient",
    "file": "eras/ancient/012395-ascalon-hierapolis-mabog-see-atargatis.md",
    "at": "2026-12-04T23:52:23+00:00"
+  },
+  {
+   "slug": "derivation-name-ishtar-uncertain-original",
+   "title": "The derivation of the name Ishtar is uncertain, and the original",
+   "era": "ancient",
+   "file": "eras/ancient/012396-derivation-name-ishtar-uncertain-original.md",
+   "at": "2026-12-05T00:02:19+00:00"
   }
  ]
 }
