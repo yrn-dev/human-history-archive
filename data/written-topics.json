@@ -1,5 +1,5 @@
 {
- "count": 10153,
+ "count": 10154,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -71071,6 +71071,13 @@
    "era": "modern",
    "file": "eras/modern/012407-latin-french-logic-mathematics-natural-philosophy-her.md",
    "at": "2026-12-05T02:02:17+00:00"
+  },
+  {
+   "slug": "genus-composite-plants-named-aster-natural-order-compositae",
+   "title": "The genus of composite plants named aster (natural order Compositae)",
+   "era": "cultures",
+   "file": "eras/cultures/012408-genus-composite-plants-named-aster-natural-order-compositae.md",
+   "at": "2026-12-05T02:12:12+00:00"
   }
  ]
 }
