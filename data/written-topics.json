@@ -1,5 +1,5 @@
 {
- "count": 10194,
+ "count": 10195,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -71358,6 +71358,13 @@
    "era": "ancient",
    "file": "eras/ancient/012448-city-priests-number-ecclesiastics-resident-within.md",
    "at": "2026-12-05T09:31:48+00:00"
+  },
+  {
+   "slug": "1910-census-9599-served-astoria-columbia-river",
+   "title": "(1910, census) 9599. It is served by the Astoria & Columbia River",
+   "era": "modern",
+   "file": "eras/modern/012449-1910-census-9599-served-astoria-columbia-river.md",
+   "at": "2026-12-05T09:41:49+00:00"
   }
  ]
 }
