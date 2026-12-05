@@ -1,5 +1,5 @@
 {
- "count": 10209,
+ "count": 10210,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -71463,6 +71463,13 @@
    "era": "modern",
    "file": "eras/modern/012463-turks-but-they-defeated-great-slaughter-russians.md",
    "at": "2026-12-05T12:21:39+00:00"
+  },
+  {
+   "slug": "astrolabe-gr-greek-astron-star-greek-labein",
+   "title": "ASTROLABE (from Gr. [Greek: astron], star, and [Greek: labein], to",
+   "era": "middle-ages",
+   "file": "eras/middle-ages/012464-astrolabe-gr-greek-astron-star-greek-labein.md",
+   "at": "2026-12-05T12:41:40+00:00"
   }
  ]
 }
