@@ -1,5 +1,5 @@
 {
- "count": 10193,
+ "count": 10194,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -71351,6 +71351,13 @@
    "era": "middle-ages",
    "file": "eras/middle-ages/012447-5th-century-later-moors-still-surrounded-massive.md",
    "at": "2026-12-05T09:21:46+00:00"
+  },
+  {
+   "slug": "city-priests-number-ecclesiastics-resident-within",
+   "title": "City of Priests, from the number of ecclesiastics resident within its",
+   "era": "ancient",
+   "file": "eras/ancient/012448-city-priests-number-ecclesiastics-resident-within.md",
+   "at": "2026-12-05T09:31:48+00:00"
   }
  ]
 }
