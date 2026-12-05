@@ -1,5 +1,5 @@
 {
- "count": 10272,
+ "count": 10273,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -71904,6 +71904,13 @@
    "era": "ancient",
    "file": "eras/ancient/012526-boll-sphaera-leipzig-1903-franz-cumont-catalogus-codicum.md",
    "at": "2026-12-05T23:11:11+00:00"
+  },
+  {
+   "slug": "1909-franz-boll-die-erforschung-der-antiken-astrologie-neue",
+   "title": "1909); Franz Boll, \"Die Erforschung der antiken Astrologie\" (in Neue",
+   "era": "ancient",
+   "file": "eras/ancient/012527-1909-franz-boll-die-erforschung-der-antiken-astrologie-neue.md",
+   "at": "2026-12-05T23:31:05+00:00"
   }
  ]
 }
