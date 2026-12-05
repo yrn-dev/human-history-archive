@@ -1,5 +1,5 @@
 {
- "count": 10150,
+ "count": 10151,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -71050,6 +71050,13 @@
    "era": "ancient",
    "file": "eras/ancient/012404-bible-pp-167-171-zimmern-keilinschr-und-das-alte-test.md",
    "at": "2026-12-05T01:22:17+00:00"
+  },
+  {
+   "slug": "1902-pp-11-38-astarte-introduced-also-egypt",
+   "title": "(1902), v. pp. 11, 38. Astarte was introduced also into Egypt and had",
+   "era": "ancient",
+   "file": "eras/ancient/012405-1902-pp-11-38-astarte-introduced-also-egypt.md",
+   "at": "2026-12-05T01:32:17+00:00"
   }
  ]
 }
