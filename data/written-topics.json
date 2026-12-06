@@ -1,5 +1,5 @@
 {
- "count": 10355,
+ "count": 10356,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72485,6 +72485,13 @@
    "era": "modern",
    "file": "eras/modern/012609-we-shown-when-position-planet-direction.md",
    "at": "2026-12-06T13:40:33+00:00"
+  },
+  {
+   "slug": "speed-which-passes-point-position",
+   "title": "Q, and the speed with which it passes that point. With this position",
+   "era": "renaissance",
+   "file": "eras/renaissance/012610-speed-which-passes-point-position.md",
+   "at": "2026-12-06T13:50:26+00:00"
   }
  ]
 }
