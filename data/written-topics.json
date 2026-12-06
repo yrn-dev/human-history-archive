@@ -1,5 +1,5 @@
 {
- "count": 10344,
+ "count": 10345,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72408,6 +72408,13 @@
    "era": "renaissance",
    "file": "eras/renaissance/012598-kepler-third-law-reasoning-tacitly-supposes-orbit.md",
    "at": "2026-12-06T11:50:35+00:00"
+  },
+  {
+   "slug": "putting-respective-masses-sun-planet",
+   "title": "Putting M and m for the respective masses of the sun and planet, a for",
+   "era": "modern",
+   "file": "eras/modern/012599-putting-respective-masses-sun-planet.md",
+   "at": "2026-12-06T12:00:38+00:00"
   }
  ]
 }
