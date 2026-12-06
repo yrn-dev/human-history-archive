@@ -1,5 +1,5 @@
 {
- "count": 10350,
+ "count": 10351,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72450,6 +72450,13 @@
    "era": "renaissance",
    "file": "eras/renaissance/012604-kepler-second-law-taking-radius-vector-each-body-line.md",
    "at": "2026-12-06T12:50:31+00:00"
+  },
+  {
+   "slug": "theorems-motion-just-cited-expressed-seven-integrals",
+   "title": "The theorems of motion just cited are expressed by seven integrals, or",
+   "era": "modern",
+   "file": "eras/modern/012605-theorems-motion-just-cited-expressed-seven-integrals.md",
+   "at": "2026-12-06T13:00:27+00:00"
   }
  ]
 }
