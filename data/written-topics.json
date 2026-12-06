@@ -1,5 +1,5 @@
 {
- "count": 10278,
+ "count": 10279,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -71946,6 +71946,13 @@
    "era": "ancient",
    "file": "eras/ancient/012532-altertumswissenschaft-vol-ii-stuttgart-1896-modern.md",
    "at": "2026-12-06T00:50:59+00:00"
+  },
+  {
+   "slug": "pfaff-astrologie-bamberg-1816-wilde-chaldaean-astrology-up",
+   "title": "Pfaff, Astrologie (Bamberg, 1816); G. Wilde, Chaldaean Astrology up",
+   "era": "ancient",
+   "file": "eras/ancient/012533-pfaff-astrologie-bamberg-1816-wilde-chaldaean-astrology-up.md",
+   "at": "2026-12-06T01:01:11+00:00"
   }
  ]
 }
