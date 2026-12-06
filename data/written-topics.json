@@ -1,5 +1,5 @@
 {
- "count": 10385,
+ "count": 10386,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72695,6 +72695,13 @@
    "era": "industrial",
    "file": "eras/industrial/012639-longitudes-latitudes-radii-vectores-planet-being.md",
    "at": "2026-12-06T18:50:16+00:00"
+  },
+  {
+   "slug": "we-pass-now-second-branch-celestial-mechanics-viz",
+   "title": "We pass now to the second branch of celestial mechanics viz. that in",
+   "era": "modern",
+   "file": "eras/modern/012640-we-pass-now-second-branch-celestial-mechanics-viz.md",
+   "at": "2026-12-06T19:00:13+00:00"
   }
  ]
 }
