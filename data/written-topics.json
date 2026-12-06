@@ -1,5 +1,5 @@
 {
- "count": 10306,
+ "count": 10307,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72142,6 +72142,13 @@
    "era": "modern",
    "file": "eras/modern/012560-geometrical-concepts-just-defined-shown-fig-here.md",
    "at": "2026-12-06T05:30:56+00:00"
+  },
+  {
+   "slug": "conceive-perpendicular-pq-dropped-point",
+   "title": "Conceive a perpendicular PQ to be dropped from this point on the",
+   "era": "industrial",
+   "file": "eras/industrial/012561-conceive-perpendicular-pq-dropped-point.md",
+   "at": "2026-12-06T05:40:56+00:00"
   }
  ]
 }
