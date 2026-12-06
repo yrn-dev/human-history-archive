@@ -1,5 +1,5 @@
 {
- "count": 10333,
+ "count": 10334,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72331,6 +72331,13 @@
    "era": "modern",
    "file": "eras/modern/012587-these-may-derived-differentiation-velocities.md",
    "at": "2026-12-06T10:00:43+00:00"
+  },
+  {
+   "slug": "symbols-used-brevity-mean-velocities",
+   "title": "The symbols x' and y' are used for brevity to mean the velocities",
+   "era": "modern",
+   "file": "eras/modern/012588-symbols-used-brevity-mean-velocities.md",
+   "at": "2026-12-06T10:10:40+00:00"
   }
  ]
 }
