@@ -1,5 +1,5 @@
 {
- "count": 10292,
+ "count": 10293,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72044,6 +72044,13 @@
    "era": "ancient",
    "file": "eras/ancient/012546-geometrical-spherical-astronomy-principles-which.md",
    "at": "2026-12-06T03:11:01+00:00"
+  },
+  {
+   "slug": "theoretical-astronomy-which-may-considered-extension",
+   "title": "Theoretical Astronomy, which may be considered as an extension of",
+   "era": "modern",
+   "file": "eras/modern/012547-theoretical-astronomy-which-may-considered-extension.md",
+   "at": "2026-12-06T03:20:58+00:00"
   }
  ]
 }
