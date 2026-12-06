@@ -1,5 +1,5 @@
 {
- "count": 10336,
+ "count": 10337,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72352,6 +72352,13 @@
    "era": "ancient",
    "file": "eras/ancient/012590-through-which-planet-passed-assigned-moment.md",
    "at": "2026-12-06T10:30:48+00:00"
+  },
+  {
+   "slug": "general-equations-expressing-motion-planet-considered",
+   "title": "The general equations expressing the motion of a planet considered as",
+   "era": "renaissance",
+   "file": "eras/renaissance/012591-general-equations-expressing-motion-planet-considered.md",
+   "at": "2026-12-06T10:40:43+00:00"
   }
  ]
 }
