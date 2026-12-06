@@ -1,5 +1,5 @@
 {
- "count": 10365,
+ "count": 10366,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72555,6 +72555,13 @@
    "era": "modern",
    "file": "eras/modern/012619-secular-periodic-variations---when-following-preceding.md",
    "at": "2026-12-06T15:20:24+00:00"
+  },
+  {
+   "slug": "first-depend-mean-longitudes-planets-always",
+   "title": "The first depend on the mean longitudes of the planets, and always",
+   "era": "modern",
+   "file": "eras/modern/012620-first-depend-mean-longitudes-planets-always.md",
+   "at": "2026-12-06T15:30:25+00:00"
   }
  ]
 }
