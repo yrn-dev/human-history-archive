@@ -1,5 +1,5 @@
 {
- "count": 10399,
+ "count": 10400,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72793,6 +72793,13 @@
    "era": "cultures",
    "file": "eras/cultures/012653-works-less-comprehensive-than-necessarily-confined.md",
    "at": "2026-12-06T21:10:13+00:00"
+  },
+  {
+   "slug": "mechanics-london-1902-other-works-same-general-object",
+   "title": "Mechanics (London, 1902). Other works with the same general object",
+   "era": "industrial",
+   "file": "eras/industrial/012654-mechanics-london-1902-other-works-same-general-object.md",
+   "at": "2026-12-06T21:20:05+00:00"
   }
  ]
 }
