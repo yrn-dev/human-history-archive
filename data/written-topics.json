@@ -1,5 +1,5 @@
 {
- "count": 10280,
+ "count": 10281,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -71960,6 +71960,13 @@
    "era": "cultures",
    "file": "eras/cultures/012534-natal-astrology-1893-abel-haatan-traite-astrologie.md",
    "at": "2026-12-06T01:11:06+00:00"
+  },
+  {
+   "slug": "astronomy-gr-greek-astron-star-greek-nemein",
+   "title": "ASTRONOMY (from Gr. [Greek: astron], a star, and [Greek: nemein], to",
+   "era": "ancient",
+   "file": "eras/ancient/012535-astronomy-gr-greek-astron-star-greek-nemein.md",
+   "at": "2026-12-06T01:21:10+00:00"
   }
  ]
 }
