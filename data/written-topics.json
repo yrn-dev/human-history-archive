@@ -1,5 +1,5 @@
 {
- "count": 10324,
+ "count": 10325,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72268,6 +72268,13 @@
    "era": "industrial",
    "file": "eras/industrial/012578-motion-laws-mechanics-first-step-process-shows.md",
    "at": "2026-12-06T08:30:48+00:00"
+  },
+  {
+   "slug": "problems-treated-two-classes-one-bodies",
+   "title": "The problems to be treated are of two classes. In one, the bodies are",
+   "era": "modern",
+   "file": "eras/modern/012579-problems-treated-two-classes-one-bodies.md",
+   "at": "2026-12-06T08:40:45+00:00"
   }
  ]
 }
