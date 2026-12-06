@@ -1,5 +1,5 @@
 {
- "count": 10299,
+ "count": 10300,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72093,6 +72093,13 @@
    "era": "modern",
    "file": "eras/modern/012553-co-ordinates-referred-point-observation-origin.md",
    "at": "2026-12-06T04:21:00+00:00"
+  },
+  {
+   "slug": "geocentric-those-referred-centre-sun-heliocentric",
+   "title": "\"geocentric,\" those referred to the centre of the sun, \"heliocentric.\"",
+   "era": "renaissance",
+   "file": "eras/renaissance/012554-geocentric-those-referred-centre-sun-heliocentric.md",
+   "at": "2026-12-06T04:30:59+00:00"
   }
  ]
 }
