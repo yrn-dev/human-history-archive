@@ -1,5 +1,5 @@
 {
- "count": 10384,
+ "count": 10385,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72688,6 +72688,13 @@
    "era": "ancient",
    "file": "eras/ancient/012638-2n-we-see-require-little-more-than-883-years.md",
    "at": "2026-12-06T18:40:16+00:00"
+  },
+  {
+   "slug": "longitudes-latitudes-radii-vectores-planet-being",
+   "title": "The longitudes, latitudes and radii vectores of a planet, being",
+   "era": "industrial",
+   "file": "eras/industrial/012639-longitudes-latitudes-radii-vectores-planet-being.md",
+   "at": "2026-12-06T18:50:16+00:00"
   }
  ]
 }
