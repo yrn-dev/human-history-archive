@@ -1,5 +1,5 @@
 {
- "count": 10395,
+ "count": 10396,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72765,6 +72765,13 @@
    "era": "modern",
    "file": "eras/modern/012649-action-sun-upon-satellites-several-planets.md",
    "at": "2026-12-06T20:30:11+00:00"
+  },
+  {
+   "slug": "if-planet-rotates-axis-so-rapidly-considerable",
+   "title": "If a planet rotates on its axis so rapidly as to have a considerable",
+   "era": "modern",
+   "file": "eras/modern/012650-if-planet-rotates-axis-so-rapidly-considerable.md",
+   "at": "2026-12-06T20:40:07+00:00"
   }
  ]
 }
