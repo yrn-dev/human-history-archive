@@ -1,5 +1,5 @@
 {
- "count": 10281,
+ "count": 10282,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -71967,6 +71967,13 @@
    "era": "ancient",
    "file": "eras/ancient/012535-astronomy-gr-greek-astron-star-greek-nemein.md",
    "at": "2026-12-06T01:21:10+00:00"
+  },
+  {
+   "slug": "astronomy-proper-astrometry-which-treats-motions-mutual",
+   "title": "Astronomy proper, or \"Astrometry,\" which treats of the motions, mutual",
+   "era": "modern",
+   "file": "eras/modern/012536-astronomy-proper-astrometry-which-treats-motions-mutual.md",
+   "at": "2026-12-06T01:31:12+00:00"
   }
  ]
 }
