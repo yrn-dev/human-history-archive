@@ -1,5 +1,5 @@
 {
- "count": 10338,
+ "count": 10339,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72366,6 +72366,13 @@
    "era": "industrial",
    "file": "eras/industrial/012592-motion-such-planet-may-take-place-not-only-ellipse.md",
    "at": "2026-12-06T10:50:44+00:00"
+  },
+  {
+   "slug": "whewell-theorem-if-point-taken-distance",
+   "title": "(3) Whewell's theorem: if a point R be taken at a distance from the",
+   "era": "industrial",
+   "file": "eras/industrial/012593-whewell-theorem-if-point-taken-distance.md",
+   "at": "2026-12-06T11:00:33+00:00"
   }
  ]
 }
