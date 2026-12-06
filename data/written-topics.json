@@ -1,5 +1,5 @@
 {
- "count": 10295,
+ "count": 10296,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72065,6 +72065,13 @@
    "era": "cultures",
    "file": "eras/cultures/012549-astronomy-analytical-geometry-position-point.md",
    "at": "2026-12-06T03:40:58+00:00"
+  },
+  {
+   "slug": "origin-point-reference-points-most-generally-taken",
+   "title": "(a) An origin or point of reference. The points most generally taken",
+   "era": "cultures",
+   "file": "eras/cultures/012550-origin-point-reference-points-most-generally-taken.md",
+   "at": "2026-12-06T03:50:58+00:00"
   }
  ]
 }
