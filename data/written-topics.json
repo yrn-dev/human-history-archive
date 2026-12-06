@@ -1,5 +1,5 @@
 {
- "count": 10339,
+ "count": 10340,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72373,6 +72373,13 @@
    "era": "industrial",
    "file": "eras/industrial/012593-whewell-theorem-if-point-taken-distance.md",
    "at": "2026-12-06T11:00:33+00:00"
+  },
+  {
+   "slug": "if-number-bodies-projected-any-point-space",
+   "title": "(4) If a number of bodies are projected from any point in space with",
+   "era": "modern",
+   "file": "eras/modern/012594-if-number-bodies-projected-any-point-space.md",
+   "at": "2026-12-06T11:10:35+00:00"
   }
  ]
 }
