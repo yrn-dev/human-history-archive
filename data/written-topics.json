@@ -1,5 +1,5 @@
 {
- "count": 10287,
+ "count": 10288,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72009,6 +72009,13 @@
    "era": "modern",
    "file": "eras/modern/012541-statistics-development-branch-infused-life.md",
    "at": "2026-12-06T02:21:01+00:00"
+  },
+  {
+   "slug": "one-characteristic-astronomy-which-tends-make-progress-slow",
+   "title": "One characteristic of astronomy which tends to make its progress slow",
+   "era": "ancient",
+   "file": "eras/ancient/012542-one-characteristic-astronomy-which-tends-make-progress-slow.md",
+   "at": "2026-12-06T02:30:59+00:00"
   }
  ]
 }
