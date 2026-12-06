@@ -1,5 +1,5 @@
 {
- "count": 10321,
+ "count": 10322,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72247,6 +72247,13 @@
    "era": "modern",
    "file": "eras/modern/012575-celestial-mechanics-strictly-speaking-branch-applied.md",
    "at": "2026-12-06T08:00:49+00:00"
+  },
+  {
+   "slug": "thus-celestial-mechanics-may-said-begun-newton",
+   "title": "Thus celestial mechanics may be said to have begun with Newton's",
+   "era": "industrial",
+   "file": "eras/industrial/012576-thus-celestial-mechanics-may-said-begun-newton.md",
+   "at": "2026-12-06T08:10:47+00:00"
   }
  ]
 }
