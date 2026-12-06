@@ -1,5 +1,5 @@
 {
- "count": 10322,
+ "count": 10323,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72254,6 +72254,13 @@
    "era": "industrial",
    "file": "eras/industrial/012576-thus-celestial-mechanics-may-said-begun-newton.md",
    "at": "2026-12-06T08:10:47+00:00"
+  },
+  {
+   "slug": "fundamental-hypothesis-science-assumes-system-bodies",
+   "title": "The fundamental hypothesis of the science assumes a system of bodies",
+   "era": "modern",
+   "file": "eras/modern/012577-fundamental-hypothesis-science-assumes-system-bodies.md",
+   "at": "2026-12-06T08:20:48+00:00"
   }
  ]
 }
