@@ -1,5 +1,5 @@
 {
- "count": 10294,
+ "count": 10295,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72058,6 +72058,13 @@
    "era": "industrial",
    "file": "eras/industrial/012548-practical-astronomy-which-comprises-description-instruments.md",
    "at": "2026-12-06T03:30:58+00:00"
+  },
+  {
+   "slug": "astronomy-analytical-geometry-position-point",
+   "title": "In astronomy, as in analytical geometry, the position of a point is",
+   "era": "cultures",
+   "file": "eras/cultures/012549-astronomy-analytical-geometry-position-point.md",
+   "at": "2026-12-06T03:40:58+00:00"
   }
  ]
 }
