@@ -1,5 +1,5 @@
 {
- "count": 10314,
+ "count": 10315,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72198,6 +72198,13 @@
    "era": "ancient",
    "file": "eras/ancient/012568-we-conceive-sky-does-not-consist-entire-sphere-but.md",
    "at": "2026-12-06T06:50:49+00:00"
+  },
+  {
+   "slug": "relation-geocentric-apparent-co-ordinates-depends-upon",
+   "title": "The relation of geocentric to apparent co-ordinates depends upon the",
+   "era": "modern",
+   "file": "eras/modern/012569-relation-geocentric-apparent-co-ordinates-depends-upon.md",
+   "at": "2026-12-06T07:00:54+00:00"
   }
  ]
 }
