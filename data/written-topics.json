@@ -1,5 +1,5 @@
 {
- "count": 10403,
+ "count": 10404,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72821,6 +72821,13 @@
    "era": "ancient",
    "file": "eras/ancient/012657-base-every-system-astronomical-observation-law.md",
    "at": "2026-12-06T21:50:08+00:00"
+  },
+  {
+   "slug": "first-system-co-ordinates-already-described-fundamental",
+   "title": "In the first system of co-ordinates already described the fundamental",
+   "era": "modern",
+   "file": "eras/modern/012658-first-system-co-ordinates-already-described-fundamental.md",
+   "at": "2026-12-06T22:00:13+00:00"
   }
  ]
 }
