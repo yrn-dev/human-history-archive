@@ -1,5 +1,5 @@
 {
- "count": 10343,
+ "count": 10344,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72401,6 +72401,13 @@
    "era": "modern",
    "file": "eras/modern/012597-periodic-time-varying-inversely-equation-expresses.md",
    "at": "2026-12-06T11:40:35+00:00"
+  },
+  {
+   "slug": "kepler-third-law-reasoning-tacitly-supposes-orbit",
+   "title": "Kepler's third law. This reasoning tacitly supposes the orbit to be a",
+   "era": "renaissance",
+   "file": "eras/renaissance/012598-kepler-third-law-reasoning-tacitly-supposes-orbit.md",
+   "at": "2026-12-06T11:50:35+00:00"
   }
  ]
 }
