@@ -1,5 +1,5 @@
 {
- "count": 10305,
+ "count": 10306,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72135,6 +72135,13 @@
    "era": "modern",
    "file": "eras/modern/012559-third-concept-necessary-complete-system-fixed-line.md",
    "at": "2026-12-06T05:20:52+00:00"
+  },
+  {
+   "slug": "geometrical-concepts-just-defined-shown-fig-here",
+   "title": "The geometrical concepts just defined are shown in fig. 1. Here O is",
+   "era": "modern",
+   "file": "eras/modern/012560-geometrical-concepts-just-defined-shown-fig-here.md",
+   "at": "2026-12-06T05:30:56+00:00"
   }
  ]
 }
