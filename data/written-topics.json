@@ -1,5 +1,5 @@
 {
- "count": 10301,
+ "count": 10302,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72107,6 +72107,13 @@
    "era": "modern",
    "file": "eras/modern/012555-next-concept-system-fundamental-plane-regarded.md",
    "at": "2026-12-06T04:40:57+00:00"
+  },
+  {
+   "slug": "when-point-earth-surface-taken-origin",
+   "title": "(1) When a point on the earth's surface is taken as the origin, the",
+   "era": "modern",
+   "file": "eras/modern/012556-when-point-earth-surface-taken-origin.md",
+   "at": "2026-12-06T04:50:57+00:00"
   }
  ]
 }
