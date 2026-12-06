@@ -1,5 +1,5 @@
 {
- "count": 10414,
+ "count": 10415,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72898,6 +72898,13 @@
    "era": "modern",
    "file": "eras/modern/012668-preceding-methods-apply-mainly-latitudinal-co-ordinate.md",
    "at": "2026-12-06T23:40:01+00:00"
+  },
+  {
+   "slug": "equatorial-system-co-ordinate-right-ascension",
+   "title": "In the equatorial system this co-ordinate (the right ascension) is",
+   "era": "renaissance",
+   "file": "eras/renaissance/012669-equatorial-system-co-ordinate-right-ascension.md",
+   "at": "2026-12-06T23:49:58+00:00"
   }
  ]
 }
