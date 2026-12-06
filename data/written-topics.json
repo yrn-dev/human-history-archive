@@ -1,5 +1,5 @@
 {
- "count": 10349,
+ "count": 10350,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72443,6 +72443,13 @@
    "era": "ancient",
    "file": "eras/ancient/012603-secondly-law-conservation-areas-extension.md",
    "at": "2026-12-06T12:40:27+00:00"
+  },
+  {
+   "slug": "kepler-second-law-taking-radius-vector-each-body-line",
+   "title": "Kepler's second law. Taking as the radius vector of each body the line",
+   "era": "renaissance",
+   "file": "eras/renaissance/012604-kepler-second-law-taking-radius-vector-each-body-line.md",
+   "at": "2026-12-06T12:50:31+00:00"
   }
  ]
 }
