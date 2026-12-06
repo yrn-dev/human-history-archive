@@ -1,5 +1,5 @@
 {
- "count": 10325,
+ "count": 10326,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72275,6 +72275,13 @@
    "era": "modern",
    "file": "eras/modern/012579-problems-treated-two-classes-one-bodies.md",
    "at": "2026-12-06T08:40:45+00:00"
+  },
+  {
+   "slug": "actual-problems-celestial-mechanics-three-co-ordinates",
+   "title": "In the actual problems of celestial mechanics three co-ordinates",
+   "era": "modern",
+   "file": "eras/modern/012580-actual-problems-celestial-mechanics-three-co-ordinates.md",
+   "at": "2026-12-06T08:50:47+00:00"
   }
  ]
 }
