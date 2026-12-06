@@ -1,5 +1,5 @@
 {
- "count": 10341,
+ "count": 10342,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72387,6 +72387,13 @@
    "era": "modern",
    "file": "eras/modern/012595-each-distance-sun-there-certain-velocity-which.md",
    "at": "2026-12-06T11:20:42+00:00"
+  },
+  {
+   "slug": "relation-between-periodic-time-planet-mean",
+   "title": "(6) The relation between the periodic time of a planet and its mean",
+   "era": "renaissance",
+   "file": "eras/renaissance/012596-relation-between-periodic-time-planet-mean.md",
+   "at": "2026-12-06T11:30:38+00:00"
   }
  ]
 }
