@@ -1,5 +1,5 @@
 {
- "count": 10402,
+ "count": 10403,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72814,6 +72814,13 @@
    "era": "modern",
    "file": "eras/modern/012656-practical-astronomy-taken-widest-sense-treats.md",
    "at": "2026-12-06T21:40:03+00:00"
+  },
+  {
+   "slug": "base-every-system-astronomical-observation-law",
+   "title": "At the base of every system of astronomical observation is the law",
+   "era": "ancient",
+   "file": "eras/ancient/012657-base-every-system-astronomical-observation-law.md",
+   "at": "2026-12-06T21:50:08+00:00"
   }
  ]
 }
