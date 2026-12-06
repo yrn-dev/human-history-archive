@@ -1,5 +1,5 @@
 {
- "count": 10347,
+ "count": 10348,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72429,6 +72429,13 @@
    "era": "modern",
    "file": "eras/modern/012601-problem-three-bodies---as-soon-general-law-gravitation.md",
    "at": "2026-12-06T12:20:36+00:00"
+  },
+  {
+   "slug": "first-law-conservation-centre-gravity",
+   "title": "First, the law of the conservation of the centre of gravity. This",
+   "era": "modern",
+   "file": "eras/modern/012602-first-law-conservation-centre-gravity.md",
+   "at": "2026-12-06T12:30:30+00:00"
   }
  ]
 }
