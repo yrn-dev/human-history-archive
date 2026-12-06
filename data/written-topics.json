@@ -1,5 +1,5 @@
 {
- "count": 10291,
+ "count": 10292,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72037,6 +72037,13 @@
    "era": "modern",
    "file": "eras/modern/012545-considering-general-descriptive-astronomy-description.md",
    "at": "2026-12-06T03:01:00+00:00"
+  },
+  {
+   "slug": "geometrical-spherical-astronomy-principles-which",
+   "title": "Geometrical or Spherical Astronomy, by the principles of which the",
+   "era": "ancient",
+   "file": "eras/ancient/012546-geometrical-spherical-astronomy-principles-which.md",
+   "at": "2026-12-06T03:11:01+00:00"
   }
  ]
 }
