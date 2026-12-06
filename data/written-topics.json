@@ -1,5 +1,5 @@
 {
- "count": 10304,
+ "count": 10305,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72128,6 +72128,13 @@
    "era": "modern",
    "file": "eras/modern/012558-system-heliocentric-co-ordinates-plane-which.md",
    "at": "2026-12-06T05:10:53+00:00"
+  },
+  {
+   "slug": "third-concept-necessary-complete-system-fixed-line",
+   "title": "(c) The third concept necessary to complete the system is a fixed line",
+   "era": "modern",
+   "file": "eras/modern/012559-third-concept-necessary-complete-system-fixed-line.md",
+   "at": "2026-12-06T05:20:52+00:00"
   }
  ]
 }
