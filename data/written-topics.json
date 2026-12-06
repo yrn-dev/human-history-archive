@@ -1,5 +1,5 @@
 {
- "count": 10342,
+ "count": 10343,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72394,6 +72394,13 @@
    "era": "renaissance",
    "file": "eras/renaissance/012596-relation-between-periodic-time-planet-mean.md",
    "at": "2026-12-06T11:30:38+00:00"
+  },
+  {
+   "slug": "periodic-time-varying-inversely-equation-expresses",
+   "title": "The periodic time varying inversely as n, this equation expresses",
+   "era": "modern",
+   "file": "eras/modern/012597-periodic-time-varying-inversely-equation-expresses.md",
+   "at": "2026-12-06T11:40:35+00:00"
   }
  ]
 }
