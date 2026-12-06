@@ -1,5 +1,5 @@
 {
- "count": 10288,
+ "count": 10289,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72016,6 +72016,13 @@
    "era": "ancient",
    "file": "eras/ancient/012542-one-characteristic-astronomy-which-tends-make-progress-slow.md",
    "at": "2026-12-06T02:30:59+00:00"
+  },
+  {
+   "slug": "thus-comes-observer-computer",
+   "title": "Thus it comes about that the observer, the computer, and the",
+   "era": "modern",
+   "file": "eras/modern/012543-thus-comes-observer-computer.md",
+   "at": "2026-12-06T02:40:57+00:00"
   }
  ]
 }
