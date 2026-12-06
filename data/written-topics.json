@@ -1,5 +1,5 @@
 {
- "count": 10400,
+ "count": 10401,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72800,6 +72800,13 @@
    "era": "industrial",
    "file": "eras/industrial/012654-mechanics-london-1902-other-works-same-general-object.md",
    "at": "2026-12-06T21:20:05+00:00"
+  },
+  {
+   "slug": "planetenbewegungen-most-complete-systematic-development",
+   "title": "Planetenbewegungen. The most complete and systematic development of",
+   "era": "cultures",
+   "file": "eras/cultures/012655-planetenbewegungen-most-complete-systematic-development.md",
+   "at": "2026-12-06T21:29:58+00:00"
   }
  ]
 }
