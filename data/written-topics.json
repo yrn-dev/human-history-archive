@@ -1,5 +1,5 @@
 {
- "count": 10348,
+ "count": 10349,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72436,6 +72436,13 @@
    "era": "modern",
    "file": "eras/modern/012602-first-law-conservation-centre-gravity.md",
    "at": "2026-12-06T12:30:30+00:00"
+  },
+  {
+   "slug": "secondly-law-conservation-areas-extension",
+   "title": "Secondly, the law of conservation of areas. This is an extension of",
+   "era": "ancient",
+   "file": "eras/ancient/012603-secondly-law-conservation-areas-extension.md",
+   "at": "2026-12-06T12:40:27+00:00"
   }
  ]
 }
