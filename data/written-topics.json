@@ -1,5 +1,5 @@
 {
- "count": 10293,
+ "count": 10294,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72051,6 +72051,13 @@
    "era": "modern",
    "file": "eras/modern/012547-theoretical-astronomy-which-may-considered-extension.md",
    "at": "2026-12-06T03:20:58+00:00"
+  },
+  {
+   "slug": "practical-astronomy-which-comprises-description-instruments",
+   "title": "Practical Astronomy, which comprises a description of the instruments",
+   "era": "industrial",
+   "file": "eras/industrial/012548-practical-astronomy-which-comprises-description-instruments.md",
+   "at": "2026-12-06T03:30:58+00:00"
   }
  ]
 }
