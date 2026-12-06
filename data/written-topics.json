@@ -1,5 +1,5 @@
 {
- "count": 10337,
+ "count": 10338,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72359,6 +72359,13 @@
    "era": "renaissance",
    "file": "eras/renaissance/012591-general-equations-expressing-motion-planet-considered.md",
    "at": "2026-12-06T10:40:43+00:00"
+  },
+  {
+   "slug": "motion-such-planet-may-take-place-not-only-ellipse",
+   "title": "(1) The motion of such a planet may take place not only in an ellipse",
+   "era": "industrial",
+   "file": "eras/industrial/012592-motion-such-planet-may-take-place-not-only-ellipse.md",
+   "at": "2026-12-06T10:50:44+00:00"
   }
  ]
 }
