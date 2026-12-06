@@ -1,5 +1,5 @@
 {
- "count": 10413,
+ "count": 10414,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72891,6 +72891,13 @@
    "era": "modern",
    "file": "eras/modern/012667-measurement-equatorial-co-ordinates-polar-distance.md",
    "at": "2026-12-06T23:29:57+00:00"
+  },
+  {
+   "slug": "preceding-methods-apply-mainly-latitudinal-co-ordinate",
+   "title": "The preceding methods apply mainly to the latitudinal co-ordinate. To",
+   "era": "modern",
+   "file": "eras/modern/012668-preceding-methods-apply-mainly-latitudinal-co-ordinate.md",
+   "at": "2026-12-06T23:40:01+00:00"
   }
  ]
 }
