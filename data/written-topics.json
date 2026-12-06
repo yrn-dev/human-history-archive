@@ -1,5 +1,5 @@
 {
- "count": 10398,
+ "count": 10399,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72786,6 +72786,13 @@
    "era": "industrial",
    "file": "eras/industrial/012652-traite-de-mecanique-celeste-vols-paris-work-contains.md",
    "at": "2026-12-06T21:00:02+00:00"
+  },
+  {
+   "slug": "works-less-comprehensive-than-necessarily-confined",
+   "title": "Works less comprehensive than this are necessarily confined to the",
+   "era": "cultures",
+   "file": "eras/cultures/012653-works-less-comprehensive-than-necessarily-confined.md",
+   "at": "2026-12-06T21:10:13+00:00"
   }
  ]
 }
