@@ -1,5 +1,5 @@
 {
- "count": 10320,
+ "count": 10321,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72240,6 +72240,13 @@
    "era": "modern",
    "file": "eras/modern/012574-among-problems-theoretical-astronomy-we-may-assign-first.md",
    "at": "2026-12-06T07:50:48+00:00"
+  },
+  {
+   "slug": "celestial-mechanics-strictly-speaking-branch-applied",
+   "title": "Celestial Mechanics is, strictly speaking, that branch of applied",
+   "era": "modern",
+   "file": "eras/modern/012575-celestial-mechanics-strictly-speaking-branch-applied.md",
+   "at": "2026-12-06T08:00:49+00:00"
   }
  ]
 }
