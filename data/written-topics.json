@@ -1,5 +1,5 @@
 {
- "count": 10326,
+ "count": 10327,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72282,6 +72282,13 @@
    "era": "modern",
    "file": "eras/modern/012580-actual-problems-celestial-mechanics-three-co-ordinates.md",
    "at": "2026-12-06T08:50:47+00:00"
+  },
+  {
+   "slug": "differential-equations-which-completely-determine-changes",
+   "title": "The differential equations which completely determine the changes in",
+   "era": "modern",
+   "file": "eras/modern/012581-differential-equations-which-completely-determine-changes.md",
+   "at": "2026-12-06T09:00:46+00:00"
   }
  ]
 }
