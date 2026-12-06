@@ -1,5 +1,5 @@
 {
- "count": 10277,
+ "count": 10278,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -71939,6 +71939,13 @@
    "era": "industrial",
    "file": "eras/industrial/012531-1879-vol-pp-205-257-marcellin-berthelot-les-origines-de.md",
    "at": "2026-12-06T00:31:18+00:00"
+  },
+  {
+   "slug": "altertumswissenschaft-vol-ii-stuttgart-1896-modern",
+   "title": "Altertumswissenschaft, vol. ii. (Stuttgart, 1896). For modern and",
+   "era": "ancient",
+   "file": "eras/ancient/012532-altertumswissenschaft-vol-ii-stuttgart-1896-modern.md",
+   "at": "2026-12-06T00:50:59+00:00"
   }
  ]
 }
