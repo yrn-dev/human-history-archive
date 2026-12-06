@@ -1,5 +1,5 @@
 {
- "count": 10397,
+ "count": 10398,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72779,6 +72779,13 @@
    "era": "modern",
    "file": "eras/modern/012651-literature---the-modern-methods-celestial-mechanics-may.md",
    "at": "2026-12-06T20:50:08+00:00"
+  },
+  {
+   "slug": "traite-de-mecanique-celeste-vols-paris-work-contains",
+   "title": "Traite de mecanique celeste (4 vols., Paris). This work contains a",
+   "era": "industrial",
+   "file": "eras/industrial/012652-traite-de-mecanique-celeste-vols-paris-work-contains.md",
+   "at": "2026-12-06T21:00:02+00:00"
   }
  ]
 }
