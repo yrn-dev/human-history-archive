@@ -1,5 +1,5 @@
 {
- "count": 10392,
+ "count": 10393,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72744,6 +72744,13 @@
    "era": "industrial",
    "file": "eras/industrial/012646-gyroscope-mechanics-same-reason-case.md",
    "at": "2026-12-06T20:00:13+00:00"
+  },
+  {
+   "slug": "period-present-rate-motion-would-26-000",
+   "title": "Its period, with the present rate of motion, would be about 26,000",
+   "era": "modern",
+   "file": "eras/modern/012647-period-present-rate-motion-would-26-000.md",
+   "at": "2026-12-06T20:10:11+00:00"
   }
  ]
 }
