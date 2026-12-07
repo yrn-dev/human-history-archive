@@ -1,0 +1,33 @@
+# Arrangements and Devisals in History
+
+The concept of an arrangement or a devised system appears across various disciplines of human history, ranging from the scientific synthesis of astronomical data and the regulation of legal inheritances to military coastal defense and the modification of sporting rules.
+
+## Scientific and Mathematical Arrangements
+In the field of astronomy, a highly congruous arrangement occurred when Johann Kepler inherited the extensive materials collected by Tycho Brahe. Brahe possessed practical endowments and amassed first-class data to ascertain the true form of the universe, though his own ground-plan for the solar system, which attempted to revive the ephemeral theory of Heraclides, failed to influence further thought. Kepler, who lacked mechanical faculty but possessed unlimited powers of speculation, used Brahe's legacy as a touchstone of fact to test his hypotheses. Through laborious computation of seven recorded oppositions of Mars, Kepler discovered that the planet traveled in an ellipse with the sun at one focus. He further determined that the areas described by a line from the sun to the planet in equal times were strictly equal. These principles were extended to the earth and other planets and published in 1609 in *De Motibus Stellae Martis*. Ten years later, in *De Harmonice Mundi*, Kepler announced a third law: the squares of the periods of circulation of planets around the sun are in the same ratio as the cubes of their mean distances.
+
+In the realm of timekeeping, Julius Caesar addressed the irregularity of the Roman Kalendar. Previously, the Romans had confused the periods of the moon with the year, causing festivals to shift seasons. Only priests knew the proper time and would occasionally insert an intercalary month called Mercedonius—a remedy first devised by King Numa that was considered slight and limited in duration. Caesar consulted philosophers and mathematicians to compound a more exact correction, which remained in use by the Romans.
+
+## Legal and Religious Devisals
+In English law, the power to devise lands by will was not granted until 1540 (32 Henry VIII. c. 1), and corporations were expressly excluded from this benefit. Any land devised to a corporation was instead passed to the heir. Over time, judicial interpretations of the Charitable Trusts Act 1601 allowed devises to corporations if they were for charitable purposes. However, the act of 1736 (commonly called the Mortmain Act) generally made it impossible to leave land by will for charitable uses, whether through a natural person or a corporation. This was later consolidated in the Mortmain and Charitable Uses Act 1888, which established that corporations cannot take land without a licence, except in statutory cases involving charity, religion, or other public objects.
+
+In the early church, a specific rite called *exhomologesis* was devised to handle the restoration of believers who had sinned after baptism. Because sin after baptism excluded a person from divine grace and the sacraments, returning them to the status of a catechumen, *exhomologesis* allowed for re-entry after a term of strict repentance and austerities. This restoration could only be performed once; a second lapse resulted in perpetual exclusion from the sacraments.
+
+## Military and Strategic Planning
+During the period leading up to the First World War, the First Lord of the Admiralty noted the necessity of devising a coast watch system. This was proposed in two stages: a secret first stage utilizing police and selected cyclists from the Territorial Force, followed by an open second stage. The goal was to provide vigilant watching to prevent "Bolt from the Blue" surprises—oversea attacks intended to damage dockyards and naval arsenals or prevent the Expeditionary Force from assisting France. 
+
+The Admiralty relied on patrol flotillas based at North Shields, Grimsby, Yarmouth, Fort Ross, the Firth of Forth, and Dalesvoe (Shetlands), with an average of fourteen or fifteen vessels available per base. The effectiveness of these flotillas depended on early information from shore-based watches. It was suggested that a system for watching landing places be devised to operate silently as soon as a precautionary period was declared.
+
+In later aviation efforts, arrangements were required between the British and French regarding the location of stations for cooperation, the procurement of sites, and the shipment of material. These efforts, led by Captain Cone and his assistants, faced difficulties regarding coastwise transportation in European ports.
+
+## Other Devised Systems
+In the sport of billiards, various schemes were devised to increase difficulty after professional players, such as the German champion H. Kerkau, achieved long runs of caroms. The "continuous baulk-line" involved drawing lines parallel to the side of the table (at 8, 14, 18, or 22 inches) to create compartments that limited the number of caroms allowed unless an object-ball was driven over a line. Other modifications included the "Triangular Baulk-line" and the "Anchor Baulk-lines," the latter of which were designed to checkmate the "anchor shot" by creating a tiny 6 by 3 inch compartment.
+
+In chemistry, J. J. Berzelius devised a chemical notation that was considered simpler and more convenient than the cumbersome system of circular symbols used by John Dalton. Despite the general consensus, Dalton continued to object to Berzelius's notation.
+
+## Sacred Texts: The Qur'an
+The Qur'an describes instances of devising plans. It teaches that when those who disbelieved devised plans to slay, confine, or drive away the Prophet, Allah also arranged a plan, stating that Allah is the best of planners. The text records that when revelations or communications are recited to certain people, they claim to have heard them before and assert that if they wished, they could speak similarly, dismissing the revelations as tales or fables of the ancients. Furthermore, the text mentions those who challenged Allah to rain stones upon them or inflict a painful punishment if the revelations were the truth. However, the text teaches that Allah would not punish them while the Prophet was among them, nor while they sought forgiveness.
+
+## Sources
+Compiled from: britannica11 vol04a arundel to athens, churchill world crisis v1, quran three translations, britannica11 vol06a coquelin to costume, britannica11 vol04c bible to bisectrix, plutarch lives v3, britannica11 vol02c banks to bassoon, worlds war events v3, britannica11 vol08a dagupan to david
+---
+*Written by the AI Librarian strictly from the public-domain books of the archive. Topic memory: data/written-topics.json*
