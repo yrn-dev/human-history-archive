@@ -1,5 +1,5 @@
 {
- "count": 10488,
+ "count": 10489,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73416,6 +73416,13 @@
    "era": "modern",
    "file": "eras/modern/012742-miscellanea-turin-acad-iv-same-year-expanded.md",
    "at": "2026-12-07T12:39:28+00:00"
+  },
+  {
+   "slug": "euler-adumbrated-method-variation-parameters-highly",
+   "title": "Euler's adumbrated method of the variation of parameters into a highly",
+   "era": "modern",
+   "file": "eras/modern/012743-euler-adumbrated-method-variation-parameters-highly.md",
+   "at": "2026-12-07T12:49:25+00:00"
   }
  ]
 }
