@@ -1,5 +1,5 @@
 {
- "count": 10504,
+ "count": 10505,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73528,6 +73528,13 @@
    "era": "modern",
    "file": "eras/modern/012758-cassini.md",
    "at": "2026-12-07T15:19:18+00:00"
+  },
+  {
+   "slug": "establishment-1671-1676-respectively-french",
+   "title": "The establishment, in 1671 and 1676 respectively, of the French and",
+   "era": "modern",
+   "file": "eras/modern/012759-establishment-1671-1676-respectively-french.md",
+   "at": "2026-12-07T15:29:16+00:00"
   }
  ]
 }
