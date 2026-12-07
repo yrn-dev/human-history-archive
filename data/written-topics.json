@@ -1,5 +1,5 @@
 {
- "count": 10503,
+ "count": 10504,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73521,6 +73521,13 @@
    "era": "ancient",
    "file": "eras/ancient/012757-seas-moon-never-been-superseded-he-moreover-threw-out.md",
    "at": "2026-12-07T15:09:21+00:00"
+  },
+  {
+   "slug": "cassini",
+   "title": "G.D. Cassini",
+   "era": "modern",
+   "file": "eras/modern/012758-cassini.md",
+   "at": "2026-12-07T15:19:18+00:00"
   }
  ]
 }
