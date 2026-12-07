@@ -1,5 +1,5 @@
 {
- "count": 10446,
+ "count": 10447,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73122,6 +73122,13 @@
    "era": "ancient",
    "file": "eras/ancient/012700-choice-made-hipparchus-geocentric-theory-universe.md",
    "at": "2026-12-07T05:09:43+00:00"
+  },
+  {
+   "slug": "interval-250-years-elapsed-constructive-labours",
+   "title": "An interval of 250 years elapsed before the constructive labours of",
+   "era": "cultures",
+   "file": "eras/cultures/012701-interval-250-years-elapsed-constructive-labours.md",
+   "at": "2026-12-07T05:19:39+00:00"
   }
  ]
 }
