@@ -1,5 +1,5 @@
 {
- "count": 10485,
+ "count": 10486,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73395,6 +73395,13 @@
    "era": "modern",
    "file": "eras/modern/012739-these-successes-paved-way-higher-triumphs-joseph-louis.md",
    "at": "2026-12-07T12:09:23+00:00"
+  },
+  {
+   "slug": "lagrange-pierre-simon-laplace-subject-lunar",
+   "title": "Lagrange and of Pierre Simon Laplace. The subject of the lunar",
+   "era": "industrial",
+   "file": "eras/industrial/012740-lagrange-pierre-simon-laplace-subject-lunar.md",
+   "at": "2026-12-07T12:19:32+00:00"
   }
  ]
 }
