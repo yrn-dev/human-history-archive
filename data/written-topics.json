@@ -1,5 +1,5 @@
 {
- "count": 10439,
+ "count": 10440,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73073,6 +73073,13 @@
    "era": "ancient",
    "file": "eras/ancient/012693-greek-astronomy-culminated-school-alexandria-soon.md",
    "at": "2026-12-07T03:59:54+00:00"
+  },
+  {
+   "slug": "john-wallis-1688-describes-theoretically-valid-method",
+   "title": "John Wallis in 1688, describes a theoretically valid method for",
+   "era": "modern",
+   "file": "eras/modern/012694-john-wallis-1688-describes-theoretically-valid-method.md",
+   "at": "2026-12-07T04:09:46+00:00"
   }
  ]
 }
