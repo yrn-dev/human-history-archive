@@ -1,5 +1,5 @@
 {
- "count": 10526,
+ "count": 10527,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73682,6 +73682,13 @@
    "era": "industrial",
    "file": "eras/industrial/012780-80-equivalent-distance-92-874-000-but-unlooked-for-fresh.md",
    "at": "2026-12-07T19:29:11+00:00"
+  },
+  {
+   "slug": "first-specimen-reflecting-telescope-constructed-isaac",
+   "title": "The first specimen of a reflecting telescope was constructed by Isaac",
+   "era": "renaissance",
+   "file": "eras/renaissance/012781-first-specimen-reflecting-telescope-constructed-isaac.md",
+   "at": "2026-12-07T19:38:59+00:00"
   }
  ]
 }
