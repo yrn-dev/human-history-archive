@@ -1,5 +1,5 @@
 {
- "count": 10481,
+ "count": 10482,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73367,6 +73367,13 @@
    "era": "renaissance",
    "file": "eras/renaissance/012735-kepler-discoveries-galileo-dynamical-demonstrations.md",
    "at": "2026-12-07T11:29:52+00:00"
+  },
+  {
+   "slug": "invention-logarithms-rise-analytical-geometry",
+   "title": "The invention of logarithms, the rise of analytical geometry, and the",
+   "era": "renaissance",
+   "file": "eras/renaissance/012736-invention-logarithms-rise-analytical-geometry.md",
+   "at": "2026-12-07T11:39:52+00:00"
   }
  ]
 }
