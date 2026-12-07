@@ -1,5 +1,5 @@
 {
- "count": 10546,
+ "count": 10547,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73822,6 +73822,13 @@
    "era": "modern",
    "file": "eras/modern/012800-professor-kapteyn-1904-adverted-prevalence-among-all.md",
    "at": "2026-12-07T23:08:52+00:00"
+  },
+  {
+   "slug": "apex-sun-way-fixed-professor-newcomb-1898",
+   "title": "The apex of the sun's way was fixed by Professor Newcomb in 1898 at a",
+   "era": "modern",
+   "file": "eras/modern/012801-apex-sun-way-fixed-professor-newcomb-1898.md",
+   "at": "2026-12-07T23:18:51+00:00"
   }
  ]
 }
