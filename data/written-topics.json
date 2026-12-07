@@ -1,5 +1,5 @@
 {
- "count": 10419,
+ "count": 10420,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72933,6 +72933,13 @@
    "era": "industrial",
    "file": "eras/industrial/012673-equatorial-telescope-instrument-which-can-directed.md",
    "at": "2026-12-07T00:29:57+00:00"
+  },
+  {
+   "slug": "next-extent-use-transit-instrument-meridian",
+   "title": "Next in extent of use are the transit instrument and the meridian",
+   "era": "industrial",
+   "file": "eras/industrial/012674-next-extent-use-transit-instrument-meridian.md",
+   "at": "2026-12-07T00:39:58+00:00"
   }
  ]
 }
