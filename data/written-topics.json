@@ -1,5 +1,5 @@
 {
- "count": 10442,
+ "count": 10443,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73094,6 +73094,13 @@
    "era": "ancient",
    "file": "eras/ancient/012696-athens-alexandria-ptolemy-euergetes-take-charge-royal.md",
    "at": "2026-12-07T04:29:46+00:00"
+  },
+  {
+   "slug": "deg-12-south-zenith-northern-extremity-arc",
+   "title": "7 deg. 12' south of the zenith at the northern extremity of this arc",
+   "era": "ancient",
+   "file": "eras/ancient/012697-deg-12-south-zenith-northern-extremity-arc.md",
+   "at": "2026-12-07T04:39:45+00:00"
   }
  ]
 }
