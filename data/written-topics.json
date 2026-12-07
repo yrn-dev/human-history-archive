@@ -1,5 +1,5 @@
 {
- "count": 10498,
+ "count": 10499,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73486,6 +73486,13 @@
    "era": "ancient",
    "file": "eras/ancient/012752-observational-astronomy-meanwhile-advancing-some-extent.md",
    "at": "2026-12-07T14:19:23+00:00"
+  },
+  {
+   "slug": "astrometry-meanwhile-elementary-requirement-making-visual",
+   "title": "\"astrometry.\" Meanwhile, the elementary requirement of making visual",
+   "era": "modern",
+   "file": "eras/modern/012753-astrometry-meanwhile-elementary-requirement-making-visual.md",
+   "at": "2026-12-07T14:29:18+00:00"
   }
  ]
 }
