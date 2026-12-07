@@ -1,5 +1,5 @@
 {
- "count": 10510,
+ "count": 10511,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73570,6 +73570,13 @@
    "era": "modern",
    "file": "eras/modern/012764-1718-halley-few-cases-since-found-prevail.md",
    "at": "2026-12-07T16:19:09+00:00"
+  },
+  {
+   "slug": "mean-positions-number-stars-given-epoch-involves",
+   "title": "\"mean\" positions of a number of stars for a given epoch involves",
+   "era": "modern",
+   "file": "eras/modern/012765-mean-positions-number-stars-given-epoch-involves.md",
+   "at": "2026-12-07T16:29:21+00:00"
   }
  ]
 }
