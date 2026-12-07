@@ -1,5 +1,5 @@
 {
- "count": 10423,
+ "count": 10424,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72961,6 +72961,13 @@
    "era": "modern",
    "file": "eras/modern/012677-science-concerned-heavenly-bodies-earth-which.md",
    "at": "2026-12-07T01:19:58+00:00"
+  },
+  {
+   "slug": "already-third-millennium-equinoxes-solstices",
+   "title": "Already, in the third millennium B.C., equinoxes and solstices were",
+   "era": "ancient",
+   "file": "eras/ancient/012678-already-third-millennium-equinoxes-solstices.md",
+   "at": "2026-12-07T01:29:58+00:00"
   }
  ]
 }
