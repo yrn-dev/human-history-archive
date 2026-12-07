@@ -1,5 +1,5 @@
 {
- "count": 10490,
+ "count": 10491,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73430,6 +73430,13 @@
    "era": "industrial",
    "file": "eras/industrial/012744-academy-1780-adjudged-lagrange-treatise.md",
    "at": "2026-12-07T12:59:29+00:00"
+  },
+  {
+   "slug": "crowning-trophies-gravitational-astronomy-18th-century",
+   "title": "The crowning trophies of gravitational astronomy in the 18th century",
+   "era": "industrial",
+   "file": "eras/industrial/012745-crowning-trophies-gravitational-astronomy-18th-century.md",
+   "at": "2026-12-07T13:09:34+00:00"
   }
  ]
 }
