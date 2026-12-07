@@ -1,5 +1,5 @@
 {
- "count": 10533,
+ "count": 10534,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73731,6 +73731,13 @@
    "era": "industrial",
    "file": "eras/industrial/012787-schiaparelli-announcement-orbit-bright-comet-1862.md",
    "at": "2026-12-07T20:48:57+00:00"
+  },
+  {
+   "slug": "lalande-however-published-1801-his-histoire-celeste",
+   "title": "Lalande, however, published in 1801, in his Histoire celeste, the",
+   "era": "industrial",
+   "file": "eras/industrial/012788-lalande-however-published-1801-his-histoire-celeste.md",
+   "at": "2026-12-07T20:59:03+00:00"
   }
  ]
 }
