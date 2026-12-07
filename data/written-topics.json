@@ -1,5 +1,5 @@
 {
- "count": 10487,
+ "count": 10488,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73409,6 +73409,13 @@
    "era": "industrial",
    "file": "eras/industrial/012741-academy-1780-he-again-won-prize-paris-academy-1766.md",
    "at": "2026-12-07T12:29:31+00:00"
+  },
+  {
+   "slug": "miscellanea-turin-acad-iv-same-year-expanded",
+   "title": "(Miscellanea, Turin Acad. t. iv.); and in the same year expanded",
+   "era": "modern",
+   "file": "eras/modern/012742-miscellanea-turin-acad-iv-same-year-expanded.md",
+   "at": "2026-12-07T12:39:28+00:00"
   }
  ]
 }
