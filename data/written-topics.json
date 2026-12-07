@@ -1,5 +1,5 @@
 {
- "count": 10462,
+ "count": 10463,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73234,6 +73234,13 @@
    "era": "renaissance",
    "file": "eras/renaissance/012716-domenico-maria-novara-1454-1504-promulgated-sub-rosa-what.md",
    "at": "2026-12-07T07:59:34+00:00"
+  },
+  {
+   "slug": "revolutionibus-orbium-coelestium-1543-colossal-task-remaking",
+   "title": "Revolutionibus Orbium Coelestium (1543). The colossal task of remaking",
+   "era": "renaissance",
+   "file": "eras/renaissance/012717-revolutionibus-orbium-coelestium-1543-colossal-task-remaking.md",
+   "at": "2026-12-07T08:09:40+00:00"
   }
  ]
 }
