@@ -1,5 +1,5 @@
 {
- "count": 10541,
+ "count": 10542,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73787,6 +73787,13 @@
    "era": "industrial",
    "file": "eras/industrial/012795-fraunhofer-1787-1826-among-inheritors-his-renown-alvan.md",
    "at": "2026-12-07T22:18:52+00:00"
+  },
+  {
+   "slug": "only-spurious-star-parallaxes-claimed-attention-astronomers",
+   "title": "Only spurious star-parallaxes had claimed the attention of astronomers",
+   "era": "industrial",
+   "file": "eras/industrial/012796-only-spurious-star-parallaxes-claimed-attention-astronomers.md",
+   "at": "2026-12-07T22:29:12+00:00"
   }
  ]
 }
