@@ -1,5 +1,5 @@
 {
- "count": 10532,
+ "count": 10533,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73724,6 +73724,13 @@
    "era": "modern",
    "file": "eras/modern/012786-fabry-1893-close-orbital-relationships-cometary.md",
    "at": "2026-12-07T20:38:55+00:00"
+  },
+  {
+   "slug": "schiaparelli-announcement-orbit-bright-comet-1862",
+   "title": "Schiaparelli's announcement that the orbit of the bright comet of 1862",
+   "era": "industrial",
+   "file": "eras/industrial/012787-schiaparelli-announcement-orbit-bright-comet-1862.md",
+   "at": "2026-12-07T20:48:57+00:00"
   }
  ]
 }
