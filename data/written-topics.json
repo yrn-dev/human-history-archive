@@ -1,5 +1,5 @@
 {
- "count": 10449,
+ "count": 10450,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73143,6 +73143,13 @@
    "era": "ancient",
    "file": "eras/ancient/012703-newcomb-who-compiled-instructive-table-equinoxes.md",
    "at": "2026-12-07T05:39:43+00:00"
+  },
+  {
+   "slug": "ptolemaic-system-geometrical-sense-defensible",
+   "title": "The Ptolemaic system was, in a geometrical sense, defensible; it",
+   "era": "ancient",
+   "file": "eras/ancient/012704-ptolemaic-system-geometrical-sense-defensible.md",
+   "at": "2026-12-07T05:49:45+00:00"
   }
  ]
 }
