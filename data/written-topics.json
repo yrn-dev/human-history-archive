@@ -1,5 +1,5 @@
 {
- "count": 10482,
+ "count": 10483,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73374,6 +73374,13 @@
    "era": "renaissance",
    "file": "eras/renaissance/012736-invention-logarithms-rise-analytical-geometry.md",
    "at": "2026-12-07T11:39:52+00:00"
+  },
+  {
+   "slug": "1756-while-1757-clairault-estimated-masses-moon",
+   "title": "1756; while in 1757, Clairault estimated the masses of the moon and",
+   "era": "industrial",
+   "file": "eras/industrial/012737-1756-while-1757-clairault-estimated-masses-moon.md",
+   "at": "2026-12-07T11:49:30+00:00"
   }
  ]
 }
