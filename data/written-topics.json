@@ -1,5 +1,5 @@
 {
- "count": 10448,
+ "count": 10449,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73136,6 +73136,13 @@
    "era": "ancient",
    "file": "eras/ancient/012702-hipparchus-obtained-completion-alexandria-his-observations.md",
    "at": "2026-12-07T05:29:55+00:00"
+  },
+  {
+   "slug": "newcomb-who-compiled-instructive-table-equinoxes",
+   "title": "Newcomb, who has compiled an instructive table of the equinoxes",
+   "era": "ancient",
+   "file": "eras/ancient/012703-newcomb-who-compiled-instructive-table-equinoxes.md",
+   "at": "2026-12-07T05:39:43+00:00"
   }
  ]
 }
