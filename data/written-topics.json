@@ -1,5 +1,5 @@
 {
- "count": 10527,
+ "count": 10528,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73689,6 +73689,13 @@
    "era": "renaissance",
    "file": "eras/renaissance/012781-first-specimen-reflecting-telescope-constructed-isaac.md",
    "at": "2026-12-07T19:38:59+00:00"
+  },
+  {
+   "slug": "newton-1668-what-still-called-newtonian-design",
+   "title": "Newton in 1668. It was of what is still called \"Newtonian\" design, and",
+   "era": "renaissance",
+   "file": "eras/renaissance/012782-newton-1668-what-still-called-newtonian-design.md",
+   "at": "2026-12-07T19:49:03+00:00"
   }
  ]
 }
