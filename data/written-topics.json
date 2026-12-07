@@ -1,5 +1,5 @@
 {
- "count": 10497,
+ "count": 10498,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73479,6 +73479,13 @@
    "era": "industrial",
    "file": "eras/industrial/012751-leverrier-marked-first-solution-inverse-problem.md",
    "at": "2026-12-07T14:09:18+00:00"
+  },
+  {
+   "slug": "observational-astronomy-meanwhile-advancing-some-extent",
+   "title": "Observational astronomy, meanwhile, was advancing to some extent",
+   "era": "ancient",
+   "file": "eras/ancient/012752-observational-astronomy-meanwhile-advancing-some-extent.md",
+   "at": "2026-12-07T14:19:23+00:00"
   }
  ]
 }
