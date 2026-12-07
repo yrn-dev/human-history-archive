@@ -1,5 +1,5 @@
 {
- "count": 10475,
+ "count": 10476,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73325,6 +73325,13 @@
    "era": "renaissance",
    "file": "eras/renaissance/012729-speculationum-liber-turin-1585-perfectly-clear-ideas.md",
    "at": "2026-12-07T10:29:26+00:00"
+  },
+  {
+   "slug": "galileo-contributions-astronomy-different-quality",
+   "title": "Galileo's contributions to astronomy were of a different quality from",
+   "era": "renaissance",
+   "file": "eras/renaissance/012730-galileo-contributions-astronomy-different-quality.md",
+   "at": "2026-12-07T10:39:34+00:00"
   }
  ]
 }
