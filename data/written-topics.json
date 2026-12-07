@@ -1,5 +1,5 @@
 {
- "count": 10496,
+ "count": 10497,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73472,6 +73472,13 @@
    "era": "industrial",
    "file": "eras/industrial/012750-tisserand-poincare-others-too-numerous-mention-nor.md",
    "at": "2026-12-07T13:59:22+00:00"
+  },
+  {
+   "slug": "leverrier-marked-first-solution-inverse-problem",
+   "title": "Leverrier marked the first solution of the \"inverse problem\" of",
+   "era": "industrial",
+   "file": "eras/industrial/012751-leverrier-marked-first-solution-inverse-problem.md",
+   "at": "2026-12-07T14:09:18+00:00"
   }
  ]
 }
