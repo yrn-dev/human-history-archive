@@ -1,5 +1,5 @@
 {
- "count": 10480,
+ "count": 10481,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73360,6 +73360,13 @@
    "era": "renaissance",
    "file": "eras/renaissance/012734-rene-descartes-his-principia-philosophiae-1644.md",
    "at": "2026-12-07T11:19:26+00:00"
+  },
+  {
+   "slug": "kepler-discoveries-galileo-dynamical-demonstrations",
+   "title": "Kepler's discoveries, and by Galileo's dynamical demonstrations; its",
+   "era": "renaissance",
+   "file": "eras/renaissance/012735-kepler-discoveries-galileo-dynamical-demonstrations.md",
+   "at": "2026-12-07T11:29:52+00:00"
   }
  ]
 }
