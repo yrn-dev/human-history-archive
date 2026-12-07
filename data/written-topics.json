@@ -1,5 +1,5 @@
 {
- "count": 10539,
+ "count": 10540,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73773,6 +73773,13 @@
    "era": "industrial",
    "file": "eras/industrial/012793-pickering-1884-uranometria-nova-oxoniensis-giving.md",
    "at": "2026-12-07T21:58:51+00:00"
+  },
+  {
+   "slug": "durchmusterung-1901-1903-embracing-all-stars-magnitude",
+   "title": "Durchmusterung (1901-1903), embracing all stars to 7.5 magnitude, and",
+   "era": "modern",
+   "file": "eras/modern/012794-durchmusterung-1901-1903-embracing-all-stars-magnitude.md",
+   "at": "2026-12-07T22:08:57+00:00"
   }
  ]
 }
