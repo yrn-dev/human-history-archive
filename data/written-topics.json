@@ -1,5 +1,5 @@
 {
- "count": 10464,
+ "count": 10465,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73248,6 +73248,13 @@
    "era": "renaissance",
    "file": "eras/renaissance/012718-nor-feasible-showing-place-sun-true.md",
    "at": "2026-12-07T08:19:44+00:00"
+  },
+  {
+   "slug": "landgrave-built-cassel-1561-first-observatory",
+   "title": "The landgrave built at Cassel in 1561 the first observatory with a",
+   "era": "renaissance",
+   "file": "eras/renaissance/012719-landgrave-built-cassel-1561-first-observatory.md",
+   "at": "2026-12-07T08:49:35+00:00"
   }
  ]
 }
