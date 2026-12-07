@@ -1,5 +1,5 @@
 {
- "count": 10545,
+ "count": 10546,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73815,6 +73815,13 @@
    "era": "industrial",
    "file": "eras/industrial/012799-struve-his-disposal-1887-no-less-than-2800.md",
    "at": "2026-12-07T22:58:50+00:00"
+  },
+  {
+   "slug": "professor-kapteyn-1904-adverted-prevalence-among-all",
+   "title": "Professor Kapteyn, in 1904, adverted to the prevalence among all the",
+   "era": "modern",
+   "file": "eras/modern/012800-professor-kapteyn-1904-adverted-prevalence-among-all.md",
+   "at": "2026-12-07T23:08:52+00:00"
   }
  ]
 }
