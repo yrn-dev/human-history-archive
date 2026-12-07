@@ -1,5 +1,5 @@
 {
- "count": 10451,
+ "count": 10452,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73157,6 +73157,13 @@
    "era": "ancient",
    "file": "eras/ancient/012705-fl-400-his-daughter-hypatia-370-415-capture.md",
    "at": "2026-12-07T05:59:44+00:00"
+  },
+  {
+   "slug": "alexandria-omar-641-last-glimmer-scientific-light",
+   "title": "Alexandria by Omar in 641, the last glimmer of its scientific light",
+   "era": "middle-ages",
+   "file": "eras/middle-ages/012706-alexandria-omar-641-last-glimmer-scientific-light.md",
+   "at": "2026-12-07T06:09:50+00:00"
   }
  ]
 }
