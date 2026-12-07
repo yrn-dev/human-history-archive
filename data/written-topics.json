@@ -1,5 +1,5 @@
 {
- "count": 10440,
+ "count": 10441,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73080,6 +73080,13 @@
    "era": "modern",
    "file": "eras/modern/012694-john-wallis-1688-describes-theoretically-valid-method.md",
    "at": "2026-12-07T04:09:46+00:00"
+  },
+  {
+   "slug": "eratosthenes-276-196-native-cyrene-summoned",
+   "title": "Eratosthenes (276-196 B.C.), a native of Cyrene, was summoned from",
+   "era": "ancient",
+   "file": "eras/ancient/012695-eratosthenes-276-196-native-cyrene-summoned.md",
+   "at": "2026-12-07T04:19:43+00:00"
   }
  ]
 }
