@@ -1,5 +1,5 @@
 {
- "count": 10479,
+ "count": 10480,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73353,6 +73353,13 @@
    "era": "ancient",
    "file": "eras/ancient/012733-empirical-knowledge-scarcely-deserves-name-vere-scire-est-per.md",
    "at": "2026-12-07T11:09:26+00:00"
+  },
+  {
+   "slug": "rene-descartes-his-principia-philosophiae-1644",
+   "title": "Rene Descartes in his Principia Philosophiae (1644). And this was a",
+   "era": "renaissance",
+   "file": "eras/renaissance/012734-rene-descartes-his-principia-philosophiae-1644.md",
+   "at": "2026-12-07T11:19:26+00:00"
   }
  ]
 }
