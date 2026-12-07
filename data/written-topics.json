@@ -1,5 +1,5 @@
 {
- "count": 10543,
+ "count": 10544,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73801,6 +73801,13 @@
    "era": "industrial",
    "file": "eras/industrial/012797-kapteyn-simon-newcomb-estimate-through-analysis-their.md",
    "at": "2026-12-07T22:38:55+00:00"
+  },
+  {
+   "slug": "exhaustive-ascertainment-stellar-parallaxes-combined",
+   "title": "The exhaustive ascertainment of stellar parallaxes, combined with the",
+   "era": "industrial",
+   "file": "eras/industrial/012798-exhaustive-ascertainment-stellar-parallaxes-combined.md",
+   "at": "2026-12-07T22:49:00+00:00"
   }
  ]
 }
