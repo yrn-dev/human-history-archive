@@ -1,5 +1,5 @@
 {
- "count": 10534,
+ "count": 10535,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73738,6 +73738,13 @@
    "era": "industrial",
    "file": "eras/industrial/012788-lalande-however-published-1801-his-histoire-celeste.md",
    "at": "2026-12-07T20:59:03+00:00"
+  },
+  {
+   "slug": "paris-catalogue-1887-1892-been-compiled-valuable-catalogue",
+   "title": "Paris catalogue (1887-1892) has been compiled. A valuable catalogue of",
+   "era": "industrial",
+   "file": "eras/industrial/012789-paris-catalogue-1887-1892-been-compiled-valuable-catalogue.md",
+   "at": "2026-12-07T21:09:10+00:00"
   }
  ]
 }
