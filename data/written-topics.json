@@ -1,5 +1,5 @@
 {
- "count": 10418,
+ "count": 10419,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -72926,6 +72926,13 @@
    "era": "modern",
    "file": "eras/modern/012672-instruments-used-astronomical-research-described.md",
    "at": "2026-12-07T00:19:59+00:00"
+  },
+  {
+   "slug": "equatorial-telescope-instrument-which-can-directed",
+   "title": "The equatorial telescope (q.v.) is an instrument which can be directed",
+   "era": "industrial",
+   "file": "eras/industrial/012673-equatorial-telescope-instrument-which-can-directed.md",
+   "at": "2026-12-07T00:29:57+00:00"
   }
  ]
 }
