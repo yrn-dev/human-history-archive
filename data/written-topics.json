@@ -1,5 +1,5 @@
 {
- "count": 10491,
+ "count": 10492,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73437,6 +73437,13 @@
    "era": "industrial",
    "file": "eras/industrial/012745-crowning-trophies-gravitational-astronomy-18th-century.md",
    "at": "2026-12-07T13:09:34+00:00"
+  },
+  {
+   "slug": "mecanique-celeste-which-laplace-welded-whole-items",
+   "title": "The Mecanique celeste, in which Laplace welded into a whole the items",
+   "era": "industrial",
+   "file": "eras/industrial/012746-mecanique-celeste-which-laplace-welded-whole-items.md",
+   "at": "2026-12-07T13:19:39+00:00"
   }
  ]
 }
