@@ -1,5 +1,5 @@
 {
- "count": 10447,
+ "count": 10448,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73129,6 +73129,13 @@
    "era": "cultures",
    "file": "eras/cultures/012701-interval-250-years-elapsed-constructive-labours.md",
    "at": "2026-12-07T05:19:39+00:00"
+  },
+  {
+   "slug": "hipparchus-obtained-completion-alexandria-his-observations",
+   "title": "Hipparchus obtained completion at Alexandria. His observations were",
+   "era": "ancient",
+   "file": "eras/ancient/012702-hipparchus-obtained-completion-alexandria-his-observations.md",
+   "at": "2026-12-07T05:29:55+00:00"
   }
  ]
 }
