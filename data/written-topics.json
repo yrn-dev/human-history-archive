@@ -1,5 +1,5 @@
 {
- "count": 10666,
+ "count": 10667,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -74662,6 +74662,13 @@
    "era": "ancient",
    "file": "eras/ancient/012921-ateste-no-doubt-took-name-which-once-stood.md",
    "at": "2026-12-08T22:22:12+00:00"
+  },
+  {
+   "slug": "left-tour-burbant-sole-relic-middle-ages",
+   "title": "This left the Tour Burbant as its sole relic of the middle ages. This",
+   "era": "middle-ages",
+   "file": "eras/middle-ages/012922-left-tour-burbant-sole-relic-middle-ages.md",
+   "at": "2026-12-08T22:32:17+00:00"
   }
  ]
 }
