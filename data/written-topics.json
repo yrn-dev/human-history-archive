@@ -1,5 +1,5 @@
 {
- "count": 10564,
+ "count": 10565,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73948,6 +73948,13 @@
    "era": "modern",
    "file": "eras/modern/012818-hist-inductive-sciences-clerke-hist-astronomy.md",
    "at": "2026-12-08T02:38:41+00:00"
+  },
+  {
+   "slug": "astronomy-1898-schaubach-geschichte-der-griechischen",
+   "title": "Astronomy (1898); J.K. Schaubach, Geschichte der griechischen",
+   "era": "ancient",
+   "file": "eras/ancient/012819-astronomy-1898-schaubach-geschichte-der-griechischen.md",
+   "at": "2026-12-08T02:48:46+00:00"
   }
  ]
 }
