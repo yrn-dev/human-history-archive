@@ -1,5 +1,5 @@
 {
- "count": 10609,
+ "count": 10610,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -74263,6 +74263,13 @@
    "era": "ancient",
    "file": "eras/ancient/012864-roman-dominion-rights-existing-greek-sanctuaries.md",
    "at": "2026-12-08T11:14:26+00:00"
+  },
+  {
+   "slug": "empire-statues-emperors-eagles",
+   "title": "Under the Empire, the statues of the emperors and the eagles of the",
+   "era": "ancient",
+   "file": "eras/ancient/012865-empire-statues-emperors-eagles.md",
+   "at": "2026-12-08T11:25:26+00:00"
   }
  ]
 }
