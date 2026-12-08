@@ -1,5 +1,5 @@
 {
- "count": 10561,
+ "count": 10562,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73927,6 +73927,13 @@
    "era": "industrial",
    "file": "eras/industrial/012815-stellar-line-of-sight-work-however-made-no-satisfactory-progress.md",
    "at": "2026-12-08T02:08:46+00:00"
+  },
+  {
+   "slug": "cornewall-lewis-historical-survey-astronomy",
+   "title": "Cornewall Lewis, An Historical Survey of the Astronomy of the",
+   "era": "ancient",
+   "file": "eras/ancient/012816-cornewall-lewis-historical-survey-astronomy.md",
+   "at": "2026-12-08T02:18:36+00:00"
   }
  ]
 }
