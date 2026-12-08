@@ -1,5 +1,5 @@
 {
- "count": 10571,
+ "count": 10572,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73997,6 +73997,13 @@
    "era": "ancient",
    "file": "eras/ancient/012825-chronologie-vols-1825-1826-untersuchungen-uber-den-ursprung.md",
    "at": "2026-12-08T03:48:34+00:00"
+  },
+  {
+   "slug": "narrien-historical-account-origin-progress",
+   "title": "Narrien, An Historical Account of the Origin and Progress of",
+   "era": "modern",
+   "file": "eras/modern/012826-narrien-historical-account-origin-progress.md",
+   "at": "2026-12-08T03:58:31+00:00"
   }
  ]
 }
