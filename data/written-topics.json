@@ -1,5 +1,5 @@
 {
- "count": 10611,
+ "count": 10612,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -74277,6 +74277,13 @@
    "era": "industrial",
    "file": "eras/industrial/012866-1847-jaenisch-1868-barth-1888.md",
    "at": "2026-12-08T11:37:25+00:00"
+  },
+  {
+   "slug": "establishment-christianity-custom-asylum",
+   "title": "With the establishment of Christianity, the custom of asylum or",
+   "era": "ancient",
+   "file": "eras/ancient/012867-establishment-christianity-custom-asylum.md",
+   "at": "2026-12-08T12:11:21+00:00"
   }
  ]
 }
