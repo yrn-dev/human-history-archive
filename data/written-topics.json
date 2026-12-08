@@ -1,5 +1,5 @@
 {
- "count": 10575,
+ "count": 10576,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -74025,6 +74025,13 @@
    "era": "ancient",
    "file": "eras/ancient/012829-astropalia-classical-astypalaea-island-good-harbours.md",
    "at": "2026-12-08T04:28:30+00:00"
+  },
+  {
+   "slug": "astrophysics-branch-astronomical-science-which-treats",
+   "title": "ASTROPHYSICS, the branch of astronomical science which treats of the",
+   "era": "modern",
+   "file": "eras/modern/012830-astrophysics-branch-astronomical-science-which-treats.md",
+   "at": "2026-12-08T04:48:34+00:00"
   }
  ]
 }
