@@ -1,5 +1,5 @@
 {
- "count": 10557,
+ "count": 10558,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73899,6 +73899,13 @@
    "era": "modern",
    "file": "eras/modern/012811-vogel-published-modification-secchi-scheme-stellar.md",
    "at": "2026-12-08T01:28:44+00:00"
+  },
+  {
+   "slug": "5th-august-1864-donati-analysed-light-small",
+   "title": "On the 5th of August 1864, G.B. Donati analysed the light of a small",
+   "era": "industrial",
+   "file": "eras/industrial/012812-5th-august-1864-donati-analysed-light-small.md",
+   "at": "2026-12-08T01:38:46+00:00"
   }
  ]
 }
