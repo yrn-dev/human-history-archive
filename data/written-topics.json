@@ -1,5 +1,5 @@
 {
- "count": 10569,
+ "count": 10570,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73983,6 +73983,13 @@
    "era": "modern",
    "file": "eras/modern/012823-mondrechnung-1900-epping-strassmeier-astronomisches.md",
    "at": "2026-12-08T03:28:35+00:00"
+  },
+  {
+   "slug": "babylonier-1901-ideler-historische-untersuchungen-uber-die",
+   "title": "Babylonier (1901); C.L. Ideler, Historische Untersuchungen uber die",
+   "era": "ancient",
+   "file": "eras/ancient/012824-babylonier-1901-ideler-historische-untersuchungen-uber-die.md",
+   "at": "2026-12-08T03:38:36+00:00"
   }
  ]
 }
