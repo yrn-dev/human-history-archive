@@ -1,5 +1,5 @@
 {
- "count": 10647,
+ "count": 10648,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -74529,6 +74529,13 @@
    "era": "industrial",
    "file": "eras/industrial/012902-pacific-missouri-pacific-railways-city-seat.md",
    "at": "2026-12-08T18:47:01+00:00"
+  },
+  {
+   "slug": "western-theological-seminary-evangelical-lutheran-1893-state",
+   "title": "Western Theological Seminary (Evangelical-Lutheran, 1893); a state",
+   "era": "modern",
+   "file": "eras/modern/012903-western-theological-seminary-evangelical-lutheran-1893-state.md",
+   "at": "2026-12-08T18:57:29+00:00"
   }
  ]
 }
