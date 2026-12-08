@@ -1,5 +1,5 @@
 {
- "count": 10610,
+ "count": 10611,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -74270,6 +74270,13 @@
    "era": "ancient",
    "file": "eras/ancient/012865-empire-statues-emperors-eagles.md",
    "at": "2026-12-08T11:25:26+00:00"
+  },
+  {
+   "slug": "1847-jaenisch-1868-barth-1888",
+   "title": "1847; Jaenisch, 1868; Barth, 1888.)",
+   "era": "industrial",
+   "file": "eras/industrial/012866-1847-jaenisch-1868-barth-1888.md",
+   "at": "2026-12-08T11:37:25+00:00"
   }
  ]
 }
