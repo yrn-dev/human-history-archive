@@ -1,5 +1,5 @@
 {
- "count": 10600,
+ "count": 10601,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -74200,6 +74200,13 @@
    "era": "ancient",
    "file": "eras/ancient/012855-astylar-gr-a--privative-greek-stylos-column.md",
    "at": "2026-12-08T09:28:31+00:00"
+  },
+  {
+   "slug": "strozzi-palaces-florence-astylar-their-design",
+   "title": "Strozzi palaces in Florence are astylar in their design, in",
+   "era": "renaissance",
+   "file": "eras/renaissance/012856-strozzi-palaces-florence-astylar-their-design.md",
+   "at": "2026-12-08T09:42:27+00:00"
   }
  ]
 }
