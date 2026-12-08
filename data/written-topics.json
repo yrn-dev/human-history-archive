@@ -1,5 +1,5 @@
 {
- "count": 10556,
+ "count": 10557,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73892,6 +73892,13 @@
    "era": "industrial",
    "file": "eras/industrial/012810-huggins-lewis-rutherfurd-there-ensued-general-classification.md",
    "at": "2026-12-08T01:18:47+00:00"
+  },
+  {
+   "slug": "vogel-published-modification-secchi-scheme-stellar",
+   "title": "Vogel published a modification of Secchi's scheme of stellar",
+   "era": "modern",
+   "file": "eras/modern/012811-vogel-published-modification-secchi-scheme-stellar.md",
+   "at": "2026-12-08T01:28:44+00:00"
   }
  ]
 }
