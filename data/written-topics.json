@@ -1,5 +1,5 @@
 {
- "count": 10640,
+ "count": 10641,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -74480,6 +74480,13 @@
    "era": "ancient",
    "file": "eras/ancient/012895-robertson-smith-eng-hist-rev-ii-1887-another-story.md",
    "at": "2026-12-08T17:12:31+00:00"
+  },
+  {
+   "slug": "baudissin-pauly-wissowa-realencyc-fr-baethgen-beitrage",
+   "title": "Baudissin; and Pauly-Wissowa, Realencyc.; Fr. Baethgen, Beitrage",
+   "era": "ancient",
+   "file": "eras/ancient/012896-baudissin-pauly-wissowa-realencyc-fr-baethgen-beitrage.md",
+   "at": "2026-12-08T17:23:15+00:00"
   }
  ]
 }
