@@ -1,5 +1,5 @@
 {
- "count": 10574,
+ "count": 10575,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -74018,6 +74018,13 @@
    "era": "modern",
    "file": "eras/modern/012828-observatory-vol-xix-1896.md",
    "at": "2026-12-08T04:19:39+00:00"
+  },
+  {
+   "slug": "astropalia-classical-astypalaea-island-good-harbours",
+   "title": "ASTROPALIA (classical Astypalaea), an island, with good harbours, in",
+   "era": "ancient",
+   "file": "eras/ancient/012829-astropalia-classical-astypalaea-island-good-harbours.md",
+   "at": "2026-12-08T04:28:30+00:00"
   }
  ]
 }
