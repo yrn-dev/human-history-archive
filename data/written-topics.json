@@ -1,5 +1,5 @@
 {
- "count": 10584,
+ "count": 10585,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -74088,6 +74088,13 @@
    "era": "modern",
    "file": "eras/modern/012838-nebula-aurora-polaris.md",
    "at": "2026-12-08T06:22:26+00:00"
+  },
+  {
+   "slug": "1721-first-physician-king-poland-1729-regius",
+   "title": "(1721), first physician to the king of Poland (1729), and regius",
+   "era": "modern",
+   "file": "eras/modern/012839-1721-first-physician-king-poland-1729-regius.md",
+   "at": "2026-12-08T06:30:58+00:00"
   }
  ]
 }
