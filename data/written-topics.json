@@ -1,5 +1,5 @@
 {
- "count": 10562,
+ "count": 10563,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73934,6 +73934,13 @@
    "era": "ancient",
    "file": "eras/ancient/012816-cornewall-lewis-historical-survey-astronomy.md",
    "at": "2026-12-08T02:18:36+00:00"
+  },
+  {
+   "slug": "geschichte-der-himmelskunde-1873-wolf-geschichte-der",
+   "title": "Geschichte der Himmelskunde (1873); R. Wolf, Geschichte der",
+   "era": "cultures",
+   "file": "eras/cultures/012817-geschichte-der-himmelskunde-1873-wolf-geschichte-der.md",
+   "at": "2026-12-08T02:28:41+00:00"
   }
  ]
 }
