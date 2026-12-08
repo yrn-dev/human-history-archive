@@ -1,5 +1,5 @@
 {
- "count": 10563,
+ "count": 10564,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73941,6 +73941,13 @@
    "era": "cultures",
    "file": "eras/cultures/012817-geschichte-der-himmelskunde-1873-wolf-geschichte-der.md",
    "at": "2026-12-08T02:28:41+00:00"
+  },
+  {
+   "slug": "hist-inductive-sciences-clerke-hist-astronomy",
+   "title": "Hist. of the Inductive Sciences; A.M. Clerke, Hist. of Astronomy",
+   "era": "modern",
+   "file": "eras/modern/012818-hist-inductive-sciences-clerke-hist-astronomy.md",
+   "at": "2026-12-08T02:38:41+00:00"
   }
  ]
 }
