@@ -1,5 +1,5 @@
 {
- "count": 10623,
+ "count": 10624,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -74361,6 +74361,13 @@
    "era": "modern",
    "file": "eras/modern/012878-journal-1904.md",
    "at": "2026-12-08T14:08:43+00:00"
+  },
+  {
+   "slug": "atacamite-mineral-found-originally-desert-atacama",
+   "title": "ATACAMITE, a mineral found originally in the desert of Atacama, and",
+   "era": "modern",
+   "file": "eras/modern/012879-atacamite-mineral-found-originally-desert-atacama.md",
+   "at": "2026-12-08T14:16:10+00:00"
   }
  ]
 }
