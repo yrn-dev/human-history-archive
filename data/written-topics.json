@@ -1,5 +1,5 @@
 {
- "count": 10621,
+ "count": 10622,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -74347,6 +74347,13 @@
    "era": "industrial",
    "file": "eras/industrial/012876-erdk-zu-berlin-1899-church-south-america-outline.md",
    "at": "2026-12-08T13:45:07+00:00"
+  },
+  {
+   "slug": "physical-geography-geographical-journal-1901-john-ball-notes",
+   "title": "Physical Geography,\" Geographical Journal, 1901; John Ball, Notes",
+   "era": "modern",
+   "file": "eras/modern/012877-physical-geography-geographical-journal-1901-john-ball-notes.md",
+   "at": "2026-12-08T13:55:21+00:00"
   }
  ]
 }
