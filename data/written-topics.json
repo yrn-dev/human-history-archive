@@ -1,5 +1,5 @@
 {
- "count": 10554,
+ "count": 10555,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73878,6 +73878,13 @@
    "era": "modern",
    "file": "eras/modern/012808-novaya-zemlya-9th-august-1896-since-been.md",
    "at": "2026-12-08T00:28:49+00:00"
+  },
+  {
+   "slug": "fraunhofer-pioneer-branch-he-observed-1823-dark",
+   "title": "Fraunhofer was the pioneer in this branch. He observed, in 1823, dark",
+   "era": "industrial",
+   "file": "eras/industrial/012809-fraunhofer-pioneer-branch-he-observed-1823-dark.md",
+   "at": "2026-12-08T01:08:49+00:00"
   }
  ]
 }
