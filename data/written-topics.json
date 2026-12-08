@@ -1,5 +1,5 @@
 {
- "count": 10613,
+ "count": 10614,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -74291,6 +74291,13 @@
    "era": "ancient",
    "file": "eras/ancient/012868-asylum-right-fr-droit-asile-ger-asylrecht.md",
    "at": "2026-12-08T12:21:08+00:00"
+  },
+  {
+   "slug": "war-ba",
+   "title": "WAR.)     (T. Ba.)",
+   "era": "renaissance",
+   "file": "eras/renaissance/012869-war-ba.md",
+   "at": "2026-12-08T12:31:10+00:00"
   }
  ]
 }
