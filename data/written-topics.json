@@ -1,5 +1,5 @@
 {
- "count": 10585,
+ "count": 10587,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -74095,6 +74095,20 @@
    "era": "modern",
    "file": "eras/modern/012839-1721-first-physician-king-poland-1729-regius.md",
    "at": "2026-12-08T06:30:58+00:00"
+  },
+  {
+   "slug": "paris-his-numerous-works-which-his-fame-principally-rests",
+   "title": "Paris. Of his numerous works, that on which his fame principally rests",
+   "era": "renaissance",
+   "file": "eras/renaissance/012841-paris-his-numerous-works-which-his-fame-principally-rests.md",
+   "at": "2026-12-08T06:57:37+00:00"
+  },
+  {
+   "slug": "astura-site-favourite-villa-cicero-whither-he-retired",
+   "title": "Astura was the site of a favourite villa of Cicero, whither he retired",
+   "era": "ancient",
+   "file": "eras/ancient/012842-astura-site-favourite-villa-cicero-whither-he-retired.md",
+   "at": "2026-12-08T07:08:20+00:00"
   }
  ]
 }
