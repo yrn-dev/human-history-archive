@@ -1,5 +1,5 @@
 {
- "count": 10573,
+ "count": 10574,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -74011,6 +74011,13 @@
    "era": "industrial",
    "file": "eras/industrial/012827-astronomy-1833-dreyer-hist-planetary-systems.md",
    "at": "2026-12-08T04:08:43+00:00"
+  },
+  {
+   "slug": "observatory-vol-xix-1896",
+   "title": "Observatory, vol. xix. (1896).     (A. M. C.)",
+   "era": "modern",
+   "file": "eras/modern/012828-observatory-vol-xix-1896.md",
+   "at": "2026-12-08T04:19:39+00:00"
   }
  ]
 }
