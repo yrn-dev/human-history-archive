@@ -1,5 +1,5 @@
 {
- "count": 10583,
+ "count": 10584,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -74081,6 +74081,13 @@
    "era": "modern",
    "file": "eras/modern/012837-we-brief-view-subject-referred-mainly.md",
    "at": "2026-12-08T05:59:57+00:00"
+  },
+  {
+   "slug": "nebula-aurora-polaris",
+   "title": "NEBULA; AURORA POLARIS, &c.     (S. N.)",
+   "era": "modern",
+   "file": "eras/modern/012838-nebula-aurora-polaris.md",
+   "at": "2026-12-08T06:22:26+00:00"
   }
  ]
 }
