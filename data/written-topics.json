@@ -1,5 +1,5 @@
 {
- "count": 10649,
+ "count": 10650,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -74543,6 +74543,13 @@
    "era": "industrial",
    "file": "eras/industrial/012904-first-city-charter-granted-1858-atchison-globe.md",
    "at": "2026-12-08T19:07:12+00:00"
+  },
+  {
+   "slug": "de-graecorum-ates-notione-atque-indole-1858-berch-bedeutung",
+   "title": "De Graecorum Ates Notione atque Indole (1858); E. Berch, Bedeutung",
+   "era": "ancient",
+   "file": "eras/ancient/012905-de-graecorum-ates-notione-atque-indole-1858-berch-bedeutung.md",
+   "at": "2026-12-08T19:39:24+00:00"
   }
  ]
 }
