@@ -1,5 +1,5 @@
 {
- "count": 10566,
+ "count": 10567,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73962,6 +73962,13 @@
    "era": "ancient",
    "file": "eras/ancient/012820-astronomie-bis-auf-eratosthenes-1802-th-martin-memoire-sur.md",
    "at": "2026-12-08T02:58:49+00:00"
+  },
+  {
+   "slug": "griechen-1851-schiaparelli-precursori-del-copernico",
+   "title": "Griechen (1851); G.V. Schiaparelli, I Precursori del Copernico",
+   "era": "ancient",
+   "file": "eras/ancient/012821-griechen-1851-schiaparelli-precursori-del-copernico.md",
+   "at": "2026-12-08T03:08:39+00:00"
   }
  ]
 }
