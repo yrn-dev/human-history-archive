@@ -1,5 +1,5 @@
 {
- "count": 10565,
+ "count": 10566,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -73955,6 +73955,13 @@
    "era": "ancient",
    "file": "eras/ancient/012819-astronomy-1898-schaubach-geschichte-der-griechischen.md",
    "at": "2026-12-08T02:48:46+00:00"
+  },
+  {
+   "slug": "astronomie-bis-auf-eratosthenes-1802-th-martin-memoire-sur",
+   "title": "Astronomie bis auf Eratosthenes (1802); Th. H. Martin, \"Memoire sur",
+   "era": "ancient",
+   "file": "eras/ancient/012820-astronomie-bis-auf-eratosthenes-1802-th-martin-memoire-sur.md",
+   "at": "2026-12-08T02:58:49+00:00"
   }
  ]
 }
