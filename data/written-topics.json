@@ -1,5 +1,5 @@
 {
- "count": 10622,
+ "count": 10623,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -74354,6 +74354,13 @@
    "era": "modern",
    "file": "eras/modern/012877-physical-geography-geographical-journal-1901-john-ball-notes.md",
    "at": "2026-12-08T13:55:21+00:00"
+  },
+  {
+   "slug": "journal-1904",
+   "title": "Journal, 1904.     (A. J. L.)",
+   "era": "modern",
+   "file": "eras/modern/012878-journal-1904.md",
+   "at": "2026-12-08T14:08:43+00:00"
   }
  ]
 }
