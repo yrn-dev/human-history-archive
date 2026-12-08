@@ -1,5 +1,5 @@
 {
- "count": 10581,
+ "count": 10582,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -74067,6 +74067,13 @@
    "era": "modern",
    "file": "eras/modern/012835-limit-placed-our-knowledge-astrophysics-which-up.md",
    "at": "2026-12-08T05:41:10+00:00"
+  },
+  {
+   "slug": "outcome-drawback-our-knowledge-chemical",
+   "title": "The outcome of this drawback is that our knowledge of the chemical",
+   "era": "ancient",
+   "file": "eras/ancient/012836-outcome-drawback-our-knowledge-chemical.md",
+   "at": "2026-12-08T05:50:21+00:00"
   }
  ]
 }
