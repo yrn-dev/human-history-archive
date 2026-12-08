@@ -1,5 +1,5 @@
 {
- "count": 10617,
+ "count": 10618,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -74319,6 +74319,13 @@
    "era": "cultures",
    "file": "eras/cultures/012872-atacama-desert-arid-barren-saline-region-western-south.md",
    "at": "2026-12-08T13:01:07+00:00"
+  },
+  {
+   "slug": "america-covering-greater-part-chilean-provinces-atacama",
+   "title": "America, covering the greater part of the Chilean provinces of Atacama",
+   "era": "cultures",
+   "file": "eras/cultures/012873-america-covering-greater-part-chilean-provinces-atacama.md",
+   "at": "2026-12-08T13:11:23+00:00"
   }
  ]
 }
