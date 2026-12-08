@@ -1,5 +1,5 @@
 {
- "count": 10656,
+ "count": 10657,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -74592,6 +74592,13 @@
    "era": "ancient",
    "file": "eras/ancient/012911-scanty-fragments-pomponius-novius-collected.md",
    "at": "2026-12-08T20:43:37+00:00"
+  },
+  {
+   "slug": "ateste-mod-este-ancient-town-venetia-southern",
+   "title": "ATESTE (mod. Este, q.v.), an ancient town of Venetia, at the southern",
+   "era": "ancient",
+   "file": "eras/ancient/012912-ateste-mod-este-ancient-town-venetia-southern.md",
+   "at": "2026-12-08T20:52:50+00:00"
   }
  ]
 }
