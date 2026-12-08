@@ -1,5 +1,5 @@
 {
- "count": 10572,
+ "count": 10573,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -74004,6 +74004,13 @@
    "era": "modern",
    "file": "eras/modern/012826-narrien-historical-account-origin-progress.md",
    "at": "2026-12-08T03:58:31+00:00"
+  },
+  {
+   "slug": "astronomy-1833-dreyer-hist-planetary-systems",
+   "title": "Astronomy (1833); J.L.E. Dreyer, Hist. of the Planetary Systems",
+   "era": "industrial",
+   "file": "eras/industrial/012827-astronomy-1833-dreyer-hist-planetary-systems.md",
+   "at": "2026-12-08T04:08:43+00:00"
   }
  ]
 }
