@@ -1,5 +1,5 @@
 {
- "count": 10599,
+ "count": 10600,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -74193,6 +74193,13 @@
    "era": "ancient",
    "file": "eras/ancient/012854-chron-pp-29-37-syncellus-396-preserved-give.md",
    "at": "2026-12-08T09:18:53+00:00"
+  },
+  {
+   "slug": "astylar-gr-a--privative-greek-stylos-column",
+   "title": "ASTYLAR (from Gr. a-, privative, and [Greek: stylos], a column), an",
+   "era": "ancient",
+   "file": "eras/ancient/012855-astylar-gr-a--privative-greek-stylos-column.md",
+   "at": "2026-12-08T09:28:31+00:00"
   }
  ]
 }
