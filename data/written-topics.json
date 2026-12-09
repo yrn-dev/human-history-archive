@@ -1,5 +1,5 @@
 {
- "count": 10708,
+ "count": 10709,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -74956,6 +74956,13 @@
    "era": "ancient",
    "file": "eras/ancient/012963-mainz-1844-fr-boehringer-arius-und-athanasius-die-kirche.md",
    "at": "2026-12-09T09:37:14+00:00"
+  },
+  {
+   "slug": "(g.-k.)",
+   "title": "(G. K.)",
+   "era": "ancient",
+   "file": "eras/ancient/012964-(g.-k.).md",
+   "at": "2026-12-09T09:47:16+00:00"
   }
  ]
 }
