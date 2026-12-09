@@ -1,5 +1,5 @@
 {
- "count": 10705,
+ "count": 10706,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -74935,6 +74935,13 @@
    "era": "modern",
    "file": "eras/modern/012960-english-translation-selections-excellent-introductions.md",
    "at": "2026-12-09T09:07:21+00:00"
+  },
+  {
+   "slug": "athanasius-nachrichten-der-koniglichen-gesellschaft-der",
+   "title": "Athanasius\" (in the Nachrichten der koniglichen Gesellschaft der",
+   "era": "ancient",
+   "file": "eras/ancient/012961-athanasius-nachrichten-der-koniglichen-gesellschaft-der.md",
+   "at": "2026-12-09T09:17:19+00:00"
   }
  ]
 }
