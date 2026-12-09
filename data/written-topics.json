@@ -1,5 +1,5 @@
 {
- "count": 10702,
+ "count": 10703,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -74914,6 +74914,13 @@
    "era": "ancient",
    "file": "eras/ancient/012957-gregory-nyssa-athanasius-no-systematic-theologian-all-his.md",
    "at": "2026-12-09T08:37:23+00:00"
+  },
+  {
+   "slug": "great-father-orthodoxy",
+   "title": "\"Great,\" and as the \"Father of Orthodoxy.\"",
+   "era": "ancient",
+   "file": "eras/ancient/012958-great-father-orthodoxy.md",
+   "at": "2026-12-09T08:47:17+00:00"
   }
  ]
 }
