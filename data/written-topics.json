@@ -1,5 +1,5 @@
 {
- "count": 10704,
+ "count": 10705,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -74928,6 +74928,13 @@
    "era": "ancient",
    "file": "eras/ancient/012959-best-edition-works-athanasius-so-called-maurine.md",
    "at": "2026-12-09T08:57:18+00:00"
+  },
+  {
+   "slug": "english-translation-selections-excellent-introductions",
+   "title": "English translation of selections, with excellent introductions to the",
+   "era": "modern",
+   "file": "eras/modern/012960-english-translation-selections-excellent-introductions.md",
+   "at": "2026-12-09T09:07:21+00:00"
   }
  ]
 }
