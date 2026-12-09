@@ -1,5 +1,5 @@
 {
- "count": 10677,
+ "count": 10678,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -74739,6 +74739,13 @@
    "era": "ancient",
    "file": "eras/ancient/012932-athanaric-381-ruler-visigoths-366-380-he.md",
    "at": "2026-12-09T02:59:08+00:00"
+  },
+  {
+   "slug": "athanaric-waged-367-369-unsuccessful-war-emperor",
+   "title": "Athanaric waged, from 367 to 369, an unsuccessful war with the emperor",
+   "era": "ancient",
+   "file": "eras/ancient/012933-athanaric-waged-367-369-unsuccessful-war-emperor.md",
+   "at": "2026-12-09T03:19:55+00:00"
   }
  ]
 }
