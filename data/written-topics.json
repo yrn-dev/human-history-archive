@@ -1,5 +1,5 @@
 {
- "count": 10682,
+ "count": 10683,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -74774,6 +74774,13 @@
    "era": "ancient",
    "file": "eras/ancient/012937-athanasius-293-373-bishop-alexandria-saint-one-most.md",
    "at": "2026-12-09T05:17:19+00:00"
+  },
+  {
+   "slug": "essay-incarnation-locus-classicus",
+   "title": "The essay On the Incarnation is the locus classicus for the",
+   "era": "ancient",
+   "file": "eras/ancient/012938-essay-incarnation-locus-classicus.md",
+   "at": "2026-12-09T05:29:16+00:00"
   }
  ]
 }
