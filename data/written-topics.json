@@ -1,5 +1,5 @@
 {
- "count": 10745,
+ "count": 10746,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75215,6 +75215,13 @@
    "era": "ancient",
    "file": "eras/ancient/013000-lexikon-der-mythologie-daremberg-saglio-dictionnaire-des.md",
    "at": "2026-12-11T12:55:56+00:00"
+  },
+  {
+   "slug": "roscher-die-grundbedeutung-der-athene-nektar-und",
+   "title": "W.H. Roscher, \"Die Grundbedeutung der Athene,\" in Nektar und",
+   "era": "ancient",
+   "file": "eras/ancient/013001-roscher-die-grundbedeutung-der-athene-nektar-und.md",
+   "at": "2026-12-11T13:05:54+00:00"
   }
  ]
 }
