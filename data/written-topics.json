@@ -1,5 +1,5 @@
 {
- "count": 10752,
+ "count": 10753,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75264,6 +75264,13 @@
    "era": "ancient",
    "file": "eras/ancient/013007-suidas-only-tells-us-he-lived-times-marcus-but.md",
    "at": "2026-12-11T14:15:51+00:00"
+  },
+  {
+   "slug": "athenaeus-he-boasts-having-read-800-plays-middle-comedy",
+   "title": "Athenaeus; and he boasts of having read 800 plays of the Middle Comedy",
+   "era": "ancient",
+   "file": "eras/ancient/013008-athenaeus-he-boasts-having-read-800-plays-middle-comedy.md",
+   "at": "2026-12-11T14:25:54+00:00"
   }
  ]
 }
