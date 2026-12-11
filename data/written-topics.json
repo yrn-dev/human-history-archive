@@ -1,5 +1,5 @@
 {
- "count": 10784,
+ "count": 10785,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75488,6 +75488,13 @@
    "era": "ancient",
    "file": "eras/ancient/013039-aristophanes-lexicons-hesychius-photius-others.md",
    "at": "2026-12-11T22:06:33+00:00"
+  },
+  {
+   "slug": "1450-only-some-fragments-remain-which-well-supplemented",
+   "title": "1450, only some fragments remain, which are well supplemented by the",
+   "era": "renaissance",
+   "file": "eras/renaissance/013040-1450-only-some-fragments-remain-which-well-supplemented.md",
+   "at": "2026-12-11T22:26:33+00:00"
   }
  ]
 }
