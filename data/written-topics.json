@@ -1,5 +1,5 @@
 {
- "count": 10779,
+ "count": 10780,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75453,6 +75453,13 @@
    "era": "ancient",
    "file": "eras/ancient/013034-athens-these-other-works-earliest-topographers-only.md",
    "at": "2026-12-11T19:15:38+00:00"
+  },
+  {
+   "slug": "pausanias-visited-athens-time-when-monuments-great-age",
+   "title": "Pausanias visited Athens at a time when the monuments of the great age",
+   "era": "ancient",
+   "file": "eras/ancient/013035-pausanias-visited-athens-time-when-monuments-great-age.md",
+   "at": "2026-12-11T19:25:37+00:00"
   }
  ]
 }
