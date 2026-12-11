@@ -1,5 +1,5 @@
 {
- "count": 10789,
+ "count": 10790,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75523,6 +75523,13 @@
    "era": "renaissance",
    "file": "eras/renaissance/013044-1650-1723-fortunately-took-place-catastrophe.md",
    "at": "2026-12-11T23:16:34+00:00"
+  },
+  {
+   "slug": "parthenon-1687-spon-voyage-italie-de-dalmatie-de-grece-et",
+   "title": "Parthenon in 1687; Spon's Voyage d'Italie, de Dalmatie, de Grece et",
+   "era": "modern",
+   "file": "eras/modern/013045-parthenon-1687-spon-voyage-italie-de-dalmatie-de-grece-et.md",
+   "at": "2026-12-11T23:26:29+00:00"
   }
  ]
 }
