@@ -1,5 +1,5 @@
 {
- "count": 10755,
+ "count": 10756,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75285,6 +75285,13 @@
    "era": "ancient",
    "file": "eras/ancient/013010-ulpian-but-they-all-probably-fictitious-personages.md",
    "at": "2026-12-11T14:45:51+00:00"
+  },
+  {
+   "slug": "antoninus-whom-he-addressed-his-apology-clement",
+   "title": "Antoninus, to whom he addressed his Apology, and that Clement of",
+   "era": "ancient",
+   "file": "eras/ancient/013011-antoninus-whom-he-addressed-his-apology-clement.md",
+   "at": "2026-12-11T14:55:51+00:00"
   }
  ]
 }
