@@ -1,5 +1,5 @@
 {
- "count": 10773,
+ "count": 10774,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75411,6 +75411,13 @@
    "era": "ancient",
    "file": "eras/ancient/013028-athenian-hegemony-climate-temperate-but-liable-sudden.md",
    "at": "2026-12-11T18:15:43+00:00"
+  },
+  {
+   "slug": "purposes-scientific-topography-observation-natural",
+   "title": "For the purposes of scientific topography observation of the natural",
+   "era": "ancient",
+   "file": "eras/ancient/013029-purposes-scientific-topography-observation-natural.md",
+   "at": "2026-12-11T18:25:44+00:00"
   }
  ]
 }
