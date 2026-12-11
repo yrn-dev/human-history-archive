@@ -1,5 +1,5 @@
 {
- "count": 10753,
+ "count": 10754,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75271,6 +75271,13 @@
    "era": "ancient",
    "file": "eras/ancient/013008-athenaeus-he-boasts-having-read-800-plays-middle-comedy.md",
    "at": "2026-12-11T14:25:54+00:00"
+  },
+  {
+   "slug": "larentius-scholar-wealthy-patron-art-thus-dialogue",
+   "title": "Larentius), a scholar and wealthy patron of art. It is thus a dialogue",
+   "era": "ancient",
+   "file": "eras/ancient/013009-larentius-scholar-wealthy-patron-art-thus-dialogue.md",
+   "at": "2026-12-11T14:35:55+00:00"
   }
  ]
 }
