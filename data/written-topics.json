@@ -1,5 +1,5 @@
 {
- "count": 10783,
+ "count": 10784,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75481,6 +75481,13 @@
    "era": "ancient",
    "file": "eras/ancient/013038-pausanias-literature-succeeding-centuries-furnishes-only.md",
    "at": "2026-12-11T19:55:33+00:00"
+  },
+  {
+   "slug": "aristophanes-lexicons-hesychius-photius-others",
+   "title": "Aristophanes, the lexicons of Hesychius, Photius and others, and the",
+   "era": "ancient",
+   "file": "eras/ancient/013039-aristophanes-lexicons-hesychius-photius-others.md",
+   "at": "2026-12-11T22:06:33+00:00"
   }
  ]
 }
