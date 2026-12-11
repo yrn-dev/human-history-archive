@@ -1,5 +1,5 @@
 {
- "count": 10751,
+ "count": 10752,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75257,6 +75257,13 @@
    "era": "ancient",
    "file": "eras/ancient/013006-schola-romana-continued-high-repute-till-5th-century-similar.md",
    "at": "2026-12-11T14:05:49+00:00"
+  },
+  {
+   "slug": "suidas-only-tells-us-he-lived-times-marcus-but",
+   "title": "A.D. Suidas only tells us that he lived \"in the times of Marcus\"; but",
+   "era": "ancient",
+   "file": "eras/ancient/013007-suidas-only-tells-us-he-lived-times-marcus-but.md",
+   "at": "2026-12-11T14:15:51+00:00"
   }
  ]
 }
