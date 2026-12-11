@@ -1,5 +1,5 @@
 {
- "count": 10766,
+ "count": 10767,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75362,6 +75362,13 @@
    "era": "ancient",
    "file": "eras/ancient/013021-sir-ramsay-expositor-september-1906-pp-268-ff.md",
    "at": "2026-12-11T16:35:44+00:00"
+  },
+  {
+   "slug": "pergamum-old-man-47-his-enthusiasm-stoicism",
+   "title": "Pergamum, and was an old man in 47 B.C. In his enthusiasm for Stoicism",
+   "era": "ancient",
+   "file": "eras/ancient/013022-pergamum-old-man-47-his-enthusiasm-stoicism.md",
+   "at": "2026-12-11T16:55:45+00:00"
   }
  ]
 }
