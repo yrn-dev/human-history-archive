@@ -1,5 +1,5 @@
 {
- "count": 10746,
+ "count": 10747,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75222,6 +75222,13 @@
    "era": "ancient",
    "file": "eras/ancient/013001-roscher-die-grundbedeutung-der-athene-nektar-und.md",
    "at": "2026-12-11T13:05:54+00:00"
+  },
+  {
+   "slug": "athena-leipziger-studien-iv-1881-farnell-cults",
+   "title": "Athena,\" in Leipziger Studien, iv. (1881); L.R. Farnell, The Cults",
+   "era": "ancient",
+   "file": "eras/ancient/013002-athena-leipziger-studien-iv-1881-farnell-cults.md",
+   "at": "2026-12-11T13:25:57+00:00"
   }
  ]
 }
