@@ -1,5 +1,5 @@
 {
- "count": 10768,
+ "count": 10769,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75376,6 +75376,13 @@
    "era": "ancient",
    "file": "eras/ancient/013023-among-others-name-may-mentioned-athenodorus-teos-who.md",
    "at": "2026-12-11T17:05:47+00:00"
+  },
+  {
+   "slug": "topography-antiquities",
+   "title": "I. TOPOGRAPHY AND ANTIQUITIES",
+   "era": "ancient",
+   "file": "eras/ancient/013024-topography-antiquities.md",
+   "at": "2026-12-11T17:35:47+00:00"
   }
  ]
 }
