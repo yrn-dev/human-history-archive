@@ -1,5 +1,5 @@
 {
- "count": 10782,
+ "count": 10783,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75474,6 +75474,13 @@
    "era": "ancient",
    "file": "eras/ancient/013037-hellados-devoted-athens-ports-environs-pausanias.md",
    "at": "2026-12-11T19:45:39+00:00"
+  },
+  {
+   "slug": "pausanias-literature-succeeding-centuries-furnishes-only",
+   "title": "Pausanias. The literature of succeeding centuries furnishes only",
+   "era": "ancient",
+   "file": "eras/ancient/013038-pausanias-literature-succeeding-centuries-furnishes-only.md",
+   "at": "2026-12-11T19:55:33+00:00"
   }
  ]
 }
