@@ -1,5 +1,5 @@
 {
- "count": 10747,
+ "count": 10748,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75229,6 +75229,13 @@
    "era": "ancient",
    "file": "eras/ancient/013002-athena-leipziger-studien-iv-1881-farnell-cults.md",
    "at": "2026-12-11T13:25:57+00:00"
+  },
+  {
+   "slug": "gruppe-griechische-mythologie-ii-1907-article-greek",
+   "title": "Gruppe, Griechische Mythologie, ii. (1907). In the article GREEK",
+   "era": "ancient",
+   "file": "eras/ancient/013003-gruppe-griechische-mythologie-ii-1907-article-greek.md",
+   "at": "2026-12-11T13:35:52+00:00"
   }
  ]
 }
