@@ -1,5 +1,5 @@
 {
- "count": 10788,
+ "count": 10789,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75516,6 +75516,13 @@
    "era": "modern",
    "file": "eras/modern/013043-jacques-spon-englishman-sir-george-wheler-wheeler.md",
    "at": "2026-12-11T23:06:26+00:00"
+  },
+  {
+   "slug": "1650-1723-fortunately-took-place-catastrophe",
+   "title": "(1650-1723), fortunately took place before the catastrophe of the",
+   "era": "renaissance",
+   "file": "eras/renaissance/013044-1650-1723-fortunately-took-place-catastrophe.md",
+   "at": "2026-12-11T23:16:34+00:00"
   }
  ]
 }
