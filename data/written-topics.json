@@ -1,5 +1,5 @@
 {
- "count": 10744,
+ "count": 10745,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75208,6 +75208,13 @@
    "era": "ancient",
    "file": "eras/ancient/012999-see-articles-pauly-wissowa-realencyclopadie-roscher.md",
    "at": "2026-12-11T12:45:55+00:00"
+  },
+  {
+   "slug": "lexikon-der-mythologie-daremberg-saglio-dictionnaire-des",
+   "title": "Lexikon der Mythologie; Daremberg and Saglio's Dictionnaire des",
+   "era": "ancient",
+   "file": "eras/ancient/013000-lexikon-der-mythologie-daremberg-saglio-dictionnaire-des.md",
+   "at": "2026-12-11T12:55:56+00:00"
   }
  ]
 }
