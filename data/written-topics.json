@@ -1,5 +1,5 @@
 {
- "count": 10756,
+ "count": 10757,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75292,6 +75292,13 @@
    "era": "ancient",
    "file": "eras/ancient/013011-antoninus-whom-he-addressed-his-apology-clement.md",
    "at": "2026-12-11T14:55:51+00:00"
+  },
+  {
+   "slug": "apology-contrasting-judicial-treatment-christians",
+   "title": "In the Apology, after contrasting the judicial treatment of Christians",
+   "era": "ancient",
+   "file": "eras/ancient/013012-apology-contrasting-judicial-treatment-christians.md",
+   "at": "2026-12-11T15:05:48+00:00"
   }
  ]
 }
