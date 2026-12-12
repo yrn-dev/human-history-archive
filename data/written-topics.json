@@ -1,5 +1,5 @@
 {
- "count": 10840,
+ "count": 10841,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75880,6 +75880,13 @@
    "era": "ancient",
    "file": "eras/ancient/013095-406-xen-hell-conflagration-identical.md",
    "at": "2026-12-12T07:46:00+00:00"
+  },
+  {
+   "slug": "opisthodomos-served-athenian-treasury-5th-4th",
+   "title": "\"opisthodomos\" served as the Athenian treasury in the 5th and 4th",
+   "era": "ancient",
+   "file": "eras/ancient/013096-opisthodomos-served-athenian-treasury-5th-4th.md",
+   "at": "2026-12-12T07:56:00+00:00"
   }
  ]
 }
