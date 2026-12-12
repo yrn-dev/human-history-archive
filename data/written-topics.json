@@ -1,5 +1,5 @@
 {
- "count": 10808,
+ "count": 10809,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75656,6 +75656,13 @@
    "era": "ancient",
    "file": "eras/ancient/013063-themistocles-several-centuries-later-similar-rock-tombs.md",
    "at": "2026-12-12T02:26:22+00:00"
+  },
+  {
+   "slug": "legend-occupation-amazons-aeschylus-eum-681-seq",
+   "title": "The legend of its occupation by the Amazons (Aeschylus, Eum. 681 seq.)",
+   "era": "ancient",
+   "file": "eras/ancient/013064-legend-occupation-amazons-aeschylus-eum-681-seq.md",
+   "at": "2026-12-12T02:36:21+00:00"
   }
  ]
 }
