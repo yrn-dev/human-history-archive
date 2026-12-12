@@ -1,5 +1,5 @@
 {
- "count": 10849,
+ "count": 10850,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75943,6 +75943,13 @@
    "era": "ancient",
    "file": "eras/ancient/013104-fifty-years-between-persian-peloponnesian-wars.md",
    "at": "2026-12-12T09:15:59+00:00"
+  },
+  {
+   "slug": "athens-almost-complete-destruction-buildings",
+   "title": "Athens. The almost complete destruction of the buildings on the",
+   "era": "ancient",
+   "file": "eras/ancient/013105-athens-almost-complete-destruction-buildings.md",
+   "at": "2026-12-12T09:25:57+00:00"
   }
  ]
 }
