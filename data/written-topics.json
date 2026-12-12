@@ -1,5 +1,5 @@
 {
- "count": 10803,
+ "count": 10804,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75621,6 +75621,13 @@
    "era": "ancient",
    "file": "eras/ancient/013058-pnyx-395-ft-212-upper-portion-which-cut-out.md",
    "at": "2026-12-12T01:36:25+00:00"
+  },
+  {
+   "slug": "projecting-upper-platform-centre-chord",
+   "title": "Projecting from the upper platform at the centre of the chord of the",
+   "era": "ancient",
+   "file": "eras/ancient/013059-projecting-upper-platform-centre-chord.md",
+   "at": "2026-12-12T01:46:20+00:00"
   }
  ]
 }
