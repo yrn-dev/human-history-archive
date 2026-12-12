@@ -1,5 +1,5 @@
 {
- "count": 10887,
+ "count": 10888,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76209,6 +76209,13 @@
    "era": "ancient",
    "file": "eras/ancient/013142-parthenon-there-sculptured-zophoros-above-exterior.md",
    "at": "2026-12-12T15:35:38+00:00"
+  },
+  {
+   "slug": "roman-times-cavea-auditorium-dates-administration",
+   "title": "Roman times; the cavea or auditorium dates from the administration of",
+   "era": "ancient",
+   "file": "eras/ancient/013143-roman-times-cavea-auditorium-dates-administration.md",
+   "at": "2026-12-12T15:45:40+00:00"
   }
  ]
 }
