@@ -1,5 +1,5 @@
 {
- "count": 10931,
+ "count": 10932,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76517,6 +76517,13 @@
    "era": "industrial",
    "file": "eras/industrial/013186-french-ecole-athenes-founded-1846-scientific.md",
    "at": "2026-12-12T23:15:14+00:00"
+  },
+  {
+   "slug": "delos-delphi-which-yielded-such-remarkable-results",
+   "title": "Delos and Delphi, which have yielded such remarkable results. The",
+   "era": "ancient",
+   "file": "eras/ancient/013187-delos-delphi-which-yielded-such-remarkable-results.md",
+   "at": "2026-12-12T23:25:18+00:00"
   }
  ]
 }
