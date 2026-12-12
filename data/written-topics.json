@@ -1,5 +1,5 @@
 {
- "count": 10873,
+ "count": 10874,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76111,6 +76111,13 @@
    "era": "ancient",
    "file": "eras/ancient/013128-greeks-east-front-altar-athena-nike.md",
    "at": "2026-12-12T13:15:51+00:00"
+  },
+  {
+   "slug": "pheidias-probably-set-up-cimon-commemoration-persian",
+   "title": "Pheidias, probably set up by Cimon in commemoration of the Persian",
+   "era": "ancient",
+   "file": "eras/ancient/013129-pheidias-probably-set-up-cimon-commemoration-persian.md",
+   "at": "2026-12-12T13:25:46+00:00"
   }
  ]
 }
