@@ -1,5 +1,5 @@
 {
- "count": 10848,
+ "count": 10849,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75936,6 +75936,13 @@
    "era": "ancient",
    "file": "eras/ancient/013103-pan-introduced-persian-wars-consequence.md",
    "at": "2026-12-12T09:05:56+00:00"
+  },
+  {
+   "slug": "fifty-years-between-persian-peloponnesian-wars",
+   "title": "In the fifty years between the Persian and the Peloponnesian wars",
+   "era": "ancient",
+   "file": "eras/ancient/013104-fifty-years-between-persian-peloponnesian-wars.md",
+   "at": "2026-12-12T09:15:59+00:00"
   }
  ]
 }
