@@ -1,5 +1,5 @@
 {
- "count": 10918,
+ "count": 10919,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76426,6 +76426,13 @@
    "era": "modern",
    "file": "eras/modern/013173-syngros-george-averoff-may-especially-mentioned-royal.md",
    "at": "2026-12-12T21:05:19+00:00"
+  },
+  {
+   "slug": "amalia-which-contains-well-preserved-mosaic-floor-roman",
+   "title": "Amalia, which contains a well-preserved mosaic floor of the Roman",
+   "era": "ancient",
+   "file": "eras/ancient/013174-amalia-which-contains-well-preserved-mosaic-floor-roman.md",
+   "at": "2026-12-12T21:15:19+00:00"
   }
  ]
 }
