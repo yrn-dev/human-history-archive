@@ -1,5 +1,5 @@
 {
- "count": 10795,
+ "count": 10796,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75565,6 +75565,13 @@
    "era": "prehistoric",
    "file": "eras/prehistoric/013050-athenian-realm-greek-synoikismos-synoecism-attributed.md",
    "at": "2026-12-12T00:16:29+00:00"
+  },
+  {
+   "slug": "theseus-situation-acropolis-dominating-surrounding",
+   "title": "Theseus. The situation of the Acropolis, dominating the surrounding",
+   "era": "ancient",
+   "file": "eras/ancient/013051-theseus-situation-acropolis-dominating-surrounding.md",
+   "at": "2026-12-12T00:26:27+00:00"
   }
  ]
 }
