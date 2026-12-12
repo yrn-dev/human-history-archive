@@ -1,5 +1,5 @@
 {
- "count": 10794,
+ "count": 10795,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75558,6 +75558,13 @@
    "era": "prehistoric",
    "file": "eras/prehistoric/013049-prehistoric-athens---numerous-traces-mycenaean-epoch.md",
    "at": "2026-12-12T00:06:27+00:00"
+  },
+  {
+   "slug": "athenian-realm-greek-synoikismos-synoecism-attributed",
+   "title": "Athenian realm by the [Greek: synoikismos] (synoecism) attributed to",
+   "era": "prehistoric",
+   "file": "eras/prehistoric/013050-athenian-realm-greek-synoikismos-synoecism-attributed.md",
+   "at": "2026-12-12T00:16:29+00:00"
   }
  ]
 }
