@@ -1,5 +1,5 @@
 {
- "count": 10904,
+ "count": 10905,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76328,6 +76328,13 @@
    "era": "ancient",
    "file": "eras/ancient/013159-56-ft-height-which-48-stood-triple-rows.md",
    "at": "2026-12-12T18:25:31+00:00"
+  },
+  {
+   "slug": "roman-period---after-146-athens-territory",
+   "title": "The Roman Period.--After 146 B.C. Athens and its territory were",
+   "era": "ancient",
+   "file": "eras/ancient/013160-roman-period---after-146-athens-territory.md",
+   "at": "2026-12-12T18:35:37+00:00"
   }
  ]
 }
