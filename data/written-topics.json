@@ -1,5 +1,5 @@
 {
- "count": 10928,
+ "count": 10929,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76496,6 +76496,13 @@
    "era": "modern",
    "file": "eras/modern/013183-polytechnic-institute-contains-museum-interesting-objects.md",
    "at": "2026-12-12T22:45:15+00:00"
+  },
+  {
+   "slug": "owing-numbers-activity-institutions-both-native",
+   "title": "Owing to the numbers and activity of its institutions, both native and",
+   "era": "ancient",
+   "file": "eras/ancient/013184-owing-numbers-activity-institutions-both-native.md",
+   "at": "2026-12-12T22:55:17+00:00"
   }
  ]
 }
