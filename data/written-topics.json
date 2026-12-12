@@ -1,5 +1,5 @@
 {
- "count": 10930,
+ "count": 10931,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76510,6 +76510,13 @@
    "era": "ancient",
    "file": "eras/ancient/013185-epidaurus-eleusis-mycenae-amyclae-rhamnus-may-numbered-among.md",
    "at": "2026-12-12T23:05:20+00:00"
+  },
+  {
+   "slug": "french-ecole-athenes-founded-1846-scientific",
+   "title": "French Ecole d'Athenes, founded in 1846, is under the scientific",
+   "era": "industrial",
+   "file": "eras/industrial/013186-french-ecole-athenes-founded-1846-scientific.md",
+   "at": "2026-12-12T23:15:14+00:00"
   }
  ]
 }
