@@ -1,5 +1,5 @@
 {
- "count": 10916,
+ "count": 10917,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76412,6 +76412,13 @@
    "era": "ancient",
    "file": "eras/ancient/013171-ii-modern-city.md",
    "at": "2026-12-12T20:45:26+00:00"
+  },
+  {
+   "slug": "conclusion-greek-war-independence-athens-little",
+   "title": "At the conclusion of the Greek War of Independence, Athens was little",
+   "era": "modern",
+   "file": "eras/modern/013172-conclusion-greek-war-independence-athens-little.md",
+   "at": "2026-12-12T20:55:21+00:00"
   }
  ]
 }
