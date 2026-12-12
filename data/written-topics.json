@@ -1,5 +1,5 @@
 {
- "count": 10858,
+ "count": 10859,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76006,6 +76006,13 @@
    "era": "ancient",
    "file": "eras/ancient/013113-peiraeus-defences-point-little-north-west-their.md",
    "at": "2026-12-12T10:45:55+00:00"
+  },
+  {
+   "slug": "cantharus-west-smaller-ports-zea-munychia",
+   "title": "Cantharus on the west and the smaller ports of Zea and Munychia",
+   "era": "ancient",
+   "file": "eras/ancient/013114-cantharus-west-smaller-ports-zea-munychia.md",
+   "at": "2026-12-12T10:55:53+00:00"
   }
  ]
 }
