@@ -1,5 +1,5 @@
 {
- "count": 10801,
+ "count": 10802,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75607,6 +75607,13 @@
    "era": "ancient",
    "file": "eras/ancient/013056-asclepius-well-known-passage-lucian-piscator-47-cannot.md",
    "at": "2026-12-12T01:16:19+00:00"
+  },
+  {
+   "slug": "pelasgic-era-may-perhaps-referred-curtius",
+   "title": "To the \"Pelasgic\" era may perhaps be referred (with Curtius and",
+   "era": "ancient",
+   "file": "eras/ancient/013057-pelasgic-era-may-perhaps-referred-curtius.md",
+   "at": "2026-12-12T01:26:22+00:00"
   }
  ]
 }
