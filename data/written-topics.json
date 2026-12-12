@@ -1,5 +1,5 @@
 {
- "count": 10879,
+ "count": 10880,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76153,6 +76153,13 @@
    "era": "ancient",
    "file": "eras/ancient/013134-site-precinct-which-sacred-olive-tree-athena.md",
    "at": "2026-12-12T14:15:45+00:00"
+  },
+  {
+   "slug": "farther-west-along-north-wall-acropolis-space",
+   "title": "Farther west, along the north wall of the Acropolis, is the space",
+   "era": "ancient",
+   "file": "eras/ancient/013135-farther-west-along-north-wall-acropolis-space.md",
+   "at": "2026-12-12T14:25:47+00:00"
   }
  ]
 }
