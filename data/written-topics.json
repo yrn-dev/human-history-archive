@@ -1,5 +1,5 @@
 {
- "count": 10897,
+ "count": 10898,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76279,6 +76279,13 @@
    "era": "middle-ages",
    "file": "eras/middle-ages/013152-monastery-asomati-eastern-slope-lycabettus.md",
    "at": "2026-12-12T17:15:31+00:00"
+  },
+  {
+   "slug": "loss-political-liberty-age-creative-genius",
+   "title": "With the loss of political liberty the age of creative genius in",
+   "era": "ancient",
+   "file": "eras/ancient/013153-loss-political-liberty-age-creative-genius.md",
+   "at": "2026-12-12T17:25:33+00:00"
   }
  ]
 }
