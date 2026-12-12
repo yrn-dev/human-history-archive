@@ -1,5 +1,5 @@
 {
- "count": 10878,
+ "count": 10879,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76146,6 +76146,13 @@
    "era": "ancient",
    "file": "eras/ancient/013133-immediately-west-erechtheum-pandroseum-temenos.md",
    "at": "2026-12-12T14:05:47+00:00"
+  },
+  {
+   "slug": "site-precinct-which-sacred-olive-tree-athena",
+   "title": "The site of this precinct, in which the sacred olive tree of Athena",
+   "era": "ancient",
+   "file": "eras/ancient/013134-site-precinct-which-sacred-olive-tree-athena.md",
+   "at": "2026-12-12T14:15:45+00:00"
   }
  ]
 }
