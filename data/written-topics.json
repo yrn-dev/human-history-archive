@@ -1,5 +1,5 @@
 {
- "count": 10872,
+ "count": 10873,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76104,6 +76104,13 @@
    "era": "ancient",
    "file": "eras/ancient/013127-450-probably-finished-outbreak.md",
    "at": "2026-12-12T13:05:50+00:00"
+  },
+  {
+   "slug": "greeks-east-front-altar-athena-nike",
+   "title": "Greeks. Before the east front was the altar of Athena Nike. The",
+   "era": "ancient",
+   "file": "eras/ancient/013128-greeks-east-front-altar-athena-nike.md",
+   "at": "2026-12-12T13:15:51+00:00"
   }
  ]
 }
