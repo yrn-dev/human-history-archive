@@ -1,5 +1,5 @@
 {
- "count": 10868,
+ "count": 10869,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76076,6 +76076,13 @@
    "era": "ancient",
    "file": "eras/ancient/013123-northern-side-cimon-completed-wall-themistocles-both.md",
    "at": "2026-12-12T12:25:59+00:00"
+  },
+  {
+   "slug": "aglaurus-enclosed-masonry-south-western-corner",
+   "title": "Aglaurus was enclosed in masonry. At the south-western corner, on the",
+   "era": "ancient",
+   "file": "eras/ancient/013124-aglaurus-enclosed-masonry-south-western-corner.md",
+   "at": "2026-12-12T12:35:49+00:00"
   }
  ]
 }
