@@ -1,5 +1,5 @@
 {
- "count": 10832,
+ "count": 10833,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75824,6 +75824,13 @@
    "era": "ancient",
    "file": "eras/ancient/013087-academy-greek-famous-seat-platonic-philosophy.md",
    "at": "2026-12-12T06:26:04+00:00"
+  },
+  {
+   "slug": "little-known-buildings-acropolis-pre-persian",
+   "title": "Little was known of the buildings on the Acropolis in the pre-Persian",
+   "era": "ancient",
+   "file": "eras/ancient/013088-little-known-buildings-acropolis-pre-persian.md",
+   "at": "2026-12-12T06:36:07+00:00"
   }
  ]
 }
