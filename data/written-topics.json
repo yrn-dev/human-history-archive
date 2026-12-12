@@ -1,5 +1,5 @@
 {
- "count": 10847,
+ "count": 10848,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75929,6 +75929,13 @@
    "era": "ancient",
    "file": "eras/ancient/013102-apollo-been-discovered-whole-locality-seat.md",
    "at": "2026-12-12T08:55:59+00:00"
+  },
+  {
+   "slug": "pan-introduced-persian-wars-consequence",
+   "title": "Pan was introduced after the Persian wars, in consequence of an",
+   "era": "ancient",
+   "file": "eras/ancient/013103-pan-introduced-persian-wars-consequence.md",
+   "at": "2026-12-12T09:05:56+00:00"
   }
  ]
 }
