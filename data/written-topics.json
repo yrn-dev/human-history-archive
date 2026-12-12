@@ -1,5 +1,5 @@
 {
- "count": 10891,
+ "count": 10892,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76237,6 +76237,13 @@
    "era": "ancient",
    "file": "eras/ancient/013146-immediately-west-theatre-dionysus-sacred-precinct.md",
    "at": "2026-12-12T16:15:35+00:00"
+  },
+  {
+   "slug": "asclepius-which-excavated-archaeological-society",
+   "title": "Asclepius, which was excavated by the Archaeological Society in",
+   "era": "ancient",
+   "file": "eras/ancient/013147-asclepius-which-excavated-archaeological-society.md",
+   "at": "2026-12-12T16:25:37+00:00"
   }
  ]
 }
