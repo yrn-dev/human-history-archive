@@ -1,5 +1,5 @@
 {
- "count": 10799,
+ "count": 10800,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75593,6 +75593,13 @@
    "era": "ancient",
    "file": "eras/ancient/013054-herodotus-vi-137-wall-around-greek-peri.md",
    "at": "2026-12-12T00:56:24+00:00"
+  },
+  {
+   "slug": "acropolis-thucydides-ii-17-beneath",
+   "title": "Acropolis, and that of Thucydides (ii. 17) that it was \"beneath\"",
+   "era": "ancient",
+   "file": "eras/ancient/013055-acropolis-thucydides-ii-17-beneath.md",
+   "at": "2026-12-12T01:06:28+00:00"
   }
  ]
 }
