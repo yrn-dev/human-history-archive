@@ -1,5 +1,5 @@
 {
- "count": 10800,
+ "count": 10801,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75600,6 +75600,13 @@
    "era": "ancient",
    "file": "eras/ancient/013055-acropolis-thucydides-ii-17-beneath.md",
    "at": "2026-12-12T01:06:28+00:00"
+  },
+  {
+   "slug": "asclepius-well-known-passage-lucian-piscator-47-cannot",
+   "title": "Asclepius. The well-known passage of Lucian (Piscator, 47) cannot be",
+   "era": "ancient",
+   "file": "eras/ancient/013056-asclepius-well-known-passage-lucian-piscator-47-cannot.md",
+   "at": "2026-12-12T01:16:19+00:00"
   }
  ]
 }
