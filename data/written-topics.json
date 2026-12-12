@@ -1,5 +1,5 @@
 {
- "count": 10859,
+ "count": 10860,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76013,6 +76013,13 @@
    "era": "ancient",
    "file": "eras/ancient/013114-cantharus-west-smaller-ports-zea-munychia.md",
    "at": "2026-12-12T10:55:53+00:00"
+  },
+  {
+   "slug": "cantharus-harbour-extended-emporium-digma-centre",
+   "title": "Cantharus harbour extended the emporium, or Digma, the centre of",
+   "era": "ancient",
+   "file": "eras/ancient/013115-cantharus-harbour-extended-emporium-digma-centre.md",
+   "at": "2026-12-12T11:05:51+00:00"
   }
  ]
 }
