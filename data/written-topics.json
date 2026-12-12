@@ -1,5 +1,5 @@
 {
- "count": 10888,
+ "count": 10889,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76216,6 +76216,13 @@
    "era": "ancient",
    "file": "eras/ancient/013143-roman-times-cavea-auditorium-dates-administration.md",
    "at": "2026-12-12T15:45:40+00:00"
+  },
+  {
+   "slug": "greek-paraskenia-either-side-front-built",
+   "title": "([Greek: paraskenia]) on either side; in front of this was built in",
+   "era": "ancient",
+   "file": "eras/ancient/013144-greek-paraskenia-either-side-front-built.md",
+   "at": "2026-12-12T15:55:36+00:00"
   }
  ]
 }
