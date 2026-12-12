@@ -1,5 +1,5 @@
 {
- "count": 10869,
+ "count": 10870,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76083,6 +76083,13 @@
    "era": "ancient",
    "file": "eras/ancient/013124-aglaurus-enclosed-masonry-south-western-corner.md",
    "at": "2026-12-12T12:35:49+00:00"
+  },
+  {
+   "slug": "greater-monuments-classical-epoch-acropolis",
+   "title": "The greater monuments of the classical epoch on the Acropolis are",
+   "era": "ancient",
+   "file": "eras/ancient/013125-greater-monuments-classical-epoch-acropolis.md",
+   "at": "2026-12-12T12:45:48+00:00"
   }
  ]
 }
