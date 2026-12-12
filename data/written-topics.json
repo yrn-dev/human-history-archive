@@ -1,5 +1,5 @@
 {
- "count": 10927,
+ "count": 10928,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76489,6 +76489,13 @@
    "era": "industrial",
    "file": "eras/industrial/013182-institute-acropolis-museum-opened-1878-possesses-singularly.md",
    "at": "2026-12-12T22:35:16+00:00"
+  },
+  {
+   "slug": "polytechnic-institute-contains-museum-interesting-objects",
+   "title": "The Polytechnic Institute contains a museum of interesting objects",
+   "era": "modern",
+   "file": "eras/modern/013183-polytechnic-institute-contains-museum-interesting-objects.md",
+   "at": "2026-12-12T22:45:15+00:00"
   }
  ]
 }
