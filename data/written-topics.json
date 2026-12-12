@@ -1,5 +1,5 @@
 {
- "count": 10798,
+ "count": 10799,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75586,6 +75586,13 @@
    "era": "prehistoric",
    "file": "eras/prehistoric/013053-these-early-fortifications-acropolis-ascribed-primitive.md",
    "at": "2026-12-12T00:46:29+00:00"
+  },
+  {
+   "slug": "herodotus-vi-137-wall-around-greek-peri",
+   "title": "Herodotus (vi. 137) that the wall was \"around\" ([Greek: peri]) the",
+   "era": "ancient",
+   "file": "eras/ancient/013054-herodotus-vi-137-wall-around-greek-peri.md",
+   "at": "2026-12-12T00:56:24+00:00"
   }
  ]
 }
