@@ -1,5 +1,5 @@
 {
- "count": 10821,
+ "count": 10822,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -75747,6 +75747,13 @@
    "era": "ancient",
    "file": "eras/ancient/013076-1892-dorpfeld-began-series-excavations-district-between.md",
    "at": "2026-12-12T04:36:16+00:00"
+  },
+  {
+   "slug": "pausanias-14-who-never-deviates-without-reason",
+   "title": "Pausanias (i. 14. 1), who never deviates without reason from the",
+   "era": "ancient",
+   "file": "eras/ancient/013077-pausanias-14-who-never-deviates-without-reason.md",
+   "at": "2026-12-12T04:46:16+00:00"
   }
  ]
 }
