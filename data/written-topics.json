@@ -1,5 +1,5 @@
 {
- "count": 10905,
+ "count": 10906,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76335,6 +76335,13 @@
    "era": "ancient",
    "file": "eras/ancient/013160-roman-period---after-146-athens-territory.md",
    "at": "2026-12-12T18:35:37+00:00"
+  },
+  {
+   "slug": "varro-de-re-rust-iii-17-therefore-cannot-later-date",
+   "title": "Varro (De re rust. iii. 5. 17), and therefore cannot be of later date",
+   "era": "ancient",
+   "file": "eras/ancient/013161-varro-de-re-rust-iii-17-therefore-cannot-later-date.md",
+   "at": "2026-12-12T18:55:32+00:00"
   }
  ]
 }
