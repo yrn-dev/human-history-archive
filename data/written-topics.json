@@ -1,5 +1,5 @@
 {
- "count": 11010,
+ "count": 11012,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77070,6 +77070,20 @@
    "era": "ancient",
    "file": "eras/ancient/013265-1890-curtius-milchhofer-stadtgeschichte-von-athen.md",
    "at": "2026-12-13T13:04:39+00:00"
+  },
+  {
+   "slug": "berlin-1891-hitzig-blumner-pausanias-text",
+   "title": "(Berlin, 1891); H. Hitzig and H. Blumner, Pausanias (text and",
+   "era": "ancient",
+   "file": "eras/ancient/013266-berlin-1891-hitzig-blumner-pausanias-text.md",
+   "at": "2026-12-13T13:14:37+00:00"
+  },
+  {
+   "slug": "translation-commentary-vols-london-1898-commentary",
+   "title": "(translation and commentary; 6 vols., London, 1898. The commentary on",
+   "era": "ancient",
+   "file": "eras/ancient/013267-translation-commentary-vols-london-1898-commentary.md",
+   "at": "2026-12-13T13:24:42+00:00"
   }
  ]
 }
