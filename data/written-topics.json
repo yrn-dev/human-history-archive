@@ -1,5 +1,5 @@
 {
- "count": 11047,
+ "count": 11048,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77329,6 +77329,13 @@
    "era": "middle-ages",
    "file": "eras/middle-ages/013302-bedlam-bellenden-john.md",
    "at": "2026-12-13T20:34:18+00:00"
+  },
+  {
+   "slug": "bedmar-alphonso-bella-cueva-belles-lettres",
+   "title": "BEDMAR, ALPHONSO BELLA CUEVA     BELLES-LETTRES",
+   "era": "renaissance",
+   "file": "eras/renaissance/013303-bedmar-alphonso-bella-cueva-belles-lettres.md",
+   "at": "2026-12-13T20:44:12+00:00"
   }
  ]
 }
