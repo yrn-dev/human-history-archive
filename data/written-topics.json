@@ -1,5 +1,5 @@
 {
- "count": 11038,
+ "count": 11039,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77266,6 +77266,13 @@
    "era": "industrial",
    "file": "eras/industrial/013293-toledo-ohio-central-ohio-central-lines-hocking-valley.md",
    "at": "2026-12-13T19:04:16+00:00"
+  },
+  {
+   "slug": "1908-college-liberal-arts-state-normal-college-1902",
+   "title": "1908 a college of liberal arts, a state normal college (1902), a",
+   "era": "modern",
+   "file": "eras/modern/013294-1908-college-liberal-arts-state-normal-college-1902.md",
+   "at": "2026-12-13T19:14:17+00:00"
   }
  ]
 }
