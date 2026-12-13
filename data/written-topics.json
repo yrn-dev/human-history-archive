@@ -1,5 +1,5 @@
 {
- "count": 11064,
+ "count": 11065,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77448,6 +77448,13 @@
    "era": "middle-ages",
    "file": "eras/middle-ages/013319-bela-iv-benedict.md",
    "at": "2026-12-13T23:34:14+00:00"
+  },
+  {
+   "slug": "bela-capital-las-bela-benedict-alignan",
+   "title": "BELA (capital of Las Bela)       BENEDICT OF ALIGNAN",
+   "era": "cultures",
+   "file": "eras/cultures/013320-bela-capital-las-bela-benedict-alignan.md",
+   "at": "2026-12-13T23:44:07+00:00"
   }
  ]
 }
