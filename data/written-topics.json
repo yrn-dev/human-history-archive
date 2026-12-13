@@ -1,5 +1,5 @@
 {
- "count": 11063,
+ "count": 11064,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77441,6 +77441,13 @@
    "era": "modern",
    "file": "eras/modern/013318-bel-benedek-ludwig.md",
    "at": "2026-12-13T23:24:09+00:00"
+  },
+  {
+   "slug": "bela-iv-benedict",
+   "title": "BELA IV.                         BENEDICT",
+   "era": "middle-ages",
+   "file": "eras/middle-ages/013319-bela-iv-benedict.md",
+   "at": "2026-12-13T23:34:14+00:00"
   }
  ]
 }
