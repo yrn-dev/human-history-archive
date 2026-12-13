@@ -1,5 +1,5 @@
 {
- "count": 10986,
+ "count": 10987,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76902,6 +76902,13 @@
    "era": "ancient",
    "file": "eras/ancient/013241-inscriptions-corpus-inscriptionum-atticarum-supplements.md",
    "at": "2026-12-13T08:54:46+00:00"
+  },
+  {
+   "slug": "byzantine-period---the-city-now-sank-position",
+   "title": "8. Byzantine Period.--The city now sank into the position of a",
+   "era": "middle-ages",
+   "file": "eras/middle-ages/013242-byzantine-period---the-city-now-sank-position.md",
+   "at": "2026-12-13T09:14:50+00:00"
   }
  ]
 }
