@@ -1,5 +1,5 @@
 {
- "count": 11026,
+ "count": 11027,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77182,6 +77182,13 @@
    "era": "middle-ages",
    "file": "eras/middle-ages/013281-nos-11-12-byzantine-medieval-periods-william.md",
    "at": "2026-12-13T15:54:33+00:00"
+  },
+  {
+   "slug": "karten-van-attika-published-explanatory-text-german",
+   "title": "Karten van Attika, published with explanatory text by the German",
+   "era": "ancient",
+   "file": "eras/ancient/013282-karten-van-attika-published-explanatory-text-german.md",
+   "at": "2026-12-13T16:24:26+00:00"
   }
  ]
 }
