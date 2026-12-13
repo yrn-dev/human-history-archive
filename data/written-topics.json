@@ -1,5 +1,5 @@
 {
- "count": 11019,
+ "count": 11020,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77133,6 +77133,13 @@
    "era": "ancient",
    "file": "eras/ancient/013274-magne-le-parthenon-paris-1895-durm-der-zustand-der-antiken.md",
    "at": "2026-12-13T14:34:31+00:00"
+  },
+  {
+   "slug": "royal-institute-british-architects-1897-balanos",
+   "title": "Royal Institute of British Architects for 1897; N.M. Balanos in",
+   "era": "industrial",
+   "file": "eras/industrial/013275-royal-institute-british-architects-1897-balanos.md",
+   "at": "2026-12-13T14:44:31+00:00"
   }
  ]
 }
