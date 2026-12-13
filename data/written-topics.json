@@ -1,5 +1,5 @@
 {
- "count": 11046,
+ "count": 11047,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77322,6 +77322,13 @@
    "era": "cultures",
    "file": "eras/cultures/013301-bedlam-benson-george.md",
    "at": "2026-12-13T20:24:19+00:00"
+  },
+  {
+   "slug": "bedlam-bellenden-john",
+   "title": "BEDLAM                           BELLENDEN, JOHN",
+   "era": "middle-ages",
+   "file": "eras/middle-ages/013302-bedlam-bellenden-john.md",
+   "at": "2026-12-13T20:34:18+00:00"
   }
  ]
 }
