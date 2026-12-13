@@ -1,5 +1,5 @@
 {
- "count": 11031,
+ "count": 11032,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77217,6 +77217,13 @@
    "era": "modern",
    "file": "eras/modern/013286-founded-1801-seat-university-georgia-which.md",
    "at": "2026-12-13T17:14:23+00:00"
+  },
+  {
+   "slug": "agriculture-mechanic-arts-school-science-1872-state",
+   "title": "Agriculture and Mechanic Arts (the School of Science, 1872), the State",
+   "era": "industrial",
+   "file": "eras/industrial/013287-agriculture-mechanic-arts-school-science-1872-state.md",
+   "at": "2026-12-13T17:24:26+00:00"
   }
  ]
 }
