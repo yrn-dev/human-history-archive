@@ -1,5 +1,5 @@
 {
- "count": 10980,
+ "count": 10981,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76860,6 +76860,13 @@
    "era": "ancient",
    "file": "eras/ancient/013235-authorities-history-ancient-athens-mostly-found.md",
    "at": "2026-12-13T07:44:53+00:00"
+  },
+  {
+   "slug": "political-parties-athens-cambridge-1889-gilbert-beitrage",
+   "title": "Political Parties at Athens (Cambridge, 1889); G. Gilbert, Beitrage",
+   "era": "ancient",
+   "file": "eras/ancient/013236-political-parties-athens-cambridge-1889-gilbert-beitrage.md",
+   "at": "2026-12-13T08:04:52+00:00"
   }
  ]
 }
