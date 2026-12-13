@@ -1,5 +1,5 @@
 {
- "count": 10982,
+ "count": 10983,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76874,6 +76874,13 @@
    "era": "ancient",
    "file": "eras/ancient/013237-dumont-essai-sur-ephebie-attique-paris-1875-latin.md",
    "at": "2026-12-13T08:14:48+00:00"
+  },
+  {
+   "slug": "athens-wilamowitz-moellendorff-aristoteles-und-athen",
+   "title": "Athens\"; U. v. Wilamowitz-Moellendorff, Aristoteles und Athen",
+   "era": "ancient",
+   "file": "eras/ancient/013238-athens-wilamowitz-moellendorff-aristoteles-und-athen.md",
+   "at": "2026-12-13T08:24:50+00:00"
   }
  ]
 }
