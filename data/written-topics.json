@@ -1,5 +1,5 @@
 {
- "count": 11060,
+ "count": 11061,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77420,6 +77420,13 @@
    "era": "middle-ages",
    "file": "eras/middle-ages/013315-beha-ud-din-zuhair-belvidere-illinois.md",
    "at": "2026-12-13T22:54:06+00:00"
+  },
+  {
+   "slug": "behr-william-joseph-bembridge-beds",
+   "title": "BEHR, WILLIAM JOSEPH             BEMBRIDGE BEDS",
+   "era": "industrial",
+   "file": "eras/industrial/013316-behr-william-joseph-bembridge-beds.md",
+   "at": "2026-12-13T23:04:08+00:00"
   }
  ]
 }
