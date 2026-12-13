@@ -1,5 +1,5 @@
 {
- "count": 11030,
+ "count": 11031,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77210,6 +77210,13 @@
    "era": "industrial",
    "file": "eras/industrial/013285-central-georgia-southern-seaboard-air-line.md",
    "at": "2026-12-13T17:04:21+00:00"
+  },
+  {
+   "slug": "founded-1801-seat-university-georgia-which",
+   "title": "It was founded in 1801 as the seat of the university of Georgia, which",
+   "era": "modern",
+   "file": "eras/modern/013286-founded-1801-seat-university-georgia-which.md",
+   "at": "2026-12-13T17:14:23+00:00"
   }
  ]
 }
