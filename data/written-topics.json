@@ -1,5 +1,5 @@
 {
- "count": 10985,
+ "count": 10986,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76895,6 +76895,13 @@
    "era": "ancient",
    "file": "eras/ancient/013240-1891-finance-statistics-boeckh-public-economy.md",
    "at": "2026-12-13T08:44:50+00:00"
+  },
+  {
+   "slug": "inscriptions-corpus-inscriptionum-atticarum-supplements",
+   "title": "Inscriptions: Corpus Inscriptionum Atticarum, with supplements",
+   "era": "ancient",
+   "file": "eras/ancient/013241-inscriptions-corpus-inscriptionum-atticarum-supplements.md",
+   "at": "2026-12-13T08:54:46+00:00"
   }
  ]
 }
