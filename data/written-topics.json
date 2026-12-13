@@ -1,5 +1,5 @@
 {
- "count": 11048,
+ "count": 11049,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77336,6 +77336,13 @@
    "era": "renaissance",
    "file": "eras/renaissance/013303-bedmar-alphonso-bella-cueva-belles-lettres.md",
    "at": "2026-12-13T20:44:12+00:00"
+  },
+  {
+   "slug": "bedsore-belley",
+   "title": "BEDSORE                          BELLEY",
+   "era": "cultures",
+   "file": "eras/cultures/013304-bedsore-belley.md",
+   "at": "2026-12-13T21:04:14+00:00"
   }
  ]
 }
