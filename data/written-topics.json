@@ -1,5 +1,5 @@
 {
- "count": 11008,
+ "count": 11010,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77056,6 +77056,20 @@
    "era": "ancient",
    "file": "eras/ancient/013263-general-bibliography--w-leake-topography-athens-demi.md",
    "at": "2026-12-13T12:44:42+00:00"
+  },
+  {
+   "slug": "2nd-ed-london-1841-wachsmuth-die-stadt-athen-im-alterthum",
+   "title": "(2nd ed., London, 1841); C. Wachsmuth, Die Stadt Athen im Alterthum",
+   "era": "ancient",
+   "file": "eras/ancient/013264-2nd-ed-london-1841-wachsmuth-die-stadt-athen-im-alterthum.md",
+   "at": "2026-12-13T12:54:38+00:00"
+  },
+  {
+   "slug": "1890-curtius-milchhofer-stadtgeschichte-von-athen",
+   "title": "1890); E. Curtius and A. Milchhofer, Stadtgeschichte von Athen",
+   "era": "ancient",
+   "file": "eras/ancient/013265-1890-curtius-milchhofer-stadtgeschichte-von-athen.md",
+   "at": "2026-12-13T13:04:39+00:00"
   }
  ]
 }
