@@ -1,5 +1,5 @@
 {
- "count": 10984,
+ "count": 10985,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76888,6 +76888,13 @@
    "era": "ancient",
    "file": "eras/ancient/013239-berlin-leipzig-1893-vol-ii-gilbert-greek.md",
    "at": "2026-12-13T08:34:55+00:00"
+  },
+  {
+   "slug": "1891-finance-statistics-boeckh-public-economy",
+   "title": "1891). (6) Finance and statistics: A. Boeckh, The Public Economy of",
+   "era": "ancient",
+   "file": "eras/ancient/013240-1891-finance-statistics-boeckh-public-economy.md",
+   "at": "2026-12-13T08:44:50+00:00"
   }
  ]
 }
