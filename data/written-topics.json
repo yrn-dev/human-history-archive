@@ -1,5 +1,5 @@
 {
- "count": 11016,
+ "count": 11017,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77112,6 +77112,13 @@
    "era": "ancient",
    "file": "eras/ancient/013271-acropolis-athens-1909-see-also-botticher-die-akropolis.md",
    "at": "2026-12-13T14:04:34+00:00"
+  },
+  {
+   "slug": "athenarum-bonn-1900-furtwangler-masterpieces-greek",
+   "title": "Athenarum (Bonn, 1900); A. Furtwangler, Masterpieces of Greek",
+   "era": "ancient",
+   "file": "eras/ancient/013272-athenarum-bonn-1900-furtwangler-masterpieces-greek.md",
+   "at": "2026-12-13T14:14:30+00:00"
   }
  ]
 }
