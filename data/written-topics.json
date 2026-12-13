@@ -1,5 +1,5 @@
 {
- "count": 11050,
+ "count": 11051,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77350,6 +77350,13 @@
    "era": "modern",
    "file": "eras/modern/013305-bee-belligerency.md",
    "at": "2026-12-13T21:14:19+00:00"
+  },
+  {
+   "slug": "beecher-lyman-bellini-lorenzo",
+   "title": "BEECHER, LYMAN                   BELLINI, LORENZO",
+   "era": "industrial",
+   "file": "eras/industrial/013306-beecher-lyman-bellini-lorenzo.md",
+   "at": "2026-12-13T21:24:17+00:00"
   }
  ]
 }
