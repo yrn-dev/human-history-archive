@@ -1,5 +1,5 @@
 {
- "count": 11032,
+ "count": 11033,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77224,6 +77224,13 @@
    "era": "industrial",
    "file": "eras/industrial/013287-agriculture-mechanic-arts-school-science-1872-state.md",
    "at": "2026-12-13T17:24:26+00:00"
+  },
+  {
+   "slug": "georgia-state-college-agriculture-1906-also-branches",
+   "title": "Georgia State College of Agriculture (1906), also branches of the",
+   "era": "modern",
+   "file": "eras/modern/013288-georgia-state-college-agriculture-1906-also-branches.md",
+   "at": "2026-12-13T17:34:27+00:00"
   }
  ]
 }
