@@ -1,5 +1,5 @@
 {
- "count": 11015,
+ "count": 11016,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77105,6 +77105,13 @@
    "era": "cultures",
    "file": "eras/cultures/013270-munich-1905-forming-vol-iii-part-ii-second-half-3rd-edition.md",
    "at": "2026-12-13T13:54:33+00:00"
+  },
+  {
+   "slug": "acropolis-athens-1909-see-also-botticher-die-akropolis",
+   "title": "Acropolis of Athens (1909); see also A. Botticher, Die Akropolis",
+   "era": "ancient",
+   "file": "eras/ancient/013271-acropolis-athens-1909-see-also-botticher-die-akropolis.md",
+   "at": "2026-12-13T14:04:34+00:00"
   }
  ]
 }
