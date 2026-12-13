@@ -1,5 +1,5 @@
 {
- "count": 11017,
+ "count": 11018,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77119,6 +77119,13 @@
    "era": "ancient",
    "file": "eras/ancient/013272-athenarum-bonn-1900-furtwangler-masterpieces-greek.md",
    "at": "2026-12-13T14:14:30+00:00"
+  },
+  {
+   "slug": "sculpture-appendix-london-1895-milchhofer-uber-die-alten",
+   "title": "Sculpture (appendix; London, 1895); A. Milchhofer, Uber die alten",
+   "era": "ancient",
+   "file": "eras/ancient/013273-sculpture-appendix-london-1895-milchhofer-uber-die-alten.md",
+   "at": "2026-12-13T14:24:34+00:00"
   }
  ]
 }
