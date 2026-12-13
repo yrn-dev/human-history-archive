@@ -1,5 +1,5 @@
 {
- "count": 11025,
+ "count": 11026,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77175,6 +77175,13 @@
    "era": "ancient",
    "file": "eras/ancient/013280-gesellschaft-der-wissenschaften-leipzig-1897-milchhofer-zur.md",
    "at": "2026-12-13T15:44:28+00:00"
+  },
+  {
+   "slug": "nos-11-12-byzantine-medieval-periods-william",
+   "title": "Nos. 9, 11, 12. For the Byzantine and medieval periods, William",
+   "era": "middle-ages",
+   "file": "eras/middle-ages/013281-nos-11-12-byzantine-medieval-periods-william.md",
+   "at": "2026-12-13T15:54:33+00:00"
   }
  ]
 }
