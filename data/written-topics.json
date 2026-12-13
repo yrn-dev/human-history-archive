@@ -1,5 +1,5 @@
 {
- "count": 11027,
+ "count": 11028,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77189,6 +77189,13 @@
    "era": "ancient",
    "file": "eras/ancient/013282-karten-van-attika-published-explanatory-text-german.md",
    "at": "2026-12-13T16:24:26+00:00"
+  },
+  {
+   "slug": "archaeological-institute-berlin-1881-see-also-baedeker-greece",
+   "title": "Archaeological Institute (Berlin, 1881). See also Baedeker's Greece",
+   "era": "ancient",
+   "file": "eras/ancient/013283-archaeological-institute-berlin-1881-see-also-baedeker-greece.md",
+   "at": "2026-12-13T16:34:26+00:00"
   }
  ]
 }
