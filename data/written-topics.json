@@ -1,5 +1,5 @@
 {
- "count": 11014,
+ "count": 11015,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77098,6 +77098,13 @@
    "era": "ancient",
    "file": "eras/ancient/013269-ancient-athens-london-1902-judeich-topographie-von-athen.md",
    "at": "2026-12-13T13:44:37+00:00"
+  },
+  {
+   "slug": "munich-1905-forming-vol-iii-part-ii-second-half-3rd-edition",
+   "title": "(Munich, 1905; forming vol. iii. part ii. second half, in 3rd edition",
+   "era": "cultures",
+   "file": "eras/cultures/013270-munich-1905-forming-vol-iii-part-ii-second-half-3rd-edition.md",
+   "at": "2026-12-13T13:54:33+00:00"
   }
  ]
 }
