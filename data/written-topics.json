@@ -1,5 +1,5 @@
 {
- "count": 11040,
+ "count": 11041,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77280,6 +77280,13 @@
    "era": "modern",
    "file": "eras/modern/013295-1908-university-53-instructors-1386-students-south.md",
    "at": "2026-12-13T19:24:28+00:00"
+  },
+  {
+   "slug": "support-literary-institution-1795-townships",
+   "title": "\"for the support of a literary institution.\" In 1795 the townships",
+   "era": "modern",
+   "file": "eras/modern/013296-support-literary-institution-1795-townships.md",
+   "at": "2026-12-13T19:34:15+00:00"
   }
  ]
 }
