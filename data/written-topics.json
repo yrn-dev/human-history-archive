@@ -1,5 +1,5 @@
 {
- "count": 11039,
+ "count": 11040,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77273,6 +77273,13 @@
    "era": "modern",
    "file": "eras/modern/013294-1908-college-liberal-arts-state-normal-college-1902.md",
    "at": "2026-12-13T19:14:17+00:00"
+  },
+  {
+   "slug": "1908-university-53-instructors-1386-students-south",
+   "title": "In 1908 the University had 53 instructors and 1386 students. South of",
+   "era": "modern",
+   "file": "eras/modern/013295-1908-university-53-instructors-1386-students-south.md",
+   "at": "2026-12-13T19:24:28+00:00"
   }
  ]
 }
