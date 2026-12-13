@@ -1,5 +1,5 @@
 {
- "count": 11057,
+ "count": 11058,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77399,6 +77399,13 @@
    "era": "modern",
    "file": "eras/modern/013312-beet-belloy-dormont-de.md",
    "at": "2026-12-13T22:24:13+00:00"
+  },
+  {
+   "slug": "behar-beluga",
+   "title": "BEHAR                            BELUGA",
+   "era": "middle-ages",
+   "file": "eras/middle-ages/013313-behar-beluga.md",
+   "at": "2026-12-13T22:34:13+00:00"
   }
  ]
 }
