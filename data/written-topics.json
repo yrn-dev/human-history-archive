@@ -1,5 +1,5 @@
 {
- "count": 11000,
+ "count": 11001,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77000,6 +77000,13 @@
    "era": "middle-ages",
    "file": "eras/middle-ages/013255-acciajuoli-dynasty-lasted-till-june-1458-when-acropolis.md",
    "at": "2026-12-13T11:24:42+00:00"
+  },
+  {
+   "slug": "10-period-turkish-rule-1458-1833---after-turkish-conquest",
+   "title": "10. Period of Turkish Rule: 1458-1833.--After the Turkish conquest",
+   "era": "middle-ages",
+   "file": "eras/middle-ages/013256-10-period-turkish-rule-1458-1833---after-turkish-conquest.md",
+   "at": "2026-12-13T11:34:57+00:00"
   }
  ]
 }
