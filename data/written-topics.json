@@ -1,5 +1,5 @@
 {
- "count": 10942,
+ "count": 10943,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76594,6 +76594,13 @@
    "era": "prehistoric",
    "file": "eras/prehistoric/013197-attica-legends-though-numerous-rarely-direct.md",
    "at": "2026-12-13T01:25:17+00:00"
+  },
+  {
+   "slug": "accords-cherished-tradition-which-made-athenians",
+   "title": "This accords with the cherished tradition which made the Athenians",
+   "era": "ancient",
+   "file": "eras/ancient/013198-accords-cherished-tradition-which-made-athenians.md",
+   "at": "2026-12-13T01:35:12+00:00"
   }
  ]
 }
