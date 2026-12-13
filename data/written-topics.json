@@ -1,5 +1,5 @@
 {
- "count": 10987,
+ "count": 10988,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76909,6 +76909,13 @@
    "era": "middle-ages",
    "file": "eras/middle-ages/013242-byzantine-period---the-city-now-sank-position.md",
    "at": "2026-12-13T09:14:50+00:00"
+  },
+  {
+   "slug": "pheidias-adornment-constantinople-further-spoliation",
+   "title": "Pheidias, for the adornment of Constantinople, and further spoliation",
+   "era": "middle-ages",
+   "file": "eras/middle-ages/013243-pheidias-adornment-constantinople-further-spoliation.md",
+   "at": "2026-12-13T09:24:51+00:00"
   }
  ]
 }
