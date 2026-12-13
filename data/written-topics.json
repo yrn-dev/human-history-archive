@@ -1,5 +1,5 @@
 {
- "count": 10988,
+ "count": 10989,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76916,6 +76916,13 @@
    "era": "middle-ages",
    "file": "eras/middle-ages/013243-pheidias-adornment-constantinople-further-spoliation.md",
    "at": "2026-12-13T09:24:51+00:00"
+  },
+  {
+   "slug": "parthenon-erechtheum-theseum-other-temples",
+   "title": "Parthenon, the Erechtheum, the \"Theseum\" and other temples were",
+   "era": "ancient",
+   "file": "eras/ancient/013244-parthenon-erechtheum-theseum-other-temples.md",
+   "at": "2026-12-13T09:34:51+00:00"
   }
  ]
 }
