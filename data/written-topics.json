@@ -1,5 +1,5 @@
 {
- "count": 11035,
+ "count": 11036,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77245,6 +77245,13 @@
    "era": "industrial",
    "file": "eras/industrial/013290-industrial-college-colored-youth-1890-near-savannah-athens.md",
    "at": "2026-12-13T18:24:18+00:00"
+  },
+  {
+   "slug": "columbus-pop-1890-2620-1900-3066-1910-5463-township",
+   "title": "Columbus. Pop. (1890) 2620; (1900) 3066; (1910) 5463; of the township",
+   "era": "modern",
+   "file": "eras/modern/013291-columbus-pop-1890-2620-1900-3066-1910-5463-township.md",
+   "at": "2026-12-13T18:44:18+00:00"
   }
  ]
 }
