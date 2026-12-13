@@ -1,5 +1,5 @@
 {
- "count": 10948,
+ "count": 10949,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76636,6 +76636,13 @@
    "era": "ancient",
    "file": "eras/ancient/013203-equalization-classes-already-far-advanced-when-towards.md",
    "at": "2026-12-13T02:25:06+00:00"
+  },
+  {
+   "slug": "revolution-accompanied-conflict-sparta-other",
+   "title": "This revolution was accompanied by a conflict with Sparta and other",
+   "era": "ancient",
+   "file": "eras/ancient/013204-revolution-accompanied-conflict-sparta-other.md",
+   "at": "2026-12-13T02:35:07+00:00"
   }
  ]
 }
