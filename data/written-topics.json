@@ -1,5 +1,5 @@
 {
- "count": 11018,
+ "count": 11019,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77126,6 +77126,13 @@
    "era": "ancient",
    "file": "eras/ancient/013273-sculpture-appendix-london-1895-milchhofer-uber-die-alten.md",
    "at": "2026-12-13T14:24:34+00:00"
+  },
+  {
+   "slug": "magne-le-parthenon-paris-1895-durm-der-zustand-der-antiken",
+   "title": "Magne, Le Parthenon (Paris, 1895); J. Durm, Der Zustand der antiken",
+   "era": "ancient",
+   "file": "eras/ancient/013274-magne-le-parthenon-paris-1895-durm-der-zustand-der-antiken.md",
+   "at": "2026-12-13T14:34:31+00:00"
   }
  ]
 }
