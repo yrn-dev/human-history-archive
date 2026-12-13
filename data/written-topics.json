@@ -1,5 +1,5 @@
 {
- "count": 10994,
+ "count": 10995,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76958,6 +76958,13 @@
    "era": "middle-ages",
    "file": "eras/middle-ages/013249-constantinople-1204-otho-de-la-roche-granted-lordship.md",
    "at": "2026-12-13T10:24:46+00:00"
+  },
+  {
+   "slug": "athens-boniface-montferrat-king-thessalonica-title",
+   "title": "Athens by Boniface of Montferrat, king of Thessalonica, with the title",
+   "era": "middle-ages",
+   "file": "eras/middle-ages/013250-athens-boniface-montferrat-king-thessalonica-title.md",
+   "at": "2026-12-13T10:34:46+00:00"
   }
  ]
 }
