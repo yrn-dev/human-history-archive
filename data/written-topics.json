@@ -1,5 +1,5 @@
 {
- "count": 10981,
+ "count": 10982,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -76867,6 +76867,13 @@
    "era": "ancient",
    "file": "eras/ancient/013236-political-parties-athens-cambridge-1889-gilbert-beitrage.md",
    "at": "2026-12-13T08:04:52+00:00"
+  },
+  {
+   "slug": "dumont-essai-sur-ephebie-attique-paris-1875-latin",
+   "title": "A. Dumont, Essai sur l'Ephebie attique (Paris, 1875). (4) The Latin",
+   "era": "ancient",
+   "file": "eras/ancient/013237-dumont-essai-sur-ephebie-attique-paris-1875-latin.md",
+   "at": "2026-12-13T08:14:48+00:00"
   }
  ]
 }
