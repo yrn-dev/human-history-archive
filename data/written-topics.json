@@ -1,5 +1,5 @@
 {
- "count": 11084,
+ "count": 11085,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77588,6 +77588,13 @@
    "era": "industrial",
    "file": "eras/industrial/013339-bellegarde-heinrich-johannes-benson-francis-robert.md",
    "at": "2026-12-14T03:13:58+00:00"
+  },
+  {
+   "slug": "belle-isle-strait",
+   "title": "BELLE ISLE, STRAIT OF",
+   "era": "modern",
+   "file": "eras/modern/013340-belle-isle-strait.md",
+   "at": "2026-12-14T03:23:53+00:00"
   }
  ]
 }
