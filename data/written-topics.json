@@ -1,5 +1,5 @@
 {
- "count": 11073,
+ "count": 11074,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77511,6 +77511,13 @@
    "era": "modern",
    "file": "eras/modern/013328-bell-john-scottish-traveller-ben-ledi.md",
    "at": "2026-12-14T01:13:57+00:00"
+  },
+  {
+   "slug": "bell-ben-macdhui",
+   "title": "BELL                             BEN MACDHUI",
+   "era": "cultures",
+   "file": "eras/cultures/013329-bell-ben-macdhui.md",
+   "at": "2026-12-14T01:24:05+00:00"
   }
  ]
 }
