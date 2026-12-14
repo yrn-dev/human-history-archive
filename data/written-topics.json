@@ -1,5 +1,5 @@
 {
- "count": 11067,
+ "count": 11068,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77469,6 +77469,13 @@
    "era": "cultures",
    "file": "eras/cultures/013322-belgae-beneficiary.md",
    "at": "2026-12-14T00:14:02+00:00"
+  },
+  {
+   "slug": "belgard-beneke-friedrich-eduard",
+   "title": "BELGARD                          BENEKE, FRIEDRICH EDUARD",
+   "era": "industrial",
+   "file": "eras/industrial/013323-belgard-beneke-friedrich-eduard.md",
+   "at": "2026-12-14T00:24:07+00:00"
   }
  ]
 }
