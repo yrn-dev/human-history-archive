@@ -1,5 +1,5 @@
 {
- "count": 11115,
+ "count": 11116,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77805,6 +77805,13 @@
    "era": "modern",
    "file": "eras/modern/013370-reclus-les-arabes-brussels-1898-rev-zwemer-arabia.md",
    "at": "2026-12-14T08:53:38+00:00"
+  },
+  {
+   "slug": "cradle-islam-1900-robertson-smith-kinship-marriage",
+   "title": "Cradle of Islam (1900); W. Robertson Smith, Kinship and Marriage in",
+   "era": "cultures",
+   "file": "eras/cultures/013371-cradle-islam-1900-robertson-smith-kinship-marriage.md",
+   "at": "2026-12-14T09:03:34+00:00"
   }
  ]
 }
