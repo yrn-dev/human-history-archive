@@ -1,5 +1,5 @@
 {
- "count": 11079,
+ "count": 11080,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77553,6 +77553,13 @@
    "era": "middle-ages",
    "file": "eras/middle-ages/013334-bellary-benno.md",
    "at": "2026-12-14T02:24:03+00:00"
+  },
+  {
+   "slug": "bell-cot-benoit-peter-leonard-leopold",
+   "title": "BELL-COT                         BENOIT, PETER LEONARD LEOPOLD",
+   "era": "modern",
+   "file": "eras/modern/013335-bell-cot-benoit-peter-leonard-leopold.md",
+   "at": "2026-12-14T02:33:52+00:00"
   }
  ]
 }
