@@ -1,5 +1,5 @@
 {
- "count": 11065,
+ "count": 11066,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77455,6 +77455,13 @@
    "era": "cultures",
    "file": "eras/cultures/013320-bela-capital-las-bela-benedict-alignan.md",
    "at": "2026-12-13T23:44:07+00:00"
+  },
+  {
+   "slug": "belfort-division-france-benedictus-abbas",
+   "title": "BELFORT (division of France)     BENEDICTUS ABBAS",
+   "era": "middle-ages",
+   "file": "eras/middle-ages/013321-belfort-division-france-benedictus-abbas.md",
+   "at": "2026-12-14T00:04:12+00:00"
   }
  ]
 }
