@@ -1,5 +1,5 @@
 {
- "count": 11165,
+ "count": 11166,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -78155,6 +78155,13 @@
    "era": "modern",
    "file": "eras/modern/013420-agricultural-department-fully-equipped-experimental-apiaries.md",
    "at": "2026-12-14T17:33:52+00:00"
+  },
+  {
+   "slug": "state-aided-apiaries-been-established-supervision",
+   "title": "State-aided apiaries have been established under the supervision of a",
+   "era": "industrial",
+   "file": "eras/industrial/013421-state-aided-apiaries-been-established-supervision.md",
+   "at": "2026-12-14T17:43:15+00:00"
   }
  ]
 }
