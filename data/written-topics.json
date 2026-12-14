@@ -1,5 +1,5 @@
 {
- "count": 11081,
+ "count": 11082,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77567,6 +77567,13 @@
    "era": "renaissance",
    "file": "eras/renaissance/013336-belleau-remy-benoit-de-sainte-more.md",
    "at": "2026-12-14T02:43:57+00:00"
+  },
+  {
+   "slug": "bellefontaine-bensley-robert",
+   "title": "BELLEFONTAINE                    BENSLEY, ROBERT",
+   "era": "modern",
+   "file": "eras/modern/013337-bellefontaine-bensley-robert.md",
+   "at": "2026-12-14T02:53:52+00:00"
   }
  ]
 }
