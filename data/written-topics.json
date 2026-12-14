@@ -1,5 +1,5 @@
 {
- "count": 11066,
+ "count": 11067,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77462,6 +77462,13 @@
    "era": "middle-ages",
    "file": "eras/middle-ages/013321-belfort-division-france-benedictus-abbas.md",
    "at": "2026-12-14T00:04:12+00:00"
+  },
+  {
+   "slug": "belgae-beneficiary",
+   "title": "BELGAE                           BENEFICIARY",
+   "era": "cultures",
+   "file": "eras/cultures/013322-belgae-beneficiary.md",
+   "at": "2026-12-14T00:14:02+00:00"
   }
  ]
 }
