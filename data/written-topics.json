@@ -1,5 +1,5 @@
 {
- "count": 11172,
+ "count": 11173,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -78204,6 +78204,13 @@
    "era": "industrial",
    "file": "eras/industrial/013427-co-medina-ohio.md",
    "at": "2026-12-14T18:43:05+00:00"
+  },
+  {
+   "slug": "natural-consequence-activity-trade-bee-appliance",
+   "title": "As a natural consequence of this activity, the trade in bee-appliance",
+   "era": "industrial",
+   "file": "eras/industrial/013428-natural-consequence-activity-trade-bee-appliance.md",
+   "at": "2026-12-14T18:53:09+00:00"
   }
  ]
 }
