@@ -1,5 +1,5 @@
 {
- "count": 11085,
+ "count": 11086,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77595,6 +77595,13 @@
    "era": "modern",
    "file": "eras/modern/013340-belle-isle-strait.md",
    "at": "2026-12-14T03:23:53+00:00"
+  },
+  {
+   "slug": "bethlehem-one-special-objects-housing",
+   "title": "Bethlehem. It had as one of its special objects the housing and",
+   "era": "middle-ages",
+   "file": "eras/middle-ages/013341-bethlehem-one-special-objects-housing.md",
+   "at": "2026-12-14T03:33:54+00:00"
   }
  ]
 }
