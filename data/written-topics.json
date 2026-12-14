@@ -1,5 +1,5 @@
 {
- "count": 11161,
+ "count": 11162,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -78127,6 +78127,13 @@
    "era": "industrial",
    "file": "eras/industrial/013416-300-colonies-probably-maximum-hives.md",
    "at": "2026-12-14T16:53:17+00:00"
+  },
+  {
+   "slug": "notable-fact-united-states-canada-australia-new",
+   "title": "It is a notable fact that in the United States, Canada, Australia, New",
+   "era": "modern",
+   "file": "eras/modern/013417-notable-fact-united-states-canada-australia-new.md",
+   "at": "2026-12-14T17:03:17+00:00"
   }
  ]
 }
