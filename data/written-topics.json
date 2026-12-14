@@ -1,5 +1,5 @@
 {
- "count": 11080,
+ "count": 11081,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77560,6 +77560,13 @@
    "era": "modern",
    "file": "eras/modern/013335-bell-cot-benoit-peter-leonard-leopold.md",
    "at": "2026-12-14T02:33:52+00:00"
+  },
+  {
+   "slug": "belleau-remy-benoit-de-sainte-more",
+   "title": "BELLEAU, REMY                    BENOIT DE SAINTE-MORE",
+   "era": "renaissance",
+   "file": "eras/renaissance/013336-belleau-remy-benoit-de-sainte-more.md",
+   "at": "2026-12-14T02:43:57+00:00"
   }
  ]
 }
