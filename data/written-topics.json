@@ -1,5 +1,5 @@
 {
- "count": 11113,
+ "count": 11114,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -77791,6 +77791,13 @@
    "era": "industrial",
    "file": "eras/industrial/013368-bibliography---johann-ludwig-burckhardt-notes-bedouins.md",
    "at": "2026-12-14T08:33:39+00:00"
+  },
+  {
+   "slug": "pilgrimage-neid-1881-desmoulins-les-francais-aujourd-hui",
+   "title": "Pilgrimage to Neid (1881); Desmoulins, Les Francais d'aujourd'hui",
+   "era": "modern",
+   "file": "eras/modern/013369-pilgrimage-neid-1881-desmoulins-les-francais-aujourd-hui.md",
+   "at": "2026-12-14T08:43:39+00:00"
   }
  ]
 }
