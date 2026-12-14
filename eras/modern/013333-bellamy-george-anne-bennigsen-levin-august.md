@@ -1,0 +1,34 @@
+# BELLAMY, GEORGE ANNE AND EDWARD; BENNIGSEN, LEVIN AUGUST AND RUDOLF VON
+
+## George Anne Bellamy
+George Anne Bellamy (1727–1788) was an English actress born in Fingal, Ireland. While she claimed her birth date was April 23, 1733, it is considered more probable that she was born in 1727. She was the illegitimate daughter of Lord Tyrawley, who served as the British ambassador at Lisbon. Her mother married a Captain Bellamy in Lisbon, and the child was named George Anne by mistake instead of Georgiana.
+
+Lord Tyrawley acknowledged her and provided her education at a convent in Boulogne. Through her father, she became acquainted with various notable figures in London. After Lord Tyrawley was appointed ambassador to Russia, she lived with her mother in London, where she met Garrick and Mrs. Woffington and entered the theatrical profession. 
+
+Bellamy's first engagement occurred in 1744 at Covent Garden, where she played the role of Monimia in *The Orphan*. She achieved immediate success due to social patronage and personal charms, performing principal tragic roles in Dublin, Edinburgh, and London until 1770. Notably, she played Juliet to Garrick's Romeo at Drury Lane; during the time Spranger Barry gave rival performances at Covent Garden, she was regarded as the superior Juliet. Her final years were marked by ill-health and poverty. She died on February 16, 1788. In 1785, she published a six-volume *Apology* detailing her private life and long career, the latter of which was noted for its licence and extravagance.
+
+## Edward Bellamy
+Edward Bellamy (1850–1898) was an American social reformer and author born on March 25, 1850, in Chicopee Falls, Massachusetts. His education included time at Union College in Schenectady, New York, as well as studies in Germany. He was admitted to the bar in 1871 but transitioned into newspaper work, serving as an editorial writer for the *New York Evening Post* and as an associate editor of the *Springfield Union* in Massachusetts.
+
+Bellamy initially published three novelettes: *Miss Ludington's Sister*, *Dr Heidenhoff's Process*, and *Six to One*. While these showed inventiveness in situation, they did not attract significant notice. He gained widespread public attention in 1888 with the publication of *Looking Backward, 2000-1887*, a work that presented ideas regarding semi-socialistic or co-operative life within city or village communities. The book was translated into several foreign languages and circulated extensively across Europe and America.
+
+Although initially viewed as a romance, the work was later accepted as a statement of Bellamy's own methods and wishes. He spent the rest of his life as a politician, lecturer, author, and editor promoting the communistic theories found in *Looking Backward*, a philosophy he termed "nationalism." A Nationalist party was organized, with a programme that Bellamy stated was embodied in the 1892 platform of the People's party, though it failed to gain a political hold. In 1897, he published *Equality* as a sequel to *Looking Backward*. He died on May 22, 1898, in Chicopee Falls.
+
+## Levin August von Bennigsen
+Count Levin August von Bennigsen (1745–1826) was a Russian general from a Hanoverian family. Born in Brunswick on February 10, 1745, he began his career as an officer of foot-guards and a page at the Hanoverian court. After retiring from the Hanoverian army in 1764, he entered Russian service as a field officer in 1773. He served in conflicts against the Turks in 1774 and 1778, reaching the rank of lieutenant-colonel in 1778. He was promoted to brigadier in 1787 following his conduct during the storming of Oczakov, and he later distinguished himself in the Persian War of 1796 and the Polish War of 1793-1794.
+
+Bennigsen took an active role in the conspiracy to assassinate Tsar Paul I, though the extent of his part in the actual assassination is not fully known. In 1801, Alexander I appointed him governor-general of Lithuania, and he became a general of cavalry in 1802. During the Napoleonic Wars, he commanded one of the Russian armies in 1806, fighting the battle of Pultusk and meeting Napoleon at the battle of Eylau on February 8, 1807, where he claimed to have inflicted Napoleon's first reverse. However, on June 14, 1807, he suffered a crushing defeat at Friedland, which led directly to the treaty of Tilsit.
+
+After a period of retirement, Bennigsen returned to the army for the 1812 campaign, where he was present at Borodino and defeated Murat at Tarutino. He was forced to retire from active military employment due to a quarrel with the Russian commander-in-chief, Marshal Kutusov. Following Kutusov's death, he was recalled to lead an army and commanded one of the columns during the decisive attack on the final day of the battle of Leipzig (October 16-19, 1813). On that evening, Alexander I made him a count. He subsequently commanded forces against Marshal Davout in North Germany. He held a command from 1815 to 1818 before retiring to his Hanoverian estate of Bante.
+
+## Rudolf von Bennigsen
+Rudolf von Bennigsen (1824–1902) was a German politician born on July 10, 1824, in Luneburg. He was the son of Karl von Bennigsen, a general and diplomat in the Hanoverian army, and descended from an old Hanoverian family. After studying at the university of Gottingen, he entered the Hanoverian civil service. He was elected to the second chamber in 1855, but resigned his public service post when the government refused him leave of absence.
+
+Bennigsen became the leader of the Liberal opposition to the reactionary government. He is distinguished from another member of the same family—the son of the Russian general Count Bennigsen—who was also a parliamentary leader at the time. Rudolf von Bennigsen gained significance throughout Germany by founding and presiding over the National Verein. This society, created during the war between Austria and France, aimed to form a national party to strive for constitutional liberty and the unity of the Fatherland, uniting moderate Liberals despite attempts by the king of Hanover and other governments to suppress it.
+
+In 1866, Bennigsen unsuccessfully attempted to keep Hanover neutral during the conflict between Austria and Prussia. While he did not participate in the war, his brother, an officer in the Prussian army, was killed in Bohemia. In May 1866, he had an important interview with Bismarck regarding the reform of the confederation. Following the war, he became a Prussian subject and took seats in the Prussian parliament and the diet of the North German Confederation. He opposed the Guelph party and used his influence to seek autonomy for the province of Hanover.
+
+## Sources
+Compiled from: britannica11 vol04b bedlam to benson
+---
+*Written by the AI Librarian strictly from the public-domain books of the archive. Topic memory: data/written-topics.json*
