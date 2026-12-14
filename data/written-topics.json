@@ -1,5 +1,5 @@
 {
- "count": 11157,
+ "count": 11158,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -78099,6 +78099,13 @@
    "era": "modern",
    "file": "eras/modern/013412-jahrb-syst-xix-1903-others-recent-controversy.md",
    "at": "2026-12-14T16:13:22+00:00"
+  },
+  {
+   "slug": "hymenoptera-british-islands-london-1896",
+   "title": "Hymenoptera of the British Islands (London, 1896).     (G. H. C.)",
+   "era": "industrial",
+   "file": "eras/industrial/013413-hymenoptera-british-islands-london-1896.md",
+   "at": "2026-12-14T16:23:15+00:00"
   }
  ]
 }
