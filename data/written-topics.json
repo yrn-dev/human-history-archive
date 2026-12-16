@@ -1,5 +1,5 @@
 {
- "count": 11180,
+ "count": 11181,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -78260,6 +78260,13 @@
    "era": "industrial",
    "file": "eras/industrial/013435-united-states-america-langstroth-frame-hive.md",
    "at": "2026-12-16T15:40:46+00:00"
+  },
+  {
+   "slug": "british-isles-though-conditions-variable-enough-they",
+   "title": "In the British Isles, though the conditions are variable enough, they",
+   "era": "modern",
+   "file": "eras/modern/013436-british-isles-though-conditions-variable-enough-they.md",
+   "at": "2026-12-16T15:50:45+00:00"
   }
  ]
 }
