@@ -1,5 +1,5 @@
 {
- "count": 11200,
+ "count": 11201,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -78400,6 +78400,13 @@
    "era": "industrial",
    "file": "eras/industrial/013455-dealing-practical-side-apiculture-not.md",
    "at": "2026-12-16T19:00:35+00:00"
+  },
+  {
+   "slug": "authoritative-text-books-specially-written-guidance",
+   "title": "Authoritative text-books specially written for the guidance of",
+   "era": "ancient",
+   "file": "eras/ancient/013456-authoritative-text-books-specially-written-guidance.md",
+   "at": "2026-12-16T19:10:36+00:00"
   }
  ]
 }
