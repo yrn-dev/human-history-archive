@@ -1,5 +1,5 @@
 {
- "count": 11237,
+ "count": 11238,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -78659,6 +78659,13 @@
    "era": "industrial",
    "file": "eras/industrial/013492-bee-revised-dadant-son-root.md",
    "at": "2026-12-17T01:20:16+00:00"
+  },
+  {
+   "slug": "farm-ca",
+   "title": "Farm.     (W. B. Ca.)",
+   "era": "industrial",
+   "file": "eras/industrial/013493-farm-ca.md",
+   "at": "2026-12-17T01:30:19+00:00"
   }
  ]
 }
