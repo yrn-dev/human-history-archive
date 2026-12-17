@@ -1,5 +1,5 @@
 {
- "count": 11266,
+ "count": 11267,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -78862,6 +78862,13 @@
    "era": "industrial",
    "file": "eras/industrial/013521-church-1847-1872-thomas-knox-life-work-henry-ward.md",
    "at": "2026-12-17T06:15:12+00:00"
+  },
+  {
+   "slug": "beecher-hartford-conn-1887-frank-child-boyhood",
+   "title": "Beecher (Hartford, Conn., 1887); Frank S. Child, The Boyhood of",
+   "era": "modern",
+   "file": "eras/modern/013522-beecher-hartford-conn-1887-frank-child-boyhood.md",
+   "at": "2026-12-17T06:25:14+00:00"
   }
  ]
 }
