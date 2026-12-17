@@ -1,5 +1,5 @@
 {
- "count": 11264,
+ "count": 11265,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -78848,6 +78848,13 @@
    "era": "industrial",
    "file": "eras/industrial/013519-prayers-plymouth-pulpit-1867-norwood-tale-village.md",
    "at": "2026-12-17T05:55:14+00:00"
+  },
+  {
+   "slug": "prinipal-lives-noyes-thompson-history-plymouth",
+   "title": "The prinipal lives are: Noyes L. Thompson, The History of Plymouth",
+   "era": "modern",
+   "file": "eras/modern/013520-prinipal-lives-noyes-thompson-history-plymouth.md",
+   "at": "2026-12-17T06:05:11+00:00"
   }
  ]
 }
