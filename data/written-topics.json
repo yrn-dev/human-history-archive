@@ -1,5 +1,5 @@
 {
- "count": 11355,
+ "count": 11356,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -79485,6 +79485,13 @@
    "era": "industrial",
    "file": "eras/industrial/013610-probable-average-adult-member-british-working.md",
    "at": "2026-12-17T21:34:21+00:00"
+  },
+  {
+   "slug": "analyses-baker-hulton-schidrowitz",
+   "title": "(Analyses by J.L. Baker, Hulton & P. Schidrowitz.)",
+   "era": "modern",
+   "file": "eras/modern/013611-analyses-baker-hulton-schidrowitz.md",
+   "at": "2026-12-17T21:44:21+00:00"
   }
  ]
 }
