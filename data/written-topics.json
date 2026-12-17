@@ -1,5 +1,5 @@
 {
- "count": 11342,
+ "count": 11343,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -79394,6 +79394,13 @@
    "era": "ancient",
    "file": "eras/ancient/013597-baal-baalzebub-beelzebub-beelzebul-hastings-bible.md",
    "at": "2026-12-17T19:14:36+00:00"
+  },
+  {
+   "slug": "dict-black-cheyne-encycl-bibl-hauck",
+   "title": "Dict., Black and Cheyne's Encycl. Bibl., and Hauck's",
+   "era": "ancient",
+   "file": "eras/ancient/013598-dict-black-cheyne-encycl-bibl-hauck.md",
+   "at": "2026-12-17T19:24:36+00:00"
   }
  ]
 }
