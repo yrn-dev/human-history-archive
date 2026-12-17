@@ -1,5 +1,5 @@
 {
- "count": 11341,
+ "count": 11342,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -79387,6 +79387,13 @@
    "era": "modern",
    "file": "eras/modern/013596-bruce-synoptic-gospels-swete-mark-articles.md",
    "at": "2026-12-17T19:04:37+00:00"
+  },
+  {
+   "slug": "baal-baalzebub-beelzebub-beelzebul-hastings-bible",
+   "title": "\"Baal,\" \"Baalzebub,\" \"Beelzebub,\" \"Beelzebul,\" in Hastings' Bible",
+   "era": "ancient",
+   "file": "eras/ancient/013597-baal-baalzebub-beelzebub-beelzebul-hastings-bible.md",
+   "at": "2026-12-17T19:14:36+00:00"
   }
  ]
 }
