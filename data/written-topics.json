@@ -1,5 +1,5 @@
 {
- "count": 11263,
+ "count": 11264,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -78841,6 +78841,13 @@
    "era": "modern",
    "file": "eras/modern/013518-report-speeches-delivered-england-public-meetings.md",
    "at": "2026-12-17T05:45:13+00:00"
+  },
+  {
+   "slug": "prayers-plymouth-pulpit-1867-norwood-tale-village",
+   "title": "Prayers from Plymouth Pulpit (1867); Norwood: A Tale of Village",
+   "era": "industrial",
+   "file": "eras/industrial/013519-prayers-plymouth-pulpit-1867-norwood-tale-village.md",
+   "at": "2026-12-17T05:55:14+00:00"
   }
  ]
 }
