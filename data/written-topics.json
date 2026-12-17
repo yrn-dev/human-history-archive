@@ -1,5 +1,5 @@
 {
- "count": 11358,
+ "count": 11359,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -79506,6 +79506,13 @@
    "era": "industrial",
    "file": "eras/industrial/013613-light-bitters-ales-low-original-gravity-but-compared.md",
    "at": "2026-12-17T22:04:28+00:00"
+  },
+  {
+   "slug": "analyses-doemens",
+   "title": "(Analyses by A. Doemens.)",
+   "era": "industrial",
+   "file": "eras/industrial/013614-analyses-doemens.md",
+   "at": "2026-12-17T22:14:23+00:00"
   }
  ]
 }
