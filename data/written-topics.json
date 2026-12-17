@@ -1,5 +1,5 @@
 {
- "count": 11356,
+ "count": 11357,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -79492,6 +79492,13 @@
    "era": "modern",
    "file": "eras/modern/013611-analyses-baker-hulton-schidrowitz.md",
    "at": "2026-12-17T21:44:21+00:00"
+  },
+  {
+   "slug": "figures-above-tables-very-fairly-representative",
+   "title": "The figures in the above tables are very fairly representative of",
+   "era": "cultures",
+   "file": "eras/cultures/013612-figures-above-tables-very-fairly-representative.md",
+   "at": "2026-12-17T21:54:32+00:00"
   }
  ]
 }
