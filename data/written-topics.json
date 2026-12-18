@@ -1,5 +1,5 @@
 {
- "count": 11469,
+ "count": 11470,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -80283,6 +80283,13 @@
    "era": "industrial",
    "file": "eras/industrial/013724-1823-sonata-op-111-mi-last-pianoforte-sonata-33.md",
    "at": "2026-12-18T17:33:42+00:00"
+  },
+  {
+   "slug": "liszt-mass-missa-solemnis-op-123-begun-1818",
+   "title": "Liszt! The mass in D (Missa Solemnis), op. 123, begun in 1818 for",
+   "era": "modern",
+   "file": "eras/modern/013725-liszt-mass-missa-solemnis-op-123-begun-1818.md",
+   "at": "2026-12-18T17:43:22+00:00"
   }
  ]
 }
