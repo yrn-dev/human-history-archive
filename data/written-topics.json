@@ -1,5 +1,5 @@
 {
- "count": 11448,
+ "count": 11449,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -80136,6 +80136,13 @@
    "era": "modern",
    "file": "eras/modern/013703-1806-sonata-op-54-eroica-symphony-no-op-55.md",
    "at": "2026-12-18T13:43:31+00:00"
+  },
+  {
+   "slug": "e-flat-written-1804-honour-napoleon-bonaparte",
+   "title": "(E-flat), written in 1804 in honour of Napoleon Bonaparte. It was",
+   "era": "modern",
+   "file": "eras/modern/013704-e-flat-written-1804-honour-napoleon-bonaparte.md",
+   "at": "2026-12-18T13:53:34+00:00"
   }
  ]
 }
