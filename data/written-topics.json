@@ -1,5 +1,5 @@
 {
- "count": 11454,
+ "count": 11455,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -80178,6 +80178,13 @@
    "era": "modern",
    "file": "eras/modern/013709-67-mi-1806-first-which-trombones-appear-6th-symphony.md",
    "at": "2026-12-18T14:53:32+00:00"
+  },
+  {
+   "slug": "1810-pianoforte-score-leonore-2nd-version-published-string",
+   "title": "1810. Pianoforte score of Leonore (2nd version) published. String",
+   "era": "industrial",
+   "file": "eras/industrial/013710-1810-pianoforte-score-leonore-2nd-version-published-string.md",
+   "at": "2026-12-18T15:03:33+00:00"
   }
  ]
 }
