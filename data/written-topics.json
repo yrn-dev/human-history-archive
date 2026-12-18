@@ -1,5 +1,5 @@
 {
- "count": 11455,
+ "count": 11456,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -80185,6 +80185,13 @@
    "era": "industrial",
    "file": "eras/industrial/013710-1810-pianoforte-score-leonore-2nd-version-published-string.md",
    "at": "2026-12-18T15:03:33+00:00"
+  },
+  {
+   "slug": "sonata-op-78-f-sharp-extremely-terse-subtle-great",
+   "title": "Sonata, op. 78, F-sharp (extremely terse and subtle, and a great",
+   "era": "modern",
+   "file": "eras/modern/013711-sonata-op-78-f-sharp-extremely-terse-subtle-great.md",
+   "at": "2026-12-18T15:13:29+00:00"
   }
  ]
 }
