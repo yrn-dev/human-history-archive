@@ -1,5 +1,5 @@
 {
- "count": 11372,
+ "count": 11373,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -79604,6 +79604,13 @@
    "era": "industrial",
    "file": "eras/industrial/013627-brewing-fermentation-solids-original-wort-may.md",
    "at": "2026-12-18T00:34:22+00:00"
+  },
+  {
+   "slug": "thus-case-mild-ale-no-excess-original-gravity",
+   "title": "Thus in the case of Mild Ale No. 1 the excess of the original gravity",
+   "era": "industrial",
+   "file": "eras/industrial/013628-thus-case-mild-ale-no-excess-original-gravity.md",
+   "at": "2026-12-18T00:44:19+00:00"
   }
  ]
 }
