@@ -1,5 +1,5 @@
 {
- "count": 11452,
+ "count": 11453,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -80164,6 +80164,13 @@
    "era": "modern",
    "file": "eras/modern/013707-beethoven-title-new-overture-leonore-no-composed.md",
    "at": "2026-12-18T14:23:39+00:00"
+  },
+  {
+   "slug": "1809-4th-symphony-op-60-b-flat-violin-concerto-op-61",
+   "title": "1809. 4th symphony, op. 60 (B-flat). Violin concerto (D), op. 61",
+   "era": "industrial",
+   "file": "eras/industrial/013708-1809-4th-symphony-op-60-b-flat-violin-concerto-op-61.md",
+   "at": "2026-12-18T14:43:31+00:00"
   }
  ]
 }
