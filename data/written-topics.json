@@ -1,5 +1,5 @@
 {
- "count": 11472,
+ "count": 11473,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -80304,6 +80304,13 @@
    "era": "industrial",
    "file": "eras/industrial/013727-1825-string-quartet-op-130-b-flat-finale-op-133.md",
    "at": "2026-12-18T18:03:21+00:00"
+  },
+  {
+   "slug": "grand-fugue-string-quartet-op-132-mi-slow-movement",
+   "title": "(grand fugue); string quartet, op. 132 (A mi., with slow movement",
+   "era": "modern",
+   "file": "eras/modern/013728-grand-fugue-string-quartet-op-132-mi-slow-movement.md",
+   "at": "2026-12-18T18:13:22+00:00"
   }
  ]
 }
