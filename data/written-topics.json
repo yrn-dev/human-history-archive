@@ -1,5 +1,5 @@
 {
- "count": 11394,
+ "count": 11395,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -79758,6 +79758,13 @@
    "era": "modern",
    "file": "eras/modern/013649-wellingtons-sieg-oder-die-schlacht-bei-vittoria-once-popular.md",
    "at": "2026-12-18T04:23:59+00:00"
+  },
+  {
+   "slug": "england-battle-symphony-occasion-performance",
+   "title": "England as the Battle Symphony. The occasion for this performance was",
+   "era": "industrial",
+   "file": "eras/industrial/013650-england-battle-symphony-occasion-performance.md",
+   "at": "2026-12-18T04:34:00+00:00"
   }
  ]
 }
