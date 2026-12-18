@@ -1,5 +1,5 @@
 {
- "count": 11445,
+ "count": 11446,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -80115,6 +80115,13 @@
    "era": "industrial",
    "file": "eras/industrial/013700-1801-pianoforte-concertos-op-15-op-19-b-flat.md",
    "at": "2026-12-18T13:03:36+00:00"
+  },
+  {
+   "slug": "1802-pianoforte-score-prometheus-ballet-op-24-ousted",
+   "title": "1802. Pianoforte score of the Prometheus ballet, op. 24 (ousted",
+   "era": "industrial",
+   "file": "eras/industrial/013701-1802-pianoforte-score-prometheus-ballet-op-24-ousted.md",
+   "at": "2026-12-18T13:13:34+00:00"
   }
  ]
 }
