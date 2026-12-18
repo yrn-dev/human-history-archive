@@ -1,5 +1,5 @@
 {
- "count": 11412,
+ "count": 11413,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -79884,6 +79884,13 @@
    "era": "industrial",
    "file": "eras/industrial/013667-beethoven-early-works-no-less-than-neglect-key.md",
    "at": "2026-12-18T07:24:00+00:00"
+  },
+  {
+   "slug": "passage-op-no-immediately",
+   "title": "3. And the passage in op. 2, No. 3, is that immediately after the",
+   "era": "ancient",
+   "file": "eras/ancient/013668-passage-op-no-immediately.md",
+   "at": "2026-12-18T07:33:59+00:00"
   }
  ]
 }
