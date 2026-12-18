@@ -1,5 +1,5 @@
 {
- "count": 11457,
+ "count": 11458,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -80199,6 +80199,13 @@
    "era": "industrial",
    "file": "eras/industrial/013712-1811-5th-pfte-concerto-op-73-e-flat-emperor-not.md",
    "at": "2026-12-18T15:23:29+00:00"
+  },
+  {
+   "slug": "80-sonata-op-81a-les-adieux-absence-et-le-retour-first",
+   "title": "80. Sonata, op. 81a (Les Adieux, l'absence, et le retour), first",
+   "era": "modern",
+   "file": "eras/modern/013713-80-sonata-op-81a-les-adieux-absence-et-le-retour-first.md",
+   "at": "2026-12-18T15:33:25+00:00"
   }
  ]
 }
