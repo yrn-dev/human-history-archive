@@ -1,5 +1,5 @@
 {
- "count": 11388,
+ "count": 11389,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -79716,6 +79716,13 @@
    "era": "industrial",
    "file": "eras/industrial/013643-1770-bonn-his-family-traceable-village-near-louvain.md",
    "at": "2026-12-18T03:14:07+00:00"
+  },
+  {
+   "slug": "beethoven-published-1783-his-earliest-extant-composition-set",
+   "title": "Beethoven published in 1783 his earliest extant composition, a set of",
+   "era": "modern",
+   "file": "eras/modern/013644-beethoven-published-1783-his-earliest-extant-composition-set.md",
+   "at": "2026-12-18T03:24:15+00:00"
   }
  ]
 }
