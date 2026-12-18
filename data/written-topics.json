@@ -1,5 +1,5 @@
 {
- "count": 11440,
+ "count": 11441,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -80080,6 +80080,13 @@
    "era": "modern",
    "file": "eras/modern/013695-beethoven-alone-extraneous-source-his-knowledge.md",
    "at": "2026-12-18T12:03:47+00:00"
+  },
+  {
+   "slug": "annotated-list-beethoven-works",
+   "title": "ANNOTATED LIST OF BEETHOVEN'S WORKS",
+   "era": "modern",
+   "file": "eras/modern/013696-annotated-list-beethoven-works.md",
+   "at": "2026-12-18T12:13:45+00:00"
   }
  ]
 }
