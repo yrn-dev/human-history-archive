@@ -1,5 +1,5 @@
 {
- "count": 11447,
+ "count": 11448,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -80129,6 +80129,13 @@
    "era": "industrial",
    "file": "eras/industrial/013702-1805-kreutzer-sonata-op-47-pfte-violin-finale.md",
    "at": "2026-12-18T13:33:32+00:00"
+  },
+  {
+   "slug": "1806-sonata-op-54-eroica-symphony-no-op-55",
+   "title": "1806. Sonata in F, op. 54. Eroica Symphony, No. 3, op. 55",
+   "era": "modern",
+   "file": "eras/modern/013703-1806-sonata-op-54-eroica-symphony-no-op-55.md",
+   "at": "2026-12-18T13:43:31+00:00"
   }
  ]
 }
