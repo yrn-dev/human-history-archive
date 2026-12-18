@@ -1,5 +1,5 @@
 {
- "count": 11446,
+ "count": 11447,
  "topics": [
   {
    "slug": "historiographer-art-old-japan",
@@ -80122,6 +80122,13 @@
    "era": "industrial",
    "file": "eras/industrial/013701-1802-pianoforte-score-prometheus-ballet-op-24-ousted.md",
    "at": "2026-12-18T13:13:34+00:00"
+  },
+  {
+   "slug": "1805-kreutzer-sonata-op-47-pfte-violin-finale",
+   "title": "1805. The \"Kreutzer\" sonata, op. 47, for pfte. and violin (A) (finale",
+   "era": "industrial",
+   "file": "eras/industrial/013702-1805-kreutzer-sonata-op-47-pfte-violin-finale.md",
+   "at": "2026-12-18T13:33:32+00:00"
   }
  ]
 }
